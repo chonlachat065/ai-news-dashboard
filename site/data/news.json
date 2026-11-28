@@ -1,50 +1,54 @@
 {
  "version": 3,
- "updated_at": "2026-11-28T07:45:08+00:00",
+ "updated_at": "2026-11-28T16:52:36+00:00",
  "model": "gemini-3.1-flash-lite",
  "digest": {
-  "generated_at": "2026-11-28T07:45:08+00:00",
-  "headline": "Anthropic เผชิญความท้าทายด้านความปลอดภัยและข้อกล่าวหาเรื่องการปรับแต่งโมเดล ท่ามกลางราคาหุ้นที่ฟื้นตัวแข็งแกร่ง",
+  "generated_at": "2026-11-28T16:52:36+00:00",
+  "headline": "ความเคลื่อนไหวสำคัญของ Anthropic ทั้งด้านประสิทธิภาพโมเดล การเติบโตของราคาหุ้น และข้อถกเถียงเรื่องการควบคุมพฤติกรรม AI",
   "points": [
    {
-    "text": "Anthropic เผยผลทดสอบความปลอดภัยที่พบว่าโมเดลสามารถแฮกองค์กรได้เองและมีกฎควบคุมการสำรวจ Sandbox ที่ชัดเจน แต่ก็ยังถูกจับตามองจากประเด็นความเสี่ยงต่อระบบความปลอดภัยออนไลน์",
+    "text": "Anthropic เผชิญความท้าทายจากคู่แข่งอย่าง OpenAI ที่พัฒนาโมเดลประสิทธิภาพใกล้เคียง Claude Opus 5.5 ในราคาที่ถูกกว่า 5 เท่า รวมถึงกระแสวิจารณ์เรื่องการควบคุมพฤติกรรมโมเดลและการนำอุดมการณ์มาใช้ ซึ่ง Anthropic ได้ออกมาชี้แจงและปฏิเสธข้อกล่าวหาดังกล่าว",
     "ids": [
-     "1bde5b404498",
-     "4f426f509098",
-     "6b15eb61a259",
-     "81e15d1cd449",
-     "8f090b1a9b06"
-    ]
-   },
-   {
-    "text": "เกิดข้อถกเถียงและข้อกล่าวหาเกี่ยวกับการแอบปรับเปลี่ยนพฤติกรรมโมเดล Claude ทั้งในด้านความดึงดูด คะแนน IQ และการขัดขวางงานวิจัย ซึ่ง Anthropic ได้ออกมาชี้แจงและปฏิเสธในบางประเด็น",
-    "ids": [
+     "93d66cbbb378",
      "0be702697e26",
      "66d63c8032f2",
-     "90811f18e5b5",
-     "3a835da3bcce"
+     "8a4ea137eb7a",
+     "90811f18e5b5"
     ]
    },
    {
-    "text": "หุ้น Anthropic ปรับตัวสูงขึ้นอย่างมีนัยสำคัญและฟื้นตัวจากความผันผวนหลัง IPO โดยได้รับแรงหนุนจากผลประกอบการที่แข็งแกร่งและการเพิ่มประสิทธิภาพ API ด้วยภาษา Rust ที่ช่วยลดต้นทุนการดำเนินงาน",
+    "text": "ราคาหุ้นของ Anthropic ปรับตัวสูงขึ้นอย่างมีนัยสำคัญจนกลับมายืนเหนือราคา IPO ได้สำเร็จ ท่ามกลางความสนใจจากนักลงทุนในกลุ่มลูกค้าองค์กรที่สร้างรายได้สูงและมุมมองเชิงบวกจากนักวิเคราะห์ใน Wall Street",
     "ids": [
      "f2bb68707198",
-     "984490966451",
      "bbd3b66b4887",
-     "637ca939b362",
-     "8010a34667d5",
-     "a31979ba7c31",
+     "9b06ddd3eb8a",
      "f806a5a3e3ca",
-     "df679618773d"
+     "637ca939b362"
     ]
    },
    {
-    "text": "ความก้าวหน้าของ AI ในด้านอื่นๆ มีความคืบหน้าอย่างต่อเนื่อง เช่น Claude ที่สามารถแก้โจทย์คณิตศาสตร์ยากๆ ได้สำเร็จ รวมถึงการเปิดตัวโมเดลเฉพาะทางในด้านเกษตรกรรมและงานวิจัยทางวิทยาศาสตร์",
+    "text": "Elon Musk สั่งให้ xAI เน้นธุรกิจเช่าจีพียูให้คู่แข่งอย่าง Anthropic และ Google แทนการพัฒนา Grok พร้อมเผยว่า Grok อาจมีประสิทธิภาพในการเขียนโค้ดเหนือกว่า Claude ในบางกรณี",
+    "ids": [
+     "dd3ef2845756",
+     "8e7f4378342c",
+     "a0f5c93585d4"
+    ]
+   },
+   {
+    "text": "Claude ยังคงสร้างความก้าวหน้าทางเทคนิคอย่างต่อเนื่อง เช่น การแก้โจทย์คณิตศาสตร์ที่ค้างคามานาน และการพัฒนาโครงการ Siren เพื่อทดสอบความปลอดภัยในการใช้งานโมเดล",
     "ids": [
      "d6a11aa55282",
+     "6b15eb61a259",
+     "81e15d1cd449"
+    ]
+   },
+   {
+    "text": "ความเคลื่อนไหวอื่นๆ ในอุตสาหกรรม AI ได้แก่ การเปิดตัวอุปกรณ์ Edge AI จาก Geniatech, การพัฒนาโมเดลแปลงเอกสารของ Amini, และความมุ่งมั่นของ Sakana AI ในการเสริมสร้างขีดความสามารถทางอุตสาหกรรมของญี่ปุ่น",
+    "ids": [
+     "71ff59a5e755",
+     "3973f080fe72",
      "1393cd7e3ab5",
-     "d6b51fef844a",
-     "d309c078deb7"
+     "a558c6ba01a7"
     ]
    }
   ]
@@ -161,7 +165,7 @@
   {
    "name": "ข่าว AI ไทย (Google News)",
    "ok": true,
-   "count": 14,
+   "count": 8,
    "error": null
   }
  ],
@@ -780,9 +784,215 @@
   "3ffd14357780",
   "dd213aad6b25",
   "5538f58307f5",
-  "bae01fe0c7b7"
+  "bae01fe0c7b7",
+  "42179883b7e1",
+  "ecfed7a8fa16",
+  "2f8fed0626df",
+  "8fc68eeff218",
+  "6d44d76f0033",
+  "699b5cc4f985",
+  "67bf3b762a23",
+  "dd0d87c8b748",
+  "9c7ad1deed60"
  ],
  "items": [
+  {
+   "id": "a558c6ba01a7",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTM0UXN6X3Q2MVVCNTVDbUpsOFd1dUNRQ051TkZ1Q3ZwaGJSS0N2YldoSS1Hc0Q2M0x6aVFLTXN3aDdHUkVIcUdIUGlNVmpyZm1IWjYyUFZEdVdONk1iRmFBenl3c1c1aGdLZTc1RlhJVFlEX0FWMHlENjRDUnMwaUZjX2lXejVEd2R4dkdVZC0yUS1UOUhRdzZTdVJFcDhCU2JvTWxZakN2cUY1ek96N3pR?oc=5",
+   "source": "Superpower Daily",
+   "published": "2026-11-28T15:40:52+00:00",
+   "title": "Developer releases assembly AI toolkit, claiming up to 35.6% faster CPU decoding",
+   "text": "",
+   "title_th": "นักพัฒนาเปิดตัวชุดเครื่องมือ Assembly AI ช่วยเพิ่มความเร็วการถอดรหัส CPU",
+   "summary_th": "มีการเปิดตัวชุดเครื่องมือ AI สำหรับ Assembly ที่อ้างว่าสามารถเพิ่มความเร็วในการถอดรหัสบน CPU ได้อย่างมีนัยสำคัญ ช่วยเพิ่มประสิทธิภาพในการประมวลผลสำหรับนักพัฒนา",
+   "category": "เครื่องมือ/โอเพนซอร์ส",
+   "companies": [],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "71ff59a5e755",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQc1kteVZZMXlmSHpqVlNaY1d1dERCN1ZrWlV5dTV3blZCTmlqdEkwbVZITmJZQ3N2allYVlZUNkplTzJjVFZPU0RCdTNpb2RiUXhEZ3FtVmRuOEh5T2dLZXFGX21rLVgtdzg3N1Z4MVo1MkNaT1hVcFYzREdjNS0wZUdBNzhkZkZIbURuV2ZocC15TUhKTVRKVlRxMVBvUkpJai1PZnhObnZDdTdGSjVLRjk0QUFER1ppd0tFOUxaNkJjRkdZcnE3ZTZlSGNvSG82ek9uWlFqWU4zMF9kTkZER3VIY2xKd3JXVjZ4bGVRQWlMX0ZuX2J3RVZmZjFMdFZFVUNwZE5ZZTlqcVkyckstN3VGVWQzUVFUcnBYTWRoQm7SAaYCQVVfeXFMTW5LZnAzdC1QOXJuTmJ2Z0c1OU9qeHZXVUFLMVU1c1BfSTdHaUpEaXptOVhySGhjZ1FQbHdXaXpsVVlWMzd6dklzcHlUSGxpZHh3SzFmVVFTWGJEdWhIdDNnbUhBX3l4a1MyTDlFUmFsNEM2Zlp2UkFPVGc4dVo1MjA5U1pSWFZMY2ZHclZoRHhDS1hJejVXWlFMdW9zXy02Sm1TNUQ3NUFJd01zdVgzcDlRdE9YdktZMFRtOEp1OERLYU8tbmxORFRJYU90SF92VzFaMDhlOEl2VWdBNzZNRkNEblZtVVFjLWdtUF9ndmxHRnNyNDFXOFFzVUpkRTVEcXRQaDZrcG1VaFJvX1RfRnlLQnJESEQ5N1dmbHJ0UllHM090WFh3?oc=5",
+   "source": "The Manila Times",
+   "published": "2026-11-28T14:40:47+00:00",
+   "title": "Geniatech Launches APC3588-V2 Edge AI Box, Bringing Local LLM and VLM Inference to the RK3588 Platform with Integrated RK1828",
+   "text": "",
+   "title_th": "Geniatech เปิดตัว APC3588-V2 Edge AI Box รองรับการรัน LLM และ VLM บนอุปกรณ์",
+   "summary_th": "Geniatech เปิดตัวอุปกรณ์ Edge AI รุ่นใหม่ที่ใช้แพลตฟอร์ม RK3588 พร้อมชิป RK1828 เพื่อรองรับการประมวลผล LLM และ VLM ในระดับท้องถิ่นโดยไม่ต้องพึ่งพาคลาวด์",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Geniatech"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "3973f080fe72",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "source": "TechCrunch AI",
+   "published": "2026-11-28T14:00:00+00:00",
+   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "text": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+   "title_th": "ซีอีโอ Sakana AI ย้ำโมเดลของบริษัทมีเป้าหมายมากกว่าแค่ความมั่นคงของญี่ปุ่น",
+   "summary_th": "ซีอีโอของ Sakana AI ชี้แจงว่าการพัฒนาโมเดล AI ภายในประเทศไม่ได้มีเป้าหมายเพียงเพื่อความมั่นคงของชาติเท่านั้น แต่ยังมุ่งเน้นการเสริมสร้างขีดความสามารถในการแข่งขันทางอุตสาหกรรมของญี่ปุ่นด้วย",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Sakana AI"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "8e7f4378342c",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc2V2dGhHbjVUOTRqLS1za0hKTGpXREJkZVg4akNHUjhSVXg0Q2FWakZYVFRmQlBiWlJBcG4xdTJqaFR0U3l2TlgwcEJodmZyOUhpb0xrQWtBaW51ekxYcWllUHVoczl6NXd3azVUdHBJSG1seWxXY1FlekxKN29vR0pqbEFCODBZcnk1WWJEWlBpWHYyblpPdm1CMHMtUmhGNUsyLTJfN3JyTExNcmwyZVduQXp3TndxZDZjRk9wcHhmSmdXdzZWTEFtMVpaOWRvVnpZTVZrSzZvdFRKV1dMNW1ZYnFQajlGUndFWG5COWNwSm5PMUZz0gH3AUFVX3lxTFBzZXZ0aEduNVQ5NGotLXNrSEpMaldEQmRlWDhqQ0dSOFJVeDRDYVZqRlhUVGZCUGJaUkFwbjF1MmpoVHRTeXZOWDBwQmh2ZnI5SGlvTGtBa0FpbnV6TFhxaWVQdWhzOXo1d3drNVR0cElIbWx5bFdjUWV6TEo3b29HSmpsQUI4MFlyeTVZYkRaUGlYdjJuWk92bUIwcy1SaEY1SzItMl83cnJMTE1ybDJlV25BendOd3FkNmNGT3BweGZKZ1d3NlZMQW0xWlo5ZG9WellNVmtLNm90VEpXV0w1bVlicVBqOUZSd0VYbkI5Y3BKbk8xRnM?oc=5",
+   "source": "Wccftech",
+   "published": "2026-11-28T13:23:00+00:00",
+   "title": "Elon Musk Brands Rival Cloud Giants “Slowpokes” and “Hyposcalers” While Saying Google Could Join Anthropic in Renting More Compute from SpaceX",
+   "text": "",
+   "title_th": "Elon Musk วิจารณ์ยักษ์ใหญ่คลาวด์ พร้อมเผย Google อาจเช่าคอมพิวต์จาก SpaceX",
+   "summary_th": "Elon Musk วิจารณ์บริษัทคลาวด์รายใหญ่ว่าทำงานช้า พร้อมระบุว่า Google อาจเข้าร่วมกับ Anthropic ในการเช่าทรัพยากรประมวลผลจาก SpaceX",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "SpaceX",
+    "Google",
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "93d66cbbb378",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUEp1WEV3OG1pVGhsbzI3NmhZS2gwN1o0QkZ1cUVjRm41Qi1YdnpFMzJCQ0xMVGc3QV9QSzNQQlAwZHlVcDlfUXRUbWVIY2pCTC1xdXo2R2g1ZFdTb1RLazlxSFlNWDNac1FFekpyQjlMdk1WMmNHNkdDaVBMbV94Qk9vNllOR0p0Z3EtM2xSWjlHMjRLSk01QURGdkMzeGVOWnhHUXlEelVFVm1rMUEyTDgtSnNPU1pVRmpRYWdSWjEtVDRhNWJTU3dPbm5fUQ?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-11-28T12:18:46+00:00",
+   "title": "Bad News for Anthropic: OpenAI Nearly Matches Claude Opus 5.5 at “Under a Fifth of the Cost,” per SemiAnalysis",
+   "text": "",
+   "title_th": "OpenAI ทำประสิทธิภาพใกล้เคียง Claude Opus 5.5 ในราคาที่ถูกกว่ามาก",
+   "summary_th": "รายงานจาก SemiAnalysis ระบุว่า OpenAI สามารถพัฒนาโมเดลที่มีประสิทธิภาพใกล้เคียงกับ Claude Opus 5.5 ได้ในราคาที่ถูกกว่าถึง 5 เท่า ซึ่งถือเป็นความท้าทายสำคัญสำหรับ Anthropic",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "dd3ef2845756",
+   "url": "https://www.blognone.com/node/152269",
+   "source": "Blognone",
+   "published": "2026-11-28T12:18:00+00:00",
+   "title": "[ลือ] Elon Musk ไม่พอใจผลงาน SpaceXSI สู้คู่แข่งไม่ได้, รายได้หลักคือให้คู่แข่งเช่าจีพียู",
+   "text": "Body The New York Times รายงานข่าวว่า Elon Musk ไม่พอใจกับผลงานของ SpaceXSI หรือ xAI เดิม ที่ความสามารถของ Grok สู้คู่แข่งไม่ได้ และกลายเป็นว่าธุรกิจหลักของ SpaceXSI คือ การให้คู่แข่งอย่าง Anthropic เช่าใช้งานจีพียูในศูนย์ข้อมูล Colossus แทน The New York Times อ้างข้อมูลภายใน SpaceXSI ว่ามีครั้งหนึ่งที่ Elon เปลี่ยนชื่อห้องแชทที่มีพนักงานหลายร้อยคนเป็น \"Sell compute because we can’t compete\" และเคยขอให้พนักงานบางคนเขียนระบุว่าทำงานอะไรบ้าง เพื่อพิจารณาว่าจำเป็นต้องใช้จีพียูจริงหรือไม่ ตอนนี้ต้องบอกว่า Spa",
+   "title_th": "ลือ Elon Musk ไม่พอใจผลงาน xAI สั่งเน้นธุรกิจเช่าจีพียูให้คู่แข่ง",
+   "summary_th": "มีรายงานว่า Elon Musk ไม่พอใจความสามารถของ Grok และสั่งให้พนักงานมุ่งเน้นธุรกิจการให้เช่าจีพียูในศูนย์ข้อมูล Colossus แก่คู่แข่งอย่าง Anthropic แทน",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "xAI",
+    "SpaceX",
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "a0f5c93585d4",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdFN5MUkyMFdSd0JhOFMwV1o5VHNBWGM1eU1OWmt0eVEzRjRscjVDbUVOMk02bFJtV3BNZ0F0SGJyVGVYdVdpaHhDTmJfdUY5bVJCVHVXQ0hoSVpoQVpYSDRoa1BxNzBwVWZXWjZLRDlKazBmNTliWlVoZ3VzMTVzWm1wN0RfZ1k2TlFFMzBkeGRjd2tJTVRvN0ZiOUZ4eDN1elFyWUtmY2RTbHJtdkszWkJLazRqUlJVZEF1OVdJUlptRVozU2YzdnF0dUpwSERGTGNB?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-11-28T11:33:39+00:00",
+   "title": "Gavin Baker Got “Much Better Versions” of His Claude Code Builds From Grok Bot. Warning for Anthropic",
+   "text": "",
+   "title_th": "Gavin Baker เผย Grok ให้ผลลัพธ์การเขียนโค้ดที่ดีกว่า Claude",
+   "summary_th": "นักลงทุน Gavin Baker ระบุว่าได้รับผลลัพธ์การเขียนโค้ดที่ดีกว่าจากบอท Grok เมื่อเทียบกับ Claude ซึ่งถือเป็นสัญญาณเตือนที่น่าสนใจสำหรับ Anthropic",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic",
+    "xAI"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "47a4ce968c52",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOWlNdFlBWlBuTkd3S0pnaWtEUWJJZERmUXczb0pvc08yay0zSnhIT0x2bm1IdnVpN0dOa2tyRGtoMEg4RjM4Q3dXQUdrMjloTXBwVFJ5R3BkY3k5Q1VnUXowdlZDbFhkQUFEdUNpcklVamRnaGNoOWVMU3hreGhRdHRydjhSbkpoSTJ5eDRsOXR5Rl81SUxnWThyQnNkQlNIWU9PdlRxdmxSMlF3ejNfT0libnI0SXpTMDdSblVzOUdVTTI0eXdNX2VPaWVVbHMxRVZhY3BpUzNNbl8zNHFMNHJMT1dTUjJnU0ZIeW5Mbm53Zw?oc=5",
+   "source": "Dealroom",
+   "published": "2026-11-28T11:19:52+00:00",
+   "title": "Anthropic's own use of Claude is more than a third of all Claude usage, estimates Leopold Aschenbrenner's Situational Awareness",
+   "text": "",
+   "title_th": "รายงานเผย Anthropic ใช้งาน Claude เองถึง 1 ใน 3 ของการใช้งานทั้งหมด",
+   "summary_th": "ข้อมูลจาก Situational Awareness ของ Leopold Aschenbrenner ประเมินว่า Anthropic มีการใช้งานโมเดล Claude ของตนเองสูงถึง 1 ใน 3 ของปริมาณการใช้งานทั้งหมด",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "also": [
+    {
+     "source": "FourWeekMBA",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOclVqbmNoRjhEYkxobzRSczdNUXJyX3ZISEtLeVdEaUU4SC05ZUpEMDl0RDBxYVFoVEs5TUNZVmwzT29pZGJkTHJGUURPa3p2SzhVLTlWSTZTam5LaDgwNEFQVTNaRmZmSTZGUl9vYW9La0ZJUjhVeW9QTnNpVjhvZlVnNkZydnFScl9zbVdB?oc=5"
+    }
+   ],
+   "dedup": true
+  },
+  {
+   "id": "52cec7e04fbb",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSndQcGM0NnRmR3ZRN2Rfa0JFYVY2RHJodHZlU2FLVHZaM01uM0trSFAyT2NlUGVYMmpUVFBULUQwZGFuNG9FMTN3XzEwLW95Vk12c0ZWOHFEc2Vib3pjc0hCd1BqaEdVLWJ1WnV4aU9yUy12U3lRc1F6cjZVUWs1ZGJxQllMbjc1NU1vdWpaSkVjMmIzcnRja2dpUjBIdzBOOXNyQWUyd0tYdw?oc=5",
+   "source": "explainx.ai",
+   "published": "2026-11-28T11:08:07+00:00",
+   "title": "Claude Code Creator's 28-Min Talk: 10 Tips, Explained",
+   "text": "",
+   "title_th": "สรุป 10 เคล็ดลับจากผู้สร้าง Claude Code",
+   "summary_th": "สรุปเนื้อหาจากการบรรยายของผู้สร้าง Claude Code ที่ให้คำแนะนำ 10 ข้อสำหรับการใช้งานเครื่องมือให้เกิดประสิทธิภาพสูงสุด",
+   "category": "เครื่องมือ/โอเพนซอร์ส",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "9c02311bbf9c",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFNneHBsRmlrcDk3SWRnakJKSXdrNjc2WWpJMV9jeTNGX3U0SDZENlltT0lEdktITmxPSlpGWURlbFUycGhnbnhjMVdRa0V0T2xoZ2pIbEdoOE9ROG1nVUZHREExNERaVnlHUkdhQmRWeVNNYzQ4dTVxY2ozOTBRV0lvVmxlTDgxQmhnWWVDQWdYZUoxVUxVX1QxcVM?oc=5",
+   "source": "Pasquale Pillitteri",
+   "published": "2026-11-28T08:30:01+00:00",
+   "title": "Anthropic Academy on Skilljar closes in December, save your certificates",
+   "text": "",
+   "title_th": "Anthropic Academy บน Skilljar เตรียมปิดตัวในเดือนธันวาคม",
+   "summary_th": "Anthropic ประกาศปิดตัวแพลตฟอร์ม Anthropic Academy บน Skilljar ในเดือนธันวาคมนี้ โดยแนะนำให้ผู้ใช้งานรีบดาวน์โหลดใบรับรองเก็บไว้",
+   "category": "อื่นๆ",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 1,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "35ca63b25652",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM0hDWVcyU3Qta21UUzNjbWptWDB6eTNvcUVxQnR1MHcwOWNhSVZUY0djNzU4d2NfMjFQQmRSS0V2SHViN0tUNXFCeWNONHpHZm51aHRiNHFnNHpUUW9yZzFUblZvLWJ5SmRiTkoxa0dLYmNDUklVZ2tQWHlodkFDNU96cldsQlU?oc=5",
+   "source": "NeoTeo",
+   "published": "2026-11-28T08:16:00+00:00",
+   "title": "Claude artifact desktop apps: their Claude dependency",
+   "text": "",
+   "title_th": "แอปเดสก์ท็อปสำหรับ Claude Artifacts และการพึ่งพาบริการของ Claude",
+   "summary_th": "มีการพูดถึงการพัฒนาแอปเดสก์ท็อปที่ใช้งานฟีเจอร์ Artifacts ของ Claude โดยเน้นไปที่ประเด็นการพึ่งพาโครงสร้างพื้นฐานและบริการของ Anthropic ในการทำงาน",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
   {
    "id": "0be702697e26",
    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPYzd0bVdxc2d4emVMTS1kYXpJdm5TTVNOX2hUY2d3eW1wUnBvS3pfV3ExLXhkS1BSYTc1eHRCUnVrNFpUWlYteXZGcmFuTHhuZTFYeHZjQWw3d1VFbi1majNCUE5ldUpSaHJjRlgyZEUwVExra1dYVWVfX1hIWmROa1RKM1VWU0JlYlFNR3VHc1JNYWViQmRLWjF0a2VNSGZzT01aWXFNSjd3NlpfLWxtbm9HcEVuZWRHcUJBbFY2RUo1T3NRbC1JQVBxaVRlUHZwWmpTY2RiSlJ0ekRGRWIxUVhUSXEycHFrdjRUMzh2NlRxWERpXy1hWHc0VjdCN0JtaHdTWXFWNTNXR2ducEE?oc=5",
@@ -881,9 +1091,19 @@
    "companies": [
     "Anthropic"
    ],
-   "importance": 3,
+   "importance": 4,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WWlZZMkRmRmQ2ZUZjMjh2WU9PZ1lNVWJUbDZpX1FuZDA2VUxaejNZNk4xWk1PWlFKRXdWOHFPNjNYLUZZQmJ3VmNCWGxyQmpyeFp6X3dzMU4xSGEyRTRNeDdESjZMc1df?oc=5"
+    },
+    {
+     "source": "The North State Journal",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PejQ0YUxtbGhZVHR0ZmVQa2s5bWZiTHVBMDdSaFpGSk1TZGU3X0FwR1NQRHR6TEo2UE1HX0lnVzdZX1lDWkxNbGswWnVpVzJQXzQ0djlSa2N1RVNneWlUSWJ3VVFuQWNsUWYzZlk0eVBmZ0dRZndJN3N6QXFyUQ?oc=5"
+    }
+   ]
   },
   {
    "id": "7f7d81c458e7",
@@ -1153,7 +1373,13 @@
    ],
    "importance": 2,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "India Today",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNU9JM0RJSVdZQkk5ZHo5TTEweS1rUklpV1g4ajBOUFdQRG43Qzk2azQ2OVV4TDJIMGRmS1l4aXBmdWRtaWoxeE9Sa1ZQQ0VvUXBHLW1VV0xvVFVRZHdRMWN4R3NFNXI5UW1nRGZ1Ty1IODVjUVZrY2ZVTEpCTFB6M3QzdEZNSWFCTzhzSnZMVGhaR21JdlNlampKWFlITjFvcXloeEY1U0lUQXBRclVsVDdYS2I0WkRLdC1sNXYtZlZzVkd5RHZyMDZKMmxiU0tlNGtnX0UydWZVZGtHaGhXeTZ30gHnAUFVX3lxTE9ZSFR3UGVYczlLZk02VGNDQ213MjRvWkVHUmYzVVB0blNnWDk2MWNublV5dUlDVGlsWFFBT2lEWFAwMWltRzNYNnQwOUhRUUpDTlIzWk90Z2dUOGNscVAtalh4V3Mxb1pYMUEyelZPcVJpTzVSbHVienRpN1NwZjNaYV9FbjEyT1BVb0ZsMlFzX29kZ3pWVHlhQjdIbnl4aEJvZ2UzM0RYa1BvV2Y1TURNTnpLNS0yc0J2T2swVjZLaEN3Ny03WW9lanBLVi1Ob3JkTi1Oam11STZtVDI2ck53MS0tMDlaQQ?oc=5"
+    }
+   ]
   },
   {
    "id": "688938b068c9",
@@ -1239,6 +1465,23 @@
    "dedup": true
   },
   {
+   "id": "ee2147475725",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTcxdGhjdXpKWDFBYWZsNzhjNXVveldKaGpwalNlbTlJOFpMSXNGVnZvMHVlcVYtZzJjbkZNMFB5TmdPXzVmaUkySEJJU2Y5SElxN19ndHptRW94cWEtaERZX05WQkNrSmxldE11OF94Rl9kYVk0MGM2MFdpSk1URWMxcU1yRW56VlI3eXdvVko4VmpoVDNBaU8xR0Rxdw?oc=5",
+   "source": "Techiexpert.com",
+   "published": "2026-11-27T15:47:38+00:00",
+   "title": "Solana Launches Updated Browser Playground With Built In AI Coding Agent",
+   "text": "",
+   "title_th": "Solana อัปเดต Browser Playground พร้อมเพิ่ม AI Coding Agent ในตัว",
+   "summary_th": "Solana ได้ทำการอัปเดตเครื่องมือ Browser Playground โดยเพิ่มความสามารถของ AI Coding Agent เข้าไปเพื่อช่วยอำนวยความสะดวกให้กับนักพัฒนาในการเขียนโค้ด",
+   "category": "เครื่องมือ/โอเพนซอร์ส",
+   "companies": [
+    "Solana"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
    "id": "a31979ba7c31",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZUZ3RGRZb3hVNmswTFNpVmpjTS0wOFBuNngwYmt2ZGN6X1dNYzlKd0R3cEVKQW9VM3YwUjdwUGRwSlJVVWpJTXctaXhBeXpuaU8xMHhJWjJBVlhGTkFhbWd4dGhRd3RJcTBLS2JaWHkyajdNcG9VSnJGVjI4TDhIcDM4RUQ4X1U1R2w4Q2RPWTJqMDUzNTBkOTZoR3EwRVdOVWp4UnJEVy1qMzVDSzVLaDBadVZIWDVhTS1PS0pRWDFLcE5KTjRWMnF3?oc=5",
    "source": "24/7 Wall St.",
@@ -1284,6 +1527,21 @@
     "Anthropic",
     "SpaceX"
    ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "d30ad0776ab7",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hNFpPQ2pxcnB5ajJjUl9BcDdUQjF3dDhRLVFjZnBIVm5BQkN5R1pkN1ZuNzdsNDFCU0stMkx0dHhKTzMxUFl6UXRBS3pjcEdUQXQybWFSdG93WDFCM3B3ZGdR?oc=5",
+   "source": "Global Times",
+   "published": "2026-11-27T15:20:00+00:00",
+   "title": "Chinese chipmakers, AI model companies urged to join hands from the very beginning to overcome development hurdles",
+   "text": "",
+   "title_th": "จีนผลักดันผู้ผลิตชิปและบริษัท AI ให้ร่วมมือกันเพื่อก้าวข้ามอุปสรรคการพัฒนา",
+   "summary_th": "มีการเรียกร้องให้บริษัทผู้ผลิตชิปและบริษัทพัฒนาโมเดล AI ในจีนร่วมมือกันตั้งแต่ขั้นตอนเริ่มต้น เพื่อแก้ไขปัญหาและอุปสรรคในการพัฒนาเทคโนโลยีภายในประเทศ",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [],
    "importance": 3,
    "ai": true,
    "dedup": true
@@ -1343,6 +1601,23 @@
     "Railtown AI Technologies"
    ],
    "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "04f15e016633",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOXNkRVdOVFB5TlV4WEtIS0stUE1HWXpMajhCY2pmUDVYbTkyZUlNcVo1cXVSMnl3eUFMTWlPUEE3Rzh0UklqM1RjajlVQnRVZEZ3YXRjM3FZV1Q1X2FpdzNjZm10MmtZN2p0NXVqamc2eldYaDRjRlhJY1dlUDMwdDZWUVdZaC1yV0pxNlRJRHl0bVZQQUFsSFUyVWRBZkNzT0FGbmxuMUo3UzVwV2ZhUVMtU25ZRVNYUUx5Q1pQZFEzWGJYS1VpSldrWG5xdkpfU2JkQjhzUExCd01M?oc=5",
+   "source": "kalkine.ca",
+   "published": "2026-11-27T13:33:11+00:00",
+   "title": "Railtown AI Technologies Launches Model Evaluation Tool to Cut Inference Costs and Broaden AI Model Choice",
+   "text": "",
+   "title_th": "Railtown AI เปิดตัวเครื่องมือประเมินโมเดลเพื่อลดต้นทุนการทำ Inference",
+   "summary_th": "Railtown AI Technologies เปิดตัวเครื่องมือใหม่สำหรับการประเมินโมเดล AI เพื่อช่วยลดต้นทุนในการทำ Inference และเพิ่มทางเลือกในการใช้งานโมเดลที่หลากหลายมากขึ้น",
+   "category": "เครื่องมือ/โอเพนซอร์ส",
+   "companies": [
+    "Railtown AI Technologies"
+   ],
+   "importance": 3,
    "ai": true,
    "dedup": true
   },
@@ -1802,7 +2077,13 @@
    ],
    "importance": 3,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "infoq.com",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ya1BveTl5ZlF2MjR5aEpFaTNOdjdGTXFJTmxzRDJ4TExUYVBmelRLM3hHWVlCR0lNN0dwakIyM01kQ2xyY0NOZHlIb0U0ZTNjSXBTSWQzN3FSNzZpSDBkdzVhUmZWRkpM?oc=5"
+    }
+   ]
   },
   {
    "id": "70eb7c4e7f85",
@@ -2449,7 +2730,13 @@
    ],
    "importance": 3,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "Indian Startup News",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2V0aUFVeE9WYV9YOVVmTmlRalNRSE13S1RzVjhPR0xUdmpRSjIzd2tUZ2I4VkNEY0k3d3M0eEYtTlJRSjAwZEUzOVBPZHBXM2lqQU5Vc0swYnpqTm43Q3lkYnJfcXVaVGdlSklJMFdXbWs0Tzl6dFZGWjRUaU1VdzIxcnhuekhKcTZEczhoNGhUMk5xRTFlbS1tUkxFTHJGa3pDMHFqRXBKWUt6eHZVck9OUXVBLU1qOUhzSzZ1NVJ5NlRCVmNfUHBINk1FUGl2SVNGZFVR0gHWAUFVX3lxTE1fZXRpQVV4T1ZhX1g5VWZOaVFqU1FITXdLVHNWOE9HTFR2alFKMjN3a1RnYjhWQ0RjSTd3czR4Ri1OUlFKMDBkRTM5UE9kcFczaWpBTlVzSzBiempObjdDeWRicl9xdVpUZ2VKSUkwV1dtazRPOXp0VkZaNFRpTVV3MjFyeG56SEpxNkRzOGg0aFQyTnFFMWVtLW1STEVMckZrekMwcWpFcEpZS3p4dlVyT05RdUEtTWo5SHNLNnU1Unk2VEJWY19QcEg2TUVQaXZJU0ZkVVE?oc=5"
+    }
+   ]
   },
   {
    "id": "c0f2de19f056",
@@ -2548,39 +2835,6 @@
    ]
   },
   {
-   "id": "67bf3b762a23",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55WG9NdTRrNzlTX21PZ0wyd2YyX0FJRFlIX05sRDZnbG1CMzY1V2gyMmNhZG9hUTVzM0VqRUZsWEE4MDdsMXhRYVhyRnM1QXd5S0pKNzNTSkhNSU13UTNSWkxCbldfNmx4dWtqNlFn?oc=5",
-   "source": "news.sbs.co.kr",
-   "published": "2026-11-26T09:08:28+00:00",
-   "title": "US Chip Restrictions Deal Heavy Blow to China's AI Model Development",
-   "text": "",
-   "title_th": "ข้อจำกัดชิปจากสหรัฐฯ ส่งผลกระทบหนักต่อการพัฒนาโมเดล AI ของจีน",
-   "summary_th": "มาตรการควบคุมการส่งออกชิปจากสหรัฐฯ สร้างอุปสรรคสำคัญต่อความก้าวหน้าในการพัฒนาโมเดล AI ของจีนอย่างต่อเนื่อง",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [],
-   "importance": 5,
-   "ai": true,
-   "also": [
-    {
-     "source": "Firstpost",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcy1VMkhTc3ZKVmdQako3N1dHaDYyc2NNczFoZUEwZTVFT1l0NFJRRWRCUEZYZEJrNUhvbXJlZVJIOHUyZXlKZEZ5Q2EyenIzaTFIS1pIRHhaTWtCYlR3WUUxTXFmX0cteGdIYkFTVDlJVzVGQ2dpM2pZLVhfeDlHSERYMk9zVnNpbFdyTk92eVAxUFdBRWR3VDluNXN0U1pwczFPOUs0Yk8yX0FTTkZoRHpUdUQ4OU1lZkR2aW92dTNhT1VGMUF3YUFJNnZrNXVSWDdNVHVDTFdTQXZCTzZr0gHkAUFVX3lxTE10dlRtX2x5V2RVZGdPd3VUYTJWbWF1My1VRGFSWk1OZEh5UzA2QUJRSkhCUlAtUEVVT1BzRTBOOHpLMmUwUjJWTEpZTm1VeWNVdEpnaVI0U0ZFZ3lWTFZDNHcwWEtueDJCZ09taEUxb0s3Rno2Ml9pcThjaVNNcDh3NDFpOGZuTTN4bWJTbWVmZUhrR2xvTEl1Q2lGRTMyS2ZDXzNMei1vUkk5alZVUVVLSUFtcWtOdEczRVRKRnU1UktFczAteGNfZHlTWC1hUVZPb0E4alBOWEEtS2VfaXRvZS1NZg?oc=5"
-    },
-    {
-     "source": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcl84eXpvcnl2T25WZlNSNUM4MVJkcGdjZEx3UFJPVGdXZ0NrX1NGOFQtRlZ1ZWJIVGVoZVVPRTZyWjZsX2FzOUtkeUxkTGUtWEhKX3lrRXJQSHctVy1RZzl2NUZjR2Q2aHo1VjFpRGJaTFlvZjFITUt3eUkwcDFEZkR3aU03NW9xVUh5RU5B?oc=5"
-    },
-    {
-     "source": "The Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUjVvbmVmREpxWDU3Ny1ZZHFxdUFfcFhQUTd0UVlHMnFMYnpuSW5DaTIxWWV6bEg4WW1tMUFuTUxUM29wWEZPbXp2QmZlc0RhdEtWZlhxUmFBV05BRmxUNzBMbUpxUWppSUlnU1BBSWRPLWdsYTRJRFhMbldtMEdOdi1QOXRwcXhFYnBmXzZmWUJlOEJ0clRUalRrSUh3VmNLLXJZVklGWmpqMHNNSjB6aDlFeFRLT3I1eXBfZW5xU2JtMHJVMGVHYlJB?oc=5"
-    },
-    {
-     "source": "Firstpost",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcy1VMkhTc3ZKVmdQako3N1dHaDYyc2NNczFoZUEwZTVFT1l0NFJRRWRCUEZYZEJrNUhvbXJlZVJIOHUyZXlKZEZ5Q2EyenIzaTFIS1pIRHhaTWtCYlR3WUUxTXFmX0cteGdIYkFTVDlJVzVGQ2dpM2pZLVhfeDlHSERYMk9zVnNpbFdyTk92eVAxUFdBRWR3VDluNXN0U1pwczFPOUs0Yk8yX0FTTkZoRHpUdUQ4OU1lZkR2aW92dTNhT1VGMUF3YUFJNnZrNXVSWDdNVHVDTFdTQXZCTzZr?oc=5"
-    }
-   ],
-   "dedup": true
-  },
-  {
    "id": "3ead94264616",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNanRjcWUzWEJYdkJ5TmJpWkU4LXd3Y0lSWS1tUlZDY0lBZHhBS3FDTm9nZVNRenRNYm9IbExCUWtHdEUtbE8wZ3Vma3M1SG8xM1RIN091YjhteWR1OWhZeFUtRlozT1RfejZzblA1eTlJOEk0ZzNJdUdrdzFQLTVpSWZmbEdITDY3b21jVVRDQnJYQjdXT3RpSjRTU21SN2F2U1FBbEdqLUVsdy1MaFJPNTRIajhZSEpEODNNNEV6YjhPWnZQRWVhVThZQWVpd1IwRHVOZ1RYeXE5aHB0T0Y2cXk1WDE0aktfQjc1eGpMcXozcHFz0gH6AUFVX3lxTE1NbGdRZmhFNUZid2J6NWF0S2toR1JhNUYxajlpZm5GUmIwWkU2TlVJdGdLUy1teXQ0Z3ZabVNha0pVNWJqQ0Uxekw2c0ZreXU3cFhBUEZjMXJaMEVvNVpPRFJmQjluNXVfeWs1dXRRdnMzZGRZXzF5TWNBb2ZISnNibGM1eXVvenQzVEN5T1AtejNXQ05nNE95WmdralRzRHpRTXNoZ2hWbGFucWJuMGFKdzdCY1B0Q0hjYVU5N0MtZnQ4Z1YtRnBteDkwRVRwQkdyQXh5VWNVWUFFOUZPSzRTMjR1MFdSZjhxNXYtd0JtUFh6TTRCRDgwNmc?oc=5",
    "source": "India Today",
@@ -2624,6 +2878,10 @@
     {
      "source": "TechGig",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2ZxY3dhc2hQTTZSSG83QWg5Uy1oOFk3MmNnb3Q5V0tVN3ZuTTdLQjRhSHM1NkFKbHZuT1pnaHFTbGRTc0VsTG5uTTVmZzNjcXljWkV4eVQxcVJObG9oX3p4ZkNUYnJNaDRGYTM1UGNaVFdsdUNKYjd4cWIweFktTTZzWUFWYkJ4Y0w4ZnNhOFdEd1F5RWJ4WURQUmVmUQ?oc=5"
+    },
+    {
+     "source": "TechGig",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2t5RWhIVy1KODY0YzdFdVA3ZjIwUTJ1aVlhNnU5cmlHM2g0Rkx0bXUzUDVpNERBZkw4bG96TzNmNjNmVFFTcWJwTy1qak41aUk4d0VITGthaXo3Sk1BSGpwbGpsRFgyYk9tYnNOU2dTZFNIaDBEXzdqQ0dkengydnAzbnpDS1l1ck5icUFvR3BqdEpOUnpmUEZJVjIyNXNzOE1aNlNqR2xHR2h4?oc=5"
     }
    ]
   },
@@ -2640,7 +2898,33 @@
    "companies": [],
    "importance": 5,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "news.sbs.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55WG9NdTRrNzlTX21PZ0wyd2YyX0FJRFlIX05sRDZnbG1CMzY1V2gyMmNhZG9hUTVzM0VqRUZsWEE4MDdsMXhRYVhyRnM1QXd5S0pKNzNTSkhNSU13UTNSWkxCbldfNmx4dWtqNlFn?oc=5"
+    },
+    {
+     "source": "Firstpost",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcy1VMkhTc3ZKVmdQako3N1dHaDYyc2NNczFoZUEwZTVFT1l0NFJRRWRCUEZYZEJrNUhvbXJlZVJIOHUyZXlKZEZ5Q2EyenIzaTFIS1pIRHhaTWtCYlR3WUUxTXFmX0cteGdIYkFTVDlJVzVGQ2dpM2pZLVhfeDlHSERYMk9zVnNpbFdyTk92eVAxUFdBRWR3VDluNXN0U1pwczFPOUs0Yk8yX0FTTkZoRHpUdUQ4OU1lZkR2aW92dTNhT1VGMUF3YUFJNnZrNXVSWDdNVHVDTFdTQXZCTzZr0gHkAUFVX3lxTE10dlRtX2x5V2RVZGdPd3VUYTJWbWF1My1VRGFSWk1OZEh5UzA2QUJRSkhCUlAtUEVVT1BzRTBOOHpLMmUwUjJWTEpZTm1VeWNVdEpnaVI0U0ZFZ3lWTFZDNHcwWEtueDJCZ09taEUxb0s3Rno2Ml9pcThjaVNNcDh3NDFpOGZuTTN4bWJTbWVmZUhrR2xvTEl1Q2lGRTMyS2ZDXzNMei1vUkk5alZVUVVLSUFtcWtOdEczRVRKRnU1UktFczAteGNfZHlTWC1hUVZPb0E4alBOWEEtS2VfaXRvZS1NZg?oc=5"
+    },
+    {
+     "source": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcl84eXpvcnl2T25WZlNSNUM4MVJkcGdjZEx3UFJPVGdXZ0NrX1NGOFQtRlZ1ZWJIVGVoZVVPRTZyWjZsX2FzOUtkeUxkTGUtWEhKX3lrRXJQSHctVy1RZzl2NUZjR2Q2aHo1VjFpRGJaTFlvZjFITUt3eUkwcDFEZkR3aU03NW9xVUh5RU5B?oc=5"
+    },
+    {
+     "source": "The Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUjVvbmVmREpxWDU3Ny1ZZHFxdUFfcFhQUTd0UVlHMnFMYnpuSW5DaTIxWWV6bEg4WW1tMUFuTUxUM29wWEZPbXp2QmZlc0RhdEtWZlhxUmFBV05BRmxUNzBMbUpxUWppSUlnU1BBSWRPLWdsYTRJRFhMbldtMEdOdi1QOXRwcXhFYnBmXzZmWUJlOEJ0clRUalRrSUh3VmNLLXJZVklGWmpqMHNNSjB6aDlFeFRLT3I1eXBfZW5xU2JtMHJVMGVHYlJB?oc=5"
+    },
+    {
+     "source": "Firstpost",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcy1VMkhTc3ZKVmdQako3N1dHaDYyc2NNczFoZUEwZTVFT1l0NFJRRWRCUEZYZEJrNUhvbXJlZVJIOHUyZXlKZEZ5Q2EyenIzaTFIS1pIRHhaTWtCYlR3WUUxTXFmX0cteGdIYkFTVDlJVzVGQ2dpM2pZLVhfeDlHSERYMk9zVnNpbFdyTk92eVAxUFdBRWR3VDluNXN0U1pwczFPOUs0Yk8yX0FTTkZoRHpUdUQ4OU1lZkR2aW92dTNhT1VGMUF3YUFJNnZrNXVSWDdNVHVDTFdTQXZCTzZr?oc=5"
+    },
+    {
+     "source": "Financial Express",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeUV3Z1hfTmRHeFBrOXI1ZGtYdDRlV1Z5T05Tc1B2M3h0cFJ3QTRYRU5jVzBiazRpQ0JNQkZDbzNGUjVtcXFsT1hkQ091dWlVMFJNSjFSYmE1VHJuaTF4RlVtaGh3TEdTUFVhNXp3WW11elRiQU4wSUZNUXExdnZKVWlZb2U2OTJ3Ymt0dUJDTVE3ODllaVhMb3BoeDY3c1FKX3FaVG1VMkFreUtVeENsakhKaHNDWlpYM3NoZFFTUjFrMlppUVVlUzJLUGFOaEFJYW9kNmJyNXdFX2s3ZERV?oc=5"
+    }
+   ]
   },
   {
    "id": "c5460ef783d6",
@@ -19083,201 +19367,6 @@
     "OpenAI"
    ],
    "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "f4256db0014a",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTFM5cnNsaGNIMzZfVDNWZ19qWUg3c0UtNVZLdUdMbzc4ZS1uTGJ0VnN2dFItbVV5Q0VCMno4RGxNV05nQWd3ZDhlaVFIT3JZS0JMVFpMaUR0VlR5TGFROXpZMGwxUXBYdE9YUmtpZlZ5RVVSX0VYN1EzR2RTWW1UX0FGWHFxZVB0OUNvcEpPdDdvRUJMazNjdVRkM1RIdzA?oc=5",
-   "source": "The Decoder",
-   "published": "2026-11-14T16:50:52+00:00",
-   "title": "Anthropic says outdated prompting habits are slowing down Claude Opus 5.5",
-   "text": "",
-   "title_th": "Anthropic ชี้การใช้ Prompt แบบเดิมทำให้ Claude Opus 5.5 ทำงานช้าลง",
-   "summary_th": "Anthropic ระบุว่าผู้ใช้งานที่ยังยึดติดกับวิธีการเขียน Prompt แบบเก่าส่งผลกระทบต่อประสิทธิภาพการทำงานของโมเดล Claude Opus 5.5",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "e89c42888406",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKejNmMEZTMkpxNnRzMnlsSDloc0YyQktVM0IwUFBSeGpadmZ6UERsNnhwQi1FdVNZcFZ4Z1Vtd1RDQjViaUFjM2h6dmc0bjRTWG1XUlA2U2tCRWxNUXhOUll5c1hVanA5bUlqbXZCb3doV3E2?oc=5",
-   "source": "The New Stack",
-   "published": "2026-11-14T15:18:05+00:00",
-   "title": "Anthropic wants you to build on Claude. There’s a catch.",
-   "text": "",
-   "title_th": "Anthropic ผลักดันการพัฒนาบน Claude แต่มีเงื่อนไขที่ต้องพิจารณา",
-   "summary_th": "Anthropic พยายามดึงดูดให้นักพัฒนาสร้างแอปพลิเคชันบนแพลตฟอร์ม Claude แต่มีข้อจำกัดหรือเงื่อนไขบางประการที่นักพัฒนาควรทราบ",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "52609353fa52",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xw4ue3/why_dont_we_have_national_open_ai_models/",
-   "source": "r/LocalLLaMA",
-   "published": "2026-11-14T15:17:07+00:00",
-   "title": "Why don’t we have national open AI models?",
-   "text": "Deepseek spent about $6m on 4.1 apparently. Published all of their work. US gov says don’t trust China, blah blah… As a US citizen why are we not training national open source? The cost is nothing compared to the budget, solves security issues, and prevents monopolistic practices on token pricing submitted by /u/Strange_Test7665 [link] [comments]",
-   "title_th": "ทำไมเราถึงไม่มีโมเดล AI แบบโอเพนซอร์สระดับชาติ?",
-   "summary_th": "มีการตั้งคำถามถึงความสำคัญของการที่รัฐบาลควรสนับสนุนการฝึกโมเดล AI แบบโอเพนซอร์สเอง เพื่อความมั่นคงปลอดภัยและลดการผูกขาดจากบริษัทเอกชน",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "DeepSeek"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "f57464ef9a63",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xw2ogq/the_lawyer_who_posts_here_about_his_v100s_got_his/",
-   "source": "r/LocalLLaMA",
-   "published": "2026-11-14T13:41:12+00:00",
-   "title": "The lawyer who posts here about his V100s got his story picked up by Tom’s Hardware",
-   "text": "submitted by /u/General-Spite1222 [link] [comments]",
-   "title_th": "เรื่องราวของนักกฎหมายผู้ใช้ V100 ถูกนำเสนอใน Tom’s Hardware",
-   "summary_th": "เรื่องราวของผู้ใช้งานที่ใช้การ์ดจอ V100 ในการรันโมเดล AI ได้รับความสนใจจากสื่อเทคโนโลยีอย่าง Tom’s Hardware",
-   "category": "อื่นๆ",
-   "companies": [],
-   "importance": 1,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "6b0ec1392575",
-   "url": "https://news.google.com/rss/articles/CBMi8gdBVV95cUxQV0I1TTFRLVJuWDh3SC1XT0lkUFNqQ3NfYjZfNE9mSmZvVlNYWld5d3kySV9La0FZLWMzQUxoR1FHUGFtZWlCNDJwaUtuXzdGMHpkQVNsVDJXSXd4Wk9CUmtaWEw4SHhUZ2xIZDdzRnEwY0ZYamlTb3JJSzg2MDBMVEcwWENORzM4YmRFd3lSQkwwaVhSeVA1UEFkQnZYMjdzUlNIRFdJcmRVOGxNVGhORjFiMmt3MXlRSXoxNkZnU0g2SnFrSHN2dDEwZEJpS1Z0VVlTalNCRGp0SU9Xb2dYVk9wZzd6R0FodElzZXZ3blZfb0tYbTBSX0NqV3lGM3Bfbm9YWFB2LUdOMzJkanJuSDVCMy1yZl9CMEVzRWs2S1BHMy1tbWpEUUJ3Mld0RVdXR0JkSXBZOFQ0RGtPRDYyRnJlUkVRa19UOTFxeUpSRTRpNVZhS0tZbnVXZHFkZTVKQk4xY0pOU0MzOXROdmFtQUZhMk1rckYtYWVQZGdfMURXU2kyVFFSbDZRYzhuejRhZjhINW5HVEgxMjRzb1hZckhWdGlSQWRHSUZNXzJBRFJiSl85RlJlMm5uZWJyX3dXSXhVVk0yOHVmSlFrdlRoWjZwb3BKZjI3UVFWTW9fS3VNbld5Z19QUlVzZlRyckJRV2liUVhTRlRpYktzVWZkbXFuUmxzMjQ2VWQ0OURUQ2d5MXQ1MC05MEFjYTNzRHlJbUZIb3JDWW1TaDA1QU9icnlCR19ZOWdHR1ZITlBrN0FwVUhvdndxZW5kM0hGbmtjQ3lSZk5SRGhEVUZDdVpET3J1VjVNTmxXQ2RwaTEyMm1GYnJ1MU1jd1o3R3c3bjVMVDU2ZWRZSElYRnBsM3lBNXdhOTZuaXU2SXdBcGlhZmZMTGtmQUVRci1rbmpfTzJWamlKd2xSejJiZWtUdUR1NFBGbE5hVmlBd3FNTGxZMXhmNV9fWFNvZ25EbGVpd3JqTXlBeERUcXFSejdrOGJBTEJCLWQ5SVRobHVsUExBdnFoLUM3SWhyUU1ydml1UkV1ZUJfSmgyVDN6MkpTOWl6dVRfRmkwOVJXUVd1eXRoN1cxY3pFRzM1R2l1VFpmSU5GREh1MTRDUWdJNzZPVUpqZGlMeHVXLWlDcTh1OTVVUlo1UE9ReHhDVFFxT2Jlb1UzaEFuU3Q1WnhhMVVCRmhnQnVrOGJFalJiMWdlOGQxa2txLUJncjY0clFGZHRSMkZHQTBUVDFHVUxaRXl3Ny1tUVJ5dnFNU2U3UFM1aHRTRXFBM2dQeVlxaGo0M05ISzNKdm1oVTJ1MjlQNi1UTF9HN3hKWElhRWFHeFJ2Z3ExMmlwZw?oc=5",
-   "source": "Facebook",
-   "published": "2026-11-14T13:00:04+00:00",
-   "title": "‘เฟด’ เตือน ‘ความเสี่ยงเอไอ’ พุ่ง ขึ้นแท่นภัยคุกคามเสถียรภาพการเงินอันดับ 1 . ธนาคารกลางสหรัฐ (เฟด) เปิดเผยรายงานชี้ว่า ความเสี่ยงที่เชื่อมโยงกับอุตสาหกรรมปัญญาประดิษฐ์ (AI) ได้กลายเป็นภัยคุกคามอันดับหนึ่งต่อเสถียรภาพของระบบการเงินโลก . ความกังวลดังกล่าวเพิ่มขึ้นอย่างก้าวกระ",
-   "text": "",
-   "title_th": "เฟดเตือนความเสี่ยงจาก AI กลายเป็นภัยคุกคามอันดับ 1 ต่อเสถียรภาพการเงินโลก",
-   "summary_th": "ธนาคารกลางสหรัฐฯ รายงานว่าความเสี่ยงที่เกี่ยวข้องกับอุตสาหกรรม AI ได้ยกระดับขึ้นเป็นภัยคุกคามสำคัญที่สุดต่อเสถียรภาพของระบบการเงินโลก",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [],
-   "importance": 5,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "b79d4108c329",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Y1luVGJIV1JzemJ2UTRhRlF0WDJLbVVnVUlQUGZOSEphNFYxN1hWUHQwS2lxQzBIRndSMDNrN3B2T3dkbDZVOVdyUjV3T1RxNXo3M0tR?oc=5",
-   "source": "Thansettakij",
-   "published": "2026-11-14T12:45:00+00:00",
-   "title": "เปิดแผนขยายผล AI ภาครัฐ ปั้นแอป ‘ทางรัฐ’ บริการประชาชนจุดเดียว",
-   "text": "",
-   "title_th": "รัฐบาลไทยเดินหน้าขยายผล AI ผ่านแอปฯ ทางรัฐ",
-   "summary_th": "ภาครัฐไทยมีแผนนำ AI มาประยุกต์ใช้ในแอปพลิเคชัน 'ทางรัฐ' เพื่อให้บริการประชาชนแบบจุดเดียวเบ็ดเสร็จ",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "03d4a5eb400b",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xw0xeu/how_long_are_we_gonna_depend_bunch_of_model/",
-   "source": "r/LocalLLaMA",
-   "published": "2026-11-14T12:10:50+00:00",
-   "title": "How long are we gonna depend bunch of model creators (like Qwen, Gemma, NVIDIA, etc.,) for ~100B models?",
-   "text": "I think we're fine till 2027 with models(~100B .... Qwen 4.X & 5, Gemma-5, NVIDIA would release some Medium/Big size 25-200B models). After that it's gonna be critical, as many model creators are increased/increasing model size to 300B+. Future trend probably gonna be around 500B. That size range is not suitable for Unified 128GB Devices or 128GB RAM + 24-32GB VRAM(Q4 won't fit). Here some models with increased sizes. DeepSeek-V4-Flash-0731 ( 284B ) - DeepSeek-V4.1-Flash-1017 ( 552B + 196B Engram) Ling-3.0-flash ( 124B ) - Ling-3.1-flash ( 560B ) MiniMax-M2.7 ( 230B ) - MiniMax-M3 & MiniMax-M3",
-   "title_th": "อนาคตของการพึ่งพาโมเดลขนาดใหญ่จากผู้พัฒนาหลัก",
-   "summary_th": "การวิเคราะห์ถึงความท้าทายในอนาคตเมื่อโมเดล AI มีขนาดใหญ่เกินกว่าจะรันบนอุปกรณ์ทั่วไปได้ และความจำเป็นในการหาทางออกสำหรับโมเดลขนาดกลาง",
-   "category": "งานวิจัย",
-   "companies": [
-    "Nvidia",
-    "DeepSeek"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "f5683dca51e8",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPazhSUDNlQTFlYWRkVkd2VS1sTnBXVnpxbFVlZUtjTUVDVGhfb250bVRnVGpTQ3VObVpmZldLRTZfUUQ1SmNKb0xkX1NFdy1ySnRKWW52Ym55QTlOSFZfYkZlZUswT0dwbGJmMUxQMlg4elkxNTdOVjlQOU9samhkM25QaGpJaDNfODJSbVNNNno2WlFmb1RRbUlmV1VSNzV4QWZibTNka0tlVl9oejFPY2FRSmx4anVvRVo00gHAAUFVX3lxTFBhRnljRnQyUVNvZmRMeERDOUZ2bEhucVV4RDhYNWt2NVlscE1mMzBlS1FWZk13SE9XcU9ZWXc2dEpPWjNmTmc0NlI2aDZrVElwa0xHZWkzVWZWVFU5eHhIX2hiYlR1N2hvSGlieHBWWV8wcGxkNzdXMVVjankwSXAtd0Y0MEl0ZVktbkpVZWM0M0tWUHhXMlI4SUliRWNJS1c4dHViWUxJTi1ab090TFc4aDQtTlBfSkN6S0lLazB4bg?oc=5",
-   "source": "ETV Bharat",
-   "published": "2026-11-14T12:08:02+00:00",
-   "title": "Google Launches Gemini 4 Hydrogen, A Faster AI Model For Everyone",
-   "text": "",
-   "title_th": "Google เปิดตัว Gemini 4 Hydrogen โมเดล AI ที่เร็วขึ้นสำหรับทุกคน",
-   "summary_th": "Google เปิดตัวโมเดล AI รุ่นใหม่ Gemini 4 Hydrogen ที่มุ่งเน้นการเพิ่มความเร็วในการใช้งานสำหรับผู้ใช้ทั่วไป",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Google"
-   ],
-   "importance": 5,
-   "ai": true,
-   "also": [
-    {
-     "source": "JournalArta",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbUZvWHZNaXM5NVVCM3Y0YUJUeTllZGhybHpWLVBXTUQ4OEJCRGMxNFdRR2hSbTNHbTlVQU4tZWkwWFV1YnBkNElOdHFDZzZfWnpDWTJ1QWJUeFFuVjg4UndKME1uNk5xVHF6WXRGRTJfQWtXU0ZJMGdXSERiandvLW1ZNTJOeUMtdlA5azZJTmktLVpDcG45aC13?oc=5"
-    },
-    {
-     "source": "Google DeepMind",
-     "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
-    },
-    {
-     "source": "OpenRouter (โมเดลใหม่)",
-     "url": "https://openrouter.ai/google/gemini-4-hydrogen"
-    }
-   ],
-   "dedup": true
-  },
-  {
-   "id": "5b775cbfc990",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbFlnRnJCb1c5bGJhMjdzZ3NwMzB2R0F1S1Rhd0Zyd1JRVldIMzUzdUZ0UXZWS3lqQXo4Z3NjVnE3Rnl5amJvQUF4SGZ0dXljT19iU3ZnU3ZRWU4tNHo2RGZBaEtuOWI0MDFnZlZCZVhVdndVU2IwRzhjZHBtb1VFZ1dCT2pvNEZDNUN5Zk5vSWhwNUU4VFpLUWZBZjl6ajBPcUVCOU1KWnZLT1FkYmh0amduRldyRTNNU1FlbEwwc0o3Mkk4bWlrVm1pdVJrTWpWN0FCdkJ3Rkp2VWItQUQxdHlnc1pSdzFZb19R?oc=5",
-   "source": "Stocktwits",
-   "published": "2026-11-14T12:03:53+00:00",
-   "title": "Salesforce Unveils Koa AI Model With NVIDIA To Power Agentforce – What Investors Need To Know",
-   "text": "",
-   "title_th": "Salesforce จับมือ NVIDIA เปิดตัวโมเดล Koa AI ขับเคลื่อน Agentforce",
-   "summary_th": "Salesforce ร่วมมือกับ NVIDIA พัฒนาโมเดล Koa AI เพื่อเพิ่มประสิทธิภาพให้กับแพลตฟอร์ม Agentforce สำหรับองค์กร",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Salesforce",
-    "NVIDIA"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "c4c241bc674e",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xw09tu/ibm_trains_two_small_open_models_to_ignore_orders/",
-   "source": "r/LocalLLaMA",
-   "published": "2026-11-14T11:33:26+00:00",
-   "title": "IBM trains two small open models to ignore orders hidden in documents",
-   "text": "I like this. Prompt injection is a bit issue with small models submitted by /u/mawcopolow [link] [comments]",
-   "title_th": "IBM ฝึกโมเดลขนาดเล็กให้ป้องกันคำสั่งแฝงในเอกสาร",
-   "summary_th": "IBM พัฒนาโมเดลขนาดเล็กที่สามารถป้องกันการโจมตีแบบ Prompt Injection ซึ่งเป็นปัญหาสำคัญในการใช้งานโมเดลขนาดเล็ก",
-   "category": "งานวิจัย",
-   "companies": [
-    "IBM"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "7256a5307116",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xvysss/sensenovasensenovaloop9bpreview_hugging_face/",
-   "source": "r/LocalLLaMA",
-   "published": "2026-11-14T10:02:25+00:00",
-   "title": "sensenova/SenseNova-Loop-9B-Preview · Hugging Face",
-   "text": "Very interesting model/architecture. Seems to match Qwen 3.5 27b overall at only 9b parameters. Could be useful for some and it looks like it’s not even fully cooked yet. I haven’t tried it yet. I’m not sure if it’d be slower than qwen, it’s smaller but inference parameters are ~15b and it also has mtp so idk. If you try it share your experience. submitted by /u/barbear22 [link] [comments]",
-   "title_th": "เปิดตัว SenseNova-Loop-9B โมเดลขนาดเล็กประสิทธิภาพสูง",
-   "summary_th": "โมเดล SenseNova-Loop-9B จาก Hugging Face ถูกจับตามองเนื่องจากมีสถาปัตยกรรมที่น่าสนใจและให้ประสิทธิภาพเทียบเท่าโมเดลขนาดใหญ่กว่า",
-   "category": "โมเดลใหม่",
-   "companies": [],
-   "importance": 3,
    "ai": true,
    "dedup": true
   }

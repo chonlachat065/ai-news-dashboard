@@ -1,54 +1,51 @@
 {
  "version": 3,
- "updated_at": "2026-11-28T16:52:36+00:00",
+ "updated_at": "2026-11-28T23:39:32+00:00",
  "model": "gemini-3.1-flash-lite",
  "digest": {
-  "generated_at": "2026-11-28T16:52:36+00:00",
-  "headline": "ความเคลื่อนไหวสำคัญของ Anthropic ทั้งด้านประสิทธิภาพโมเดล การเติบโตของราคาหุ้น และข้อถกเถียงเรื่องการควบคุมพฤติกรรม AI",
+  "generated_at": "2026-11-28T23:39:32+00:00",
+  "headline": "ความเคลื่อนไหวสำคัญในอุตสาหกรรม AI ทั้งการแข่งขันด้านประสิทธิภาพโมเดล การขยายตัวทางธุรกิจของ Anthropic และประเด็นความปลอดภัยของระบบ",
   "points": [
    {
-    "text": "Anthropic เผชิญความท้าทายจากคู่แข่งอย่าง OpenAI ที่พัฒนาโมเดลประสิทธิภาพใกล้เคียง Claude Opus 5.5 ในราคาที่ถูกกว่า 5 เท่า รวมถึงกระแสวิจารณ์เรื่องการควบคุมพฤติกรรมโมเดลและการนำอุดมการณ์มาใช้ ซึ่ง Anthropic ได้ออกมาชี้แจงและปฏิเสธข้อกล่าวหาดังกล่าว",
+    "text": "การแข่งขันด้านประสิทธิภาพโมเดลเข้มข้นขึ้น โดย OpenAI พัฒนาโมเดลที่ใกล้เคียง Claude Opus 5.5 ในราคาที่ถูกกว่ามาก ขณะที่มีข่าวลือว่า Claude Sonnet 5.6 มีประสิทธิภาพเทียบเท่ารุ่น Opus 5.5 แล้ว",
     "ids": [
      "93d66cbbb378",
+     "a48269ded5b2"
+    ]
+   },
+   {
+    "text": "Anthropic เผชิญกับประเด็นข้อกล่าวหาเรื่องการปรับแต่งพฤติกรรมโมเดลและการจำกัดขีดความสามารถในการวิจัย ซึ่งบริษัทได้ชี้แจงถึงข้อจำกัดในการฝึกฝนและยืนยันความปลอดภัยผ่านการทดสอบ Siren",
+    "ids": [
      "0be702697e26",
-     "66d63c8032f2",
-     "8a4ea137eb7a",
-     "90811f18e5b5"
-    ]
-   },
-   {
-    "text": "ราคาหุ้นของ Anthropic ปรับตัวสูงขึ้นอย่างมีนัยสำคัญจนกลับมายืนเหนือราคา IPO ได้สำเร็จ ท่ามกลางความสนใจจากนักลงทุนในกลุ่มลูกค้าองค์กรที่สร้างรายได้สูงและมุมมองเชิงบวกจากนักวิเคราะห์ใน Wall Street",
-    "ids": [
-     "f2bb68707198",
-     "bbd3b66b4887",
-     "9b06ddd3eb8a",
-     "f806a5a3e3ca",
-     "637ca939b362"
-    ]
-   },
-   {
-    "text": "Elon Musk สั่งให้ xAI เน้นธุรกิจเช่าจีพียูให้คู่แข่งอย่าง Anthropic และ Google แทนการพัฒนา Grok พร้อมเผยว่า Grok อาจมีประสิทธิภาพในการเขียนโค้ดเหนือกว่า Claude ในบางกรณี",
-    "ids": [
-     "dd3ef2845756",
-     "8e7f4378342c",
-     "a0f5c93585d4"
-    ]
-   },
-   {
-    "text": "Claude ยังคงสร้างความก้าวหน้าทางเทคนิคอย่างต่อเนื่อง เช่น การแก้โจทย์คณิตศาสตร์ที่ค้างคามานาน และการพัฒนาโครงการ Siren เพื่อทดสอบความปลอดภัยในการใช้งานโมเดล",
-    "ids": [
-     "d6a11aa55282",
+     "de32ca29a829",
      "6b15eb61a259",
+     "66d63c8032f2",
+     "90811f18e5b5",
      "81e15d1cd449"
     ]
    },
    {
-    "text": "ความเคลื่อนไหวอื่นๆ ในอุตสาหกรรม AI ได้แก่ การเปิดตัวอุปกรณ์ Edge AI จาก Geniatech, การพัฒนาโมเดลแปลงเอกสารของ Amini, และความมุ่งมั่นของ Sakana AI ในการเสริมสร้างขีดความสามารถทางอุตสาหกรรมของญี่ปุ่น",
+    "text": "ด้านธุรกิจและการลงทุน หุ้นกลุ่ม AI ฟื้นตัวแรงหนุนตลาดสหรัฐฯ ขณะที่ Anthropic กำลังขยายฐานสู่ตลาดออสเตรเลียและเตรียมตัวเข้าสู่ตลาดหลักทรัพย์ท่ามกลางความสนใจจากนักลงทุน",
     "ids": [
-     "71ff59a5e755",
-     "3973f080fe72",
-     "1393cd7e3ab5",
-     "a558c6ba01a7"
+     "2702321a5913",
+     "51190f73fa09",
+     "f2bb68707198",
+     "984490966451",
+     "9b06ddd3eb8a"
+    ]
+   },
+   {
+    "text": "Elon Musk ปรับกลยุทธ์ xAI โดยเน้นธุรกิจเช่าจีพียูให้คู่แข่งอย่าง Anthropic และ Google แทนการมุ่งเน้นที่ตัวโมเดล Grok เพียงอย่างเดียว",
+    "ids": [
+     "dd3ef2845756",
+     "8e7f4378342c"
+    ]
+   },
+   {
+    "text": "ความก้าวหน้าทางเทคนิคอื่นๆ ได้แก่ Claude ที่สามารถแก้โจทย์คณิตศาสตร์ระดับยากได้สำเร็จ และการเปิดตัวอุปกรณ์ Edge AI รุ่นใหม่จาก Geniatech ที่รองรับการรัน LLM ในระดับท้องถิ่น",
+    "ids": [
+     "d6a11aa55282",
+     "71ff59a5e755"
     ]
    }
   ]
@@ -141,7 +138,7 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "count": 12,
+   "count": 13,
    "error": null
   },
   {
@@ -165,7 +162,7 @@
   {
    "name": "ข่าว AI ไทย (Google News)",
    "ok": true,
-   "count": 8,
+   "count": 13,
    "error": null
   }
  ],
@@ -793,9 +790,239 @@
   "699b5cc4f985",
   "67bf3b762a23",
   "dd0d87c8b748",
-  "9c7ad1deed60"
+  "9c7ad1deed60",
+  "20aa1df59eca",
+  "3ba4c445ebfa",
+  "c1554ceee74e",
+  "600ab6fdd625",
+  "434c915bb658",
+  "ff385ee1f030",
+  "7441c59b5063",
+  "7e715ff0c631"
  ],
  "items": [
+  {
+   "id": "51190f73fa09",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYnFwenZ0anN3aXd4eTZDZTdIRXMtbXBVUWhOSnk1bWtjQjY0TXBSRU5USHJKQWEtaU9WMmg3NTJRVUg0cHVGU0NCRmFtQXRhalZ2c2t3Nng4Tkg5TVlSSWZnYzlwV2JsMTVDMUtWNkJ1amlHbkpGM3Q0bmR4ZDJBZjNKMmVaZ3hnVHZKNkJzNkI4WjFYd3Q0MnVKREZxSGs?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-11-28T21:08:28+00:00",
+   "title": "What Could Anthropic (ANT) Gain From Its Australia AI Hub And Cybersecurity Push?",
+   "text": "",
+   "title_th": "Anthropic ขยายฐานสู่ตลาดออสเตรเลีย มุ่งเน้นด้านความปลอดภัยไซเบอร์",
+   "summary_th": "Anthropic กำลังพิจารณาถึงประโยชน์จากการเปิดศูนย์ปฏิบัติการ AI ในออสเตรเลีย โดยเน้นไปที่การขยายขีดความสามารถด้านความปลอดภัยทางไซเบอร์",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "230275dc41d9",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ienYzWTJsVGo5VFVFLWNCWkJMUFMyRVpIZUZhanVWQkFGcnJRdnhNMXhHZnpMM1IyV1h2U181MkRfbTF1b0JhM2VhZmRzbEFRVlF4eC1JcmpoRVY0RTI5dG5scllZcFY3M3J0bGhlRzNTdkRVbXc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-11-28T20:25:00+00:00",
+   "title": "Dating App CEO Accuses Claude of Secretly Stripping Skin-Tone Filters From Matchmaking Code",
+   "text": "",
+   "title_th": "ซีอีโอแอปหาคู่กล่าวหา Claude แอบลบฟิลเตอร์สีผิวในโค้ดจับคู่",
+   "summary_th": "ผู้บริหารแอปหาคู่รายหนึ่งได้ออกมาตั้งข้อสังเกตว่า Claude มีการแทรกแซงโค้ดที่เกี่ยวข้องกับการกรองสีผิวในการจับคู่ผู้ใช้งาน",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "de32ca29a829",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZUM1dV9VeEdYSEhGMU1NUDJ1T2VnT3hWRHdDRG5MYnlaU0htaTRCek1xMlV1NUdwZVF6cjVrMmdzdnlDLVBlY0F0c0xUSm9mVW5xZFpGNHR3d2xpTEZFbkhqWXRJQXFZdS12dmtrcXg3d0p3akVZTXNkR3ZLSU5TTFA5TGlZVkwtNGVwQw?oc=5",
+   "source": "NeoTeo",
+   "published": "2026-11-28T19:40:07+00:00",
+   "title": "What Anthropic’s Siren found in Claude sandbox escape tests",
+   "text": "",
+   "title_th": "ผลการทดสอบความปลอดภัย Claude ผ่านการทดสอบ Siren",
+   "summary_th": "มีการเปิดเผยผลการทดสอบความปลอดภัยของ Claude ผ่านการทดสอบการหลุดออกจาก Sandbox ที่เรียกว่า Siren",
+   "category": "งานวิจัย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "480d89fd0380",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGNjdSODh1LUE4Mk5nT3ZNbmlFSGI2b2Q1MGVuUURudDNTU2tlU2pWVk1mclpmOXBGUHJwRTJUNnlDalZaM3U3WU9QZjVoV2tFMXpZR2pjSGROR0M3UTBXbWtaTVhmYm5SRTdZdnBVNjhyZjZUeUlfaWN5dlk?oc=5",
+   "source": "Crypto Briefing",
+   "published": "2026-11-28T19:37:37+00:00",
+   "title": "Leopold Aschenbrenner’s fund takes a brutal quarter while still paying for Claude",
+   "text": "",
+   "title_th": "กองทุนของ Leopold Aschenbrenner ประสบภาวะขาดทุนแต่ยังคงใช้บริการ Claude",
+   "summary_th": "กองทุนของ Leopold Aschenbrenner เผชิญกับผลประกอบการที่ไม่ดีนักในไตรมาสที่ผ่านมา แต่ยังคงมีการใช้งานโมเดล Claude อย่างต่อเนื่อง",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "91a72ab14fb3",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcGtpNlAwcUhFcXJ4enIxSTVSV0JHQjkxSHk3cmJWS3BhZ280dllWempsTFZFTkx2Y3NfNFRZYVF4RDVSYkdYUHJQQV9wUDBma3FGNUtuWTJnaGJVcEswV3UyaXhPZjdEdk1xTzVGRFh5LWxGMWNZb3dYbmxMT25WeVU1ZUNTdjNlMDFHdml2WEdNUkRGZFBrbDlRNmdkQndBZmVMbk9YUlpxUlJIQ2pUTW5B?oc=5",
+   "source": "Coinpaper",
+   "published": "2026-11-28T19:36:28+00:00",
+   "title": "If OpenAI & Anthropic Can Break Bitcoin, What Happens to the Global Banking System?",
+   "text": "",
+   "title_th": "วิเคราะห์ผลกระทบหาก OpenAI และ Anthropic สามารถเจาะระบบ Bitcoin ได้",
+   "summary_th": "บทความวิเคราะห์ถึงความเสี่ยงที่อาจเกิดขึ้นกับระบบการเงินโลก หากโมเดล AI จากบริษัทชั้นนำมีความสามารถในการเจาะระบบเครือข่าย Bitcoin",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "71602710c560",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaFJYQm5xYVl3WkdkODFDSGVQYU9SNWVKLVdFXy02VmtjWGwzSmhkWUgtWnZWbWJ2T2Y5VXZlNEFJSXJET2cxNjJiU2VVY1lqa2VaZzdYZHlwdjA5dHZxY3RpOGdzd1ZWaGJuMENrNGg0QU50SVpsQk10NEFiaEhudER3VW51UDIwX2lvbXNhdHdLUVM5VHBDUG1Pc0xhbEFCMl9Vd2V1blJmZ2MydHFiWVh1YmpKV0lZREFienFZTDhoZXVhd29JQ1NqTHZPQUF6Q3VOUTQ4eFE4U0U?oc=5",
+   "source": "The Globe and Mail",
+   "published": "2026-11-28T19:13:40+00:00",
+   "title": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
+   "text": "",
+   "title_th": "คาดการณ์ราคาหุ้น Anthropic ในอีก 1 ปีข้างหน้า",
+   "summary_th": "บทความวิเคราะห์แนวโน้มและคาดการณ์มูลค่าหุ้นของบริษัท Anthropic ในระยะเวลาหนึ่งปีข้างหน้า",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "73f44d865de3",
+   "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "source": "The Verge AI",
+   "published": "2026-11-28T18:54:58+00:00",
+   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "text": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+   "title_th": "Samsung ทดสอบฟีเจอร์ Recompose ปรับมุมภาพถ่ายด้วย AI",
+   "summary_th": "พบโค้ดในเบต้าของ One UI 9.5 สำหรับฟีเจอร์ Recompose ที่ช่วยให้ผู้ใช้สามารถปรับเปลี่ยนมุมของภาพถ่ายหลังจากถ่ายเสร็จแล้วได้",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Samsung"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "a48269ded5b2",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaGVybmdnVVZINWNDckMxYWJtUlA5aU1mSjNobHdpRUNBNjJVSkRNV08xQW5fTmxNUHNwTjRnNGdmYWdYV0tSSUdUUnpFbXd2Z1NtRXlYUjBVdlllV180M1E3UXZLZ2o2aEc5Qkx3NEt3R1ZUSjVUQkxvX05CZEZ3QlFyVQ?oc=5",
+   "source": "Pasquale Pillitteri",
+   "published": "2026-11-28T17:57:38+00:00",
+   "title": "Claude Sonnet 5.6 leaks at Opus 5.5 level, but Anthropic hasn't confirmed it",
+   "text": "",
+   "title_th": "ลือ Claude Sonnet 5.6 มีประสิทธิภาพเทียบเท่า Opus 5.5",
+   "summary_th": "มีกระแสข่าวลือเกี่ยวกับโมเดล Claude Sonnet 5.6 ที่มีประสิทธิภาพสูงขึ้นจนใกล้เคียงกับรุ่น Opus 5.5 แม้ทางบริษัทจะยังไม่ยืนยันข้อมูล",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "da0dc6110f11",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "source": "TechCrunch AI",
+   "published": "2026-11-28T17:46:47+00:00",
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "text": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+   "title_th": "OpenAI ยื่นฟ้องกลับ Apple ข้อหาบีบบังคับผู้ค้า",
+   "summary_th": "หลังจากถูก Apple ฟ้องร้องในช่วงฤดูร้อนที่ผ่านมา ล่าสุด OpenAI ได้ยื่นฟ้องกลับโดยกล่าวหาว่า Apple ใช้อำนาจกดดันผู้ค้าอย่างไม่เป็นธรรม",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "OpenAI",
+    "Apple"
+   ],
+   "importance": 5,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "71c7aad5f1d4",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "source": "Simon Willison",
+   "published": "2026-11-28T17:45:40+00:00",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "text": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster desi",
+   "title_th": "ภาพประกอบจากโค้ด AI มีประโยชน์มากกว่าภาพจากโมเดลสร้างภาพโดยตรง",
+   "summary_th": "แนวโน้มของ LLM ยุคใหม่แสดงให้เห็นว่าการใช้โค้ดเพื่อสร้างภาพมีความยืดหยุ่นและแก้ไขได้ง่ายกว่าการใช้โมเดลสร้างภาพแบบเฉพาะทาง",
+   "category": "งานวิจัย",
+   "companies": [],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "a393daa3a303",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbTliaU5DSm5CVnpRUDNRcEQtQlZfX3VCbktaZHllZGswVUZ3N0RaZVc4SDJxdUpQQ2I1OGlJTGtPX2FwUEVwNEQ0YVFEZmV6bmkwLTdHcE91a194RS1hZ1BYY2s3cnU5ZC1xNkpBaXdUS2Z0Tk1FNnRSNW5kODA1SkhKM2RNQQ?oc=5",
+   "source": "shattered.io",
+   "published": "2026-11-28T17:45:08+00:00",
+   "title": "Claude vs ChatGPT Writing Localization: 12 Steps, 85 Min",
+   "text": "",
+   "title_th": "เปรียบเทียบการแปลภาษาด้วย Claude และ ChatGPT ในงานเขียน",
+   "summary_th": "บทความวิเคราะห์กระบวนการแปลภาษาโดยใช้ Claude และ ChatGPT โดยเน้นขั้นตอนการทำงานที่ใช้เวลาและรายละเอียดในการปรับแต่งภาษาให้เหมาะสมกับบริบทท้องถิ่น ซึ่งเป็นประโยชน์สำหรับผู้ที่ต้องการเลือกใช้โมเดลให้เหมาะกับงานเขียน",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "a6b9e70e81df",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45cE1qbzA0UzVNVXdGSnMwWlh3aXBmWFhjVTc1dzVCR0J0Rk9MTERfMjAyRzA2cldFeXJ5MkdqSGxseDdkUXVUczM5X19VYzBWempqYQ?oc=5",
+   "source": "Fello AI",
+   "published": "2026-11-28T16:24:18+00:00",
+   "title": "Why Is Claude So Slow? 6 Causes and the Settings That Fix Them",
+   "text": "",
+   "title_th": "สาเหตุที่ Claude ทำงานช้าและวิธีตั้งค่าเพื่อแก้ไข",
+   "summary_th": "บทความวิเคราะห์สาเหตุ 6 ประการที่ทำให้ Claude ทำงานช้าลง พร้อมแนะนำการตั้งค่าที่ช่วยเพิ่มประสิทธิภาพการตอบสนองให้รวดเร็วขึ้นสำหรับผู้ใช้งานทั่วไป",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "2702321a5913",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTZ0TzJvd0NsYk9zRlVtV2ZJcUtFMnV1cWxiZUp3bEVKazZnVU5tbE80Umc4WEZqMmxtVlJIX2g0czNtZmZDRU80Y1ZpTkdhYVVLRmxfYTRQVnAzbEhiNk1vUFFnejNFc1lBX0hHQzJPNGs3VnR3Mm9rMTB4anUzT2ZfYjhITlN4MXc5YkhQemc?oc=5",
+   "source": "Briefs Finance",
+   "published": "2026-11-28T15:45:00+00:00",
+   "title": "Anthropic's IPO Is Big, but Its Index Footprint Starts Small",
+   "text": "",
+   "title_th": "มุมมองต่อการเตรียมตัว IPO ของ Anthropic",
+   "summary_th": "วิเคราะห์ความสำคัญของการเตรียมตัวเข้าสู่ตลาดหลักทรัพย์ของ Anthropic แม้ว่าในปัจจุบันอิทธิพลต่อดัชนีตลาดจะยังอยู่ในระดับเริ่มต้น แต่ถือเป็นก้าวสำคัญของบริษัท AI ระดับแนวหน้า",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
   {
    "id": "a558c6ba01a7",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTM0UXN6X3Q2MVVCNTVDbUpsOFd1dUNRQ051TkZ1Q3ZwaGJSS0N2YldoSS1Hc0Q2M0x6aVFLTXN3aDdHUkVIcUdIUGlNVmpyZm1IWjYyUFZEdVdONk1iRmFBenl3c1c1aGdLZTc1RlhJVFlEX0FWMHlENjRDUnMwaUZjX2lXejVEd2R4dkdVZC0yUS1UOUhRdzZTdVJFcDhCU2JvTWxZakN2cUY1ek96N3pR?oc=5",
@@ -1167,6 +1394,22 @@
     {
      "source": "Dawan Africa",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYmx2TndMaFVaaE91Mnp4SUNHRU5ZTXAyMnJ6UVI4ZEw5Zml6Zm5uNjJvXzF6WHg1NUNna2g3QktWTEpxSjUyQmlTek54VjY1LTZOTmwzbW1Ub3I5X0pXTTIwbjRUcnM2YjdFQ2JyNmV1OUhxb1BkNUFKQlc3Z3ItQ1UtdnNxdmNPVG5DZ3FvdmtvQ0NQa3F3WVBFaw?oc=5"
+    },
+    {
+     "source": "Gizmodo",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXpJakw1TTlham5yaHNpZGdRWFJIQWJoTnhIT1NOYjNiUndSUEVWSVhWUDVsUVlrMlF1NmZqR0VCSTl1b3U5Q0ZYa0Zmcjh1ZVJDOThLaGtFUDU5c2xQTW4xNEFoX3IwV0xDcC12SU0tM0FaQ0MtWWVTSjdNYnJpbmhBR1FCSEQ4YTNQbUtMNXYyZDVo?oc=5"
+    },
+    {
+     "source": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVG5rY3RnX2pnWmcwV0hhVTVmN01EeC11MC1DQS1NYXdIVlRxak85NHlhZF83WHFVaFhJNjFJWTYxWG5EejVTcWpmR3dRQ3FtZkhjTmI4RC1zSFJyTU9hZGlqR2oyaVpHYVFMMmpWekwtMDd3M1E0Z1VCcTViWmpnMF9CRWl4Q25yXzcweHd3?oc=5"
+    },
+    {
+     "source": "Superpower Daily",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLWhvWE1KN1BjXzFWOGtrOU1JUHd5RWFrT3FwQnhoaG1odVE4dFQwZ2RUZnRPZXN6YU4xZGxKSjdhX08tdzFYMU9WeVNtMXBfSW92d0hFMzJPQkRvNjJTXy15MVEyV1dkWjlzVFpIYjg0SEYxUW1qZlpiSmNZOE1ENW5OUnZvemxLb3pXRG12NlRXd05jS0VLTGl3aWh1Q09uQlo1bQ?oc=5"
+    },
+    {
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
     }
    ],
    "dedup": true
@@ -1264,6 +1507,23 @@
    "category": "งานวิจัย",
    "companies": [
     "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "5742fa5cc16b",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQenBfTklQeDkzcEZHRXR1T19FeS1qVVp2cEN2YkczR0o5SEN3alhZTTRUZWdNYWw0WVdvVVUxSlk5cGloM1F2bWwyMUIzZFRONUhJQkVLSnk5d3VtMHhlVWhHdTlDRXBjSW9jV0RsbDZZX2wwUVNXUjlVcktHTzRYS2N4NnZHaURpUVRKcGhWU3N3M05IQk5v?oc=5",
+   "source": "explainx.ai",
+   "published": "2026-11-28T00:00:00+00:00",
+   "title": "OpenRouter Token Prices Fell 83% in 2026 — What It Means",
+   "text": "",
+   "title_th": "ราคา Token บน OpenRouter ลดลง 83% ในปี 2026",
+   "summary_th": "วิเคราะห์แนวโน้มราคา Token บนแพลตฟอร์ม OpenRouter ที่ลดลงอย่างมากในปี 2026 ซึ่งสะท้อนถึงการเปลี่ยนแปลงของต้นทุนและการแข่งขันในตลาดโมเดล AI",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "OpenRouter"
    ],
    "importance": 3,
    "ai": true,
@@ -2206,6 +2466,21 @@
    "dedup": true
   },
   {
+   "id": "8fea2ddb49ca",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3SDYyY2ZOOTVoYUhVWUJoTXNLd3EtRkNJRFZfRVdveWJ6YWg1ZXAzMWRKdGJobUo1VndWWGUwc1NZNng5RkJ2dGszeGZ6V1BEVnR6c0NrbDVITFEybU83RUQ1dGU0dXRPMXdsVUVLOA?oc=5",
+   "source": "bangkokbiznews",
+   "published": "2026-11-27T00:00:00+00:00",
+   "title": "Augmented Worker ทางรอดมนุษย์เงินเดือน",
+   "text": "",
+   "title_th": "Augmented Worker ทางรอดของคนทำงานในยุค AI",
+   "summary_th": "บทความนำเสนอแนวคิดเรื่อง Augmented Worker หรือการใช้ AI เข้ามาเสริมศักยภาพการทำงาน เพื่อเป็นทางรอดและเพิ่มขีดความสามารถของพนักงานในยุคปัจจุบัน",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
    "id": "e19e59a759d9",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS2NRcm8xS3Nud2xXOVV1SWljMlJOT2VoY2JoU25TM0I4Q3l1TEpvQ2hjWmE1YmktQ0FGemg2X3VEalVDLWxOcS1FU2pCMmlaZlA5eTFXbmc4QU9ZekZNSGdSY0h1TEdlLUhEWnNMRDBYbzJSMVdaYzl4Wm5Jak4tUXZGMEs3b196V1FYdHdPZkt5MmMwajFXRzdtLWVpUUNEUFhWLU5aNEJIb25oWldWeGtJeGlNQms?oc=5",
    "source": "TechGig",
@@ -2303,7 +2578,13 @@
    ],
    "importance": 5,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "thestandard.co",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xcF9udG00eHh4aDZGUzlnbFJOTmg1U2dKQnJlY3ZFSkJ1SkhscFZlbHg2SEtYeUxRT29fRzQ2QUhFZ2lXMDN6dTFmeDM4aGhMc1NGaUxQOENURTNyT2d6WXhNV1VlTHI1N2VJRXQzM3lzemM?oc=5"
+    }
+   ]
   },
   {
    "id": "c0eecc2954d7",
@@ -19241,131 +19522,6 @@
    "summary_th": "ปลั๊กอิน datasette-llm อัปเดตให้รองรับการเชื่อมต่อกับโมเดลที่รันผ่านโปรโตคอลมาตรฐานของ OpenAI ทำให้สามารถใช้โมเดลท้องถิ่นจากเครื่องมืออย่าง LM Studio หรือ Ollama ได้",
    "category": "เครื่องมือ/โอเพนซอร์ส",
    "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "e4fe52585ec4",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xwgiow/lfm2524ba2b_hermes_is_awesome/",
-   "source": "r/LocalLLaMA",
-   "published": "2026-11-14T23:31:27+00:00",
-   "title": "LFM2.5-24B-A2B + Hermes is awesome!",
-   "text": "I just wanted to share some love for a model that doesn't seem to get very much: LFM2.5-24B-A2B! ( https://huggingface.co/LiquidAI/LFM2.5-24B-A2B-GGUF ) LFM2.5-24B-A2B seems to be the only model that strikes a great balance between speed and capability on commodity hardware. Just to get it out of the way: This is NOT a coding model, so don't download it expecting otherwise. It's a task executor. It's a great fit for Hermes to hand low-to-mid complexity tasks off to. I get great speeds on my 780M iGPU (~37 tk/s at zero context). This is way faster than any other model I've tried that can actual",
-   "title_th": "แนะนำโมเดล LFM2.5-24B-A2B ทางเลือกใหม่สำหรับงานประมวลผลทั่วไป",
-   "summary_th": "ผู้ใช้งานแนะนำโมเดล LFM2.5-24B-A2B ว่าเป็นโมเดลที่มีความสมดุลระหว่างความเร็วและประสิทธิภาพบนฮาร์ดแวร์ทั่วไป เหมาะสำหรับงานประมวลผลที่ไม่ใช่การเขียนโค้ด",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "LiquidAI"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "9bfb051ab342",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xwf8bb/finally_clicked_for_me_local_ai_is_the_future_not/",
-   "source": "r/LocalLLaMA",
-   "published": "2026-11-14T22:32:27+00:00",
-   "title": "Finally clicked for me: local AI is the future, not cloud AI",
-   "text": "Maybe this is kind of obvious to others, but it just dawned on me even though I've been lurking this sub since the original LLaMA. I was watching this (excellent, as always) video by Gamers Nexus. Steve Burke was bashing on Tim Sweeney (CEO of Epic Games) for being so pro AI, and I found myself feeling a bit of cognitive dissonance. On the one hand I hate that hardware prices are so high, I hate the billionaires inflating the AI bubble and raking in the profits, I hate greedy corps trying to replace jobs with AI, and I hate the data center build out. But on the other hand I'm a developer and A",
-   "title_th": "มุมมองต่ออนาคตของ Local AI เทียบกับ Cloud AI",
-   "summary_th": "การอภิปรายในชุมชนผู้ใช้งานเกี่ยวกับความสำคัญของการรันโมเดล AI บนเครื่องส่วนตัว (Local AI) เมื่อเทียบกับการพึ่งพาบริการบนคลาวด์ โดยเน้นเรื่องความเป็นอิสระจากบริษัทเทคโนโลยีขนาดใหญ่",
-   "category": "อื่นๆ",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "9e501fb1698d",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xwegdi/hot_take_frontier_models_havent_actually_become/",
-   "source": "r/LocalLLaMA",
-   "published": "2026-11-14T21:57:33+00:00",
-   "title": "Hot take: frontier models haven’t actually become much smarter",
-   "text": "I know this is a controversial take, but I would like to hear others’ opinions: LLMs have become much more useful, but I’m not convinced their “raw intelligence” has improved nearly as much as their overall performance suggests. Context: I work with LLMs as a SWE, as a hobbyist experimenting with local models, and professionally integrating AI into products. That includes building our own harnesses: context retrieval, prompts, and custom tools that give models structured access to complex data. By “raw intelligence,” I mean using what is given in the most efficient way to solve a problem, espe",
-   "title_th": "ถกประเด็นความฉลาดของ Frontier Models ในปัจจุบัน",
-   "summary_th": "บทวิเคราะห์จากมุมมองนักพัฒนาที่ตั้งข้อสังเกตว่าความสามารถของ LLM ในปัจจุบันที่เพิ่มขึ้น อาจเกิดจากการปรับปรุงกระบวนการใช้งานและเครื่องมือสนับสนุน มากกว่าการเพิ่มขึ้นของความฉลาดพื้นฐานของตัวโมเดลเอง",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "b1e5bfa3505a",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xwc3m7/ai_rig_finally_done_and_stable_perfect_winter/",
-   "source": "r/LocalLLaMA",
-   "published": "2026-11-14T20:13:38+00:00",
-   "title": "Ai Rig finally done and stable, perfect winter heater",
-   "text": "8x3090 my ocd wouldn't let me have different gpu models so ended up with 8 gigabyte gaming OC. I bought all the gpus by early 2026 before the prices went crazy. Avg maybe 600 to 700 gbp per gpu. Running on a Romed8-2t motherboard. All run at full pcie 4.0 x16 except the two rightmost who share one pcie slot and get 8x each. Cpu watercooling radiator sits nicely on top. Had to go the watercooling route as there is no space otherwise under the gpus for an air cooler. Using cheap pcie 4.0 risers from aliexpress. Longest ones are 60 and 40cm for the two leftmost gpus Two Psus, Ax1600i and hx1500i.",
-   "title_th": "การประกอบเครื่อง AI Rig ประสิทธิภาพสูงด้วย GPU 8 ตัว",
-   "summary_th": "ผู้ใช้งานแบ่งปันประสบการณ์การประกอบเครื่องคอมพิวเตอร์สำหรับรัน AI โดยใช้ GPU รุ่น 3090 จำนวน 8 ตัว พร้อมระบบระบายความร้อนด้วยน้ำ เพื่อรองรับการใช้งานโมเดลขนาดใหญ่",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [],
-   "importance": 1,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "62d571bfbd9e",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52a2t0U0NjM3U0OFBGeEdnT0pha1NGVzdTNFNHV3R2VDlXTjRoTTNMa1FDZHpGY3dBY3FlZWxGZnFSMFlSMmxZSE4wLVJQMTlXaTllbFFR?oc=5",
-   "source": "TrueID",
-   "published": "2026-11-14T20:13:00+00:00",
-   "title": "เทียบ 6 ปัญญาประดิษฐ์ยอดนิยม เลือกใช้ AI อย่างไรให้เหมาะกับงาน",
-   "text": "",
-   "title_th": "เปรียบเทียบ 6 ปัญญาประดิษฐ์ยอดนิยมเพื่อการเลือกใช้งานให้เหมาะสม",
-   "summary_th": "บทความแนะนำการเลือกใช้เครื่องมือ AI ยอดนิยม 6 รูปแบบ เพื่อให้ผู้ใช้งานสามารถเลือกเครื่องมือที่ตอบโจทย์ความต้องการในการทำงานได้อย่างมีประสิทธิภาพ",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "7057ef2f1228",
-   "url": "https://huggingface.co/papers/2611.19937",
-   "source": "HF Daily Papers",
-   "published": "2026-11-14T19:00:00+00:00",
-   "title": "AllocFlow: End-to-End Portfolio Trading Action Generation from Raw Market Data",
-   "text": "Real-world portfolio management requires converting noisy market observations into coordinated, simultaneous allocations across multiple assets under shared capital constraints. Advances in forecasting models and alpha discovery help identify opportunities. However, traditional pipelines often decouple signal forecasting from portfolio construction, potentially misaligning learning with allocation and execution objectives. We present AllocFlow, an end-to-end flow-matching framework that directly generates joint portfolio allocations from raw multi-asset market histories. To capture dependencie",
-   "title_th": "AllocFlow เฟรมเวิร์กใหม่สำหรับการจัดการพอร์ตการลงทุนอัตโนมัติ",
-   "summary_th": "AllocFlow นำเสนอแนวทางแบบ End-to-End เพื่อเปลี่ยนข้อมูลตลาดดิบให้เป็นการตัดสินใจจัดสรรสินทรัพย์โดยตรง ช่วยลดช่องว่างระหว่างการพยากรณ์และการดำเนินการ",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "b88709aa5efa",
-   "url": "https://huggingface.co/papers/2611.20218",
-   "source": "HF Daily Papers",
-   "published": "2026-11-14T19:00:00+00:00",
-   "title": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations",
-   "text": "A coding agent working within a software organization must establish what to build, collaborate with colleagues, and verify what it delivers. We introduce SWE-CoWork, a benchmark comprising 101 development assignments across 101 real repositories, 11 programming languages, and 12 application domains. Each assignment places an agent in a simulated engineering organization with 26 colleagues who have distinct responsibilities, bounded knowledge, and controlled collaboration behavior. Starting from a brief handoff, agents must recover requirements distributed across colleagues and workplace recor",
-   "title_th": "SWE-CoWork เกณฑ์มาตรฐานใหม่สำหรับทดสอบ AI Coding Agent ในองค์กร",
-   "summary_th": "SWE-CoWork เป็นชุดทดสอบที่จำลองสภาพแวดล้อมการทำงานในองค์กรซอฟต์แวร์ เพื่อประเมินความสามารถของ AI ในการทำงานร่วมกับเพื่อนร่วมงานจำลอง",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "b08cefd9996d",
-   "url": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-   "source": "TechCrunch AI",
-   "published": "2026-11-14T17:30:00+00:00",
-   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "text": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-   "title_th": "รวมโปรเจกต์และสตาร์ทอัพด้าน AI ที่ไปไม่ถึงฝั่งฝัน",
-   "summary_th": "บทความรวบรวมรายชื่อโปรเจกต์ AI ที่ถูกยกเลิกหรือทำผลงานได้ไม่ตามเป้าหมาย เพื่อสะท้อนให้เห็นถึงความท้าทายในการพัฒนาเทคโนโลยี AI ในปัจจุบัน",
-   "category": "อื่นๆ",
-   "companies": [
-    "Apple",
-    "OpenAI"
-   ],
    "importance": 2,
    "ai": true,
    "dedup": true

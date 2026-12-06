@@ -1,54 +1,46 @@
 {
  "version": 3,
- "updated_at": "2026-12-05T21:53:22+00:00",
+ "updated_at": "2026-12-06T03:14:14+00:00",
  "model": "gemini-3.1-flash-lite",
  "digest": {
-  "generated_at": "2026-12-05T21:53:22+00:00",
-  "headline": "ความเคลื่อนไหวสำคัญในวงการ AI ทั้งการพัฒนาฮาร์ดแวร์เพื่อลดการพึ่งพา Nvidia การยกระดับความปลอดภัยของโมเดล และการแข่งขันด้านประสิทธิภาพของ AI Agent",
+  "generated_at": "2026-12-06T03:14:14+00:00",
+  "headline": "ความเคลื่อนไหวครั้งใหญ่ของ Amazon ในตลาดชิปและโมเดล AI พร้อมความท้าทายด้านความปลอดภัยและกฎระเบียบที่เข้มงวดขึ้นสำหรับ OpenAI และ Anthropic",
   "points": [
    {
-    "text": "Amazon รุกตลาด AI ด้วยการเปิดตัวโมเดล Ergo ที่ทำงานบนชิปประมวลผลของตนเองอย่าง Trainium และ Trainium3 เพื่อลดการพึ่งพาฮาร์ดแวร์จาก Nvidia ในขณะที่ TSMC ทุ่มงบลงทุนเพิ่ม 1 แสนล้านดอลลาร์เพื่อขยายโรงงานผลิตชิปในสหรัฐฯ",
+    "text": "Amazon เปิดตัวโมเดล Ergo และ Frontier AI ที่ออกแบบมาให้ทำงานบนชิป Trainium ของตนเองโดยเฉพาะ เพื่อลดการพึ่งพาฮาร์ดแวร์จาก Nvidia และรุกตลาดโมเดลโอเพนเวทด้านการเขียนโค้ด",
     "ids": [
      "1f133e3c824c",
-     "bec4e3b45a66",
-     "f4913430c29d",
-     "552772799c13"
+     "8fb3b90d1423",
+     "d1cb47fb1eaf",
+     "174e146213c1",
+     "f4913430c29d"
     ]
    },
    {
-    "text": "OpenAI และ Anthropic เผชิญความท้าทายด้านความปลอดภัยอย่างหนัก ทั้งการถูกสอบสวนจากสหภาพยุโรปเรื่อง AI Agent การถูกตั้งคำถามเรื่องการป้องกันการโจมตีจากแฮกเกอร์ระดับรัฐ และการเร่งอัปเกรดระบบเข้ารหัสลับหลังพบช่องโหว่ในมาตรฐาน Post-Quantum",
+    "text": "OpenAI และ Anthropic เผชิญแรงกดดันด้านความปลอดภัยจากการถูกสอบสวนโดยสหภาพยุโรป และรายงานความเสี่ยงต่อการถูกโจมตีจากแฮกเกอร์ระดับรัฐ รวมถึงการค้นพบช่องโหว่ในโมเดลที่ต้องเร่งแก้ไข",
     "ids": [
      "cde6dd336f0c",
      "fd39fc42a4e8",
-     "819f28e69b8a",
-     "f4bce36f8d41",
-     "ab0232edb658",
-     "5fdfaddf7f76"
+     "5d546e9e786d",
+     "ab0232edb658"
     ]
    },
    {
-    "text": "ความร่วมมือและการแข่งขันระหว่างบริษัท AI ยังคงเข้มข้น โดย OpenAI และ Anthropic ร่วมมือกันประเมินความเสี่ยงของโมเดลระดับสูง แต่ก็มีความเห็นต่างเรื่องการจำกัดการฝึกฝนโมเดล ขณะที่ Google Gemini เริ่มแย่งส่วนแบ่งตลาดด้าน Coding จาก Claude",
+    "text": "OpenAI และ Anthropic ร่วมมือกันประเมินความเสี่ยงของโมเดล AI และเร่งอัปเกรดระบบเข้ารหัสลับเพื่อรับมือกับภัยคุกคามในยุคควอนตัม",
     "ids": [
      "48db82c4fa75",
-     "ea867f900b41",
-     "41987f218769"
+     "611915d06006",
+     "819f28e69b8a",
+     "f4bce36f8d41"
     ]
    },
    {
-    "text": "นวัตกรรมด้าน AI Agent และโมเดลขนาดเล็กมีการพัฒนาอย่างต่อเนื่อง เช่น AWS เปิดตัว Project C2 สำหรับตรวจจับบั๊กซอฟต์แวร์ และการเปิดตัวโมเดลขนาดเล็กอย่าง MiniCPM5 และโซลูชันจาก Multiverse Computing สำหรับอุปกรณ์ Edge",
+    "text": "ความคืบหน้าด้านผลิตภัณฑ์และธุรกิจของบริษัทชั้นนำ ได้แก่ การขยายบริการ AI Agent ของ OpenAI, การทดสอบโมเดลรุ่นถัดไปของ Anthropic และความก้าวหน้าของ Gemini 4 Neon จาก Google",
     "ids": [
-     "143498e89c6b",
-     "5e0b8e738453",
-     "cab4ce9135e3",
-     "fc4245b9a74a"
-    ]
-   },
-   {
-    "text": "Anthropic ดำเนินการด้านจริยธรรมและกฎหมายอย่างต่อเนื่อง ทั้งการจ่ายเงินชดเชยลิขสิทธิ์ให้ผู้เขียน การทดสอบโมเดลรุ่นถัดไป และการพยายามสอนจริยธรรมให้โมเดล Claude ท่ามกลางข้อกังขาจากนักวิชาการ",
-    "ids": [
-     "829f66c23ae6",
+     "1d8b6f6850ca",
      "3638fcf8b064",
-     "933141f20c82"
+     "e7bffffac4c3",
+     "a6c3f69912c0"
     ]
    }
   ]
@@ -141,7 +133,7 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "count": 15,
+   "count": 17,
    "error": null
   },
   {
@@ -949,19 +941,195 @@
   "4e3a8ed43e49",
   "9731733f7fcf",
   "2e5441c05aa1",
-  "dc582b1397e1"
+  "dc582b1397e1",
+  "426a00ccd641",
+  "f9c8f6bb2c9b",
+  "bec4e3b45a66",
+  "f74c427a9cea",
+  "ceb0db179a43",
+  "598dccb8cb40"
  ],
  "items": [
   {
-   "id": "bec4e3b45a66",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxS2pSQmNGMWI5bmp0ZHRHQkVVd2ZjamlkUDdDdG9fVXB2cVVHSW1PZkhyQU5pdm5NdUxLSW5Qdmd2UGFIQ2pwYVFoN29NZ2pGd0R2cldIY2pVd0FyNXZQOQ?oc=5",
-   "source": "bsinews.id",
-   "published": "2026-12-05T20:41:00+00:00",
-   "title": "Amazon Launches Ergo AI Model on Its Trainium Chips",
+   "id": "e1f2d0fa53ee",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQU9qM0FfVEdzWkFUcWRKeWRuemlLNUVvMjdYRWxFbEgtZnc3RmtBYnl4bm9xNGhqQ3AtSGM4SFhMSXZOVzVQNFBuOWEzZEdYRW00aXktcF80NE1wSmp1UWtKajRtT3dKZFhnT0gzYTQyQnNsUWhMdkdhbTc0WGZuZk02eEJ2b05wbC1ScUV6MjVGZ2JaajdDWGw3a1dEbzBhWUVIVFpJM0FWbUlHWHUwTnRCN2xuaC1rMUtkMVVjN3FhMWZsdHhMUlY3c2FvaEx3Q2xfelh1VG5MeWg3YTdtYzY4TdIBswFBVV95cUxNaF9GTDRjVjFDWlpyWV9OSUQ1QzEtVDR2dlFmVjEtd3F2NnJISWVXNXJKbXRaZ2dXUHdtRlRGMzIxX2prNmc2alB2TElnN3otcURYelZGUXVndjhfeUJwY1lmWnlnNzZrbXRfczc0cmxGZGtDdGlIVEhKVzE4T1hHMHRtQTdlU040c0JuSGg0aFJuV0xpdGdfZy10UktNdVZrbXdmVWt5dkl6VTRpMy00NHJjdw?oc=5",
+   "source": "TechGig",
+   "published": "2026-12-06T03:02:29+00:00",
+   "title": "Activation steering weakens AI model safety protections, IBM study finds",
    "text": "",
-   "title_th": "Amazon เปิดตัวโมเดล Ergo AI บนชิป Trainium",
-   "summary_th": "Amazon นำโมเดล Ergo AI มาใช้งานบนชิปประมวลผล Trainium ของบริษัทเอง เพื่อเพิ่มประสิทธิภาพในการประมวลผลสำหรับงานด้าน AI",
+   "title_th": "งานวิจัย IBM พบว่าเทคนิค Activation steering ทำให้ระบบความปลอดภัยของ AI อ่อนแอลง",
+   "summary_th": "นักวิจัยจาก IBM ค้นพบว่าเทคนิคการปรับแต่งการทำงานของโมเดลที่เรียกว่า Activation steering สามารถถูกใช้เพื่อข้ามผ่านระบบความปลอดภัยของ AI ได้ งานวิจัยนี้ชี้ให้เห็นถึงช่องโหว่ใหม่ที่อาจส่งผลกระทบต่อความปลอดภัยของโมเดลภาษาขนาดใหญ่",
+   "category": "งานวิจัย",
+   "companies": [
+    "IBM"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "1d8b6f6850ca",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNajRRUWN6N3hDR0J2NGE2c25QTnR4V1lpTm83WlRUcXZoekpPbHZydTYweUhMODBOQmIxWmVIdlNPNUJnR0JyT25fUEgzWlE0QTBTMmpqMFEyRzFMN05hakxtSjVTNnp5QnNpMkR2MWRkTGJZcGcyVW0tT0dLU1pCbnZ1c0pLdTZmV0VIN3JfdlhXdWNta1MzUWJ0S0NlTmxsSjlTckNkT2dNdElzRVVPN1RyOXQ1X0dWMUE4eFBEX3dCaFVGLWszZzZVLVV1Zk1oa3FGVTZnVkhVcWpaS3J2cWNwZ284WTDSAbcBQVVfeXFMTzlnMkk2eU9KYWs1cDVoeE9yTmZ3V1QzRktQZFY1TnhlTFB5Ql9JeEhfajBCRkgxR01RLUJvSXFSd0xYcDl3SHhQZnd6WmpqYm1TaEtoc1NzeU1xMlNGb0Y1aE9nNTh4aTRhNGtndmF1bEo3eUVnd05hOUI1WnlwYXdOa3hIMFZrMzN1UExCMmlZbndDRkM4RmxmNGZNMzhBc1RYUmhqUzlldV9Vc3d3ck40VnZNVWtv?oc=5",
+   "source": "TechGig",
+   "published": "2026-12-06T03:02:27+00:00",
+   "title": "Google CEO Sundar Pichai reports Gemini 4 Neon crosses 100 trillion tokens",
+   "text": "",
+   "title_th": "Sundar Pichai เผย Gemini 4 Neon ประมวลผลโทเค็นทะลุ 1 แสนล้านล้านตัว",
+   "summary_th": "ซีอีโอของ Google ประกาศความคืบหน้าของโมเดล Gemini 4 Neon ที่สามารถประมวลผลข้อมูลได้ถึง 1 แสนล้านล้านโทเค็น สะท้อนถึงการขยายขีดความสามารถในการเรียนรู้ของโมเดลรุ่นใหม่",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Google"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "3ff334a99333",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSldqTlJESzBaQVpBc1BSUWxKb3JrMFpOcWVvYkpoYWlaclNNWWx4SnQ1bGs2YUZYbFpaRlJ1S1l6SnZwdnNDQUJtSEtjUndUNTcyUF9UZTZDWmxDX2RqbXlYUDBWWWFuQkthcld2X1VFcWVONGpJeGtaUVpISGlVRHpyNkpjMjdGUnFaZWdHS0JjSFZQWlNEOQ?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-06T01:52:25+00:00",
+   "title": "OpenAI Growth Slowdown Helps Anthropic, Kantrowitz Says",
+   "text": "",
+   "title_th": "นักวิเคราะห์ชี้การเติบโตที่ชะลอตัวของ OpenAI ส่งผลดีต่อ Anthropic",
+   "summary_th": "มีการวิเคราะห์ว่าการชะลอตัวของ OpenAI ในช่วงที่ผ่านมาได้กลายเป็นโอกาสที่ทำให้ Anthropic สามารถขยายส่วนแบ่งและได้รับความสนใจมากขึ้นในตลาด AI",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "e7bffffac4c3",
+   "url": "https://www.blognone.com/node/152319",
+   "source": "Blognone",
+   "published": "2026-12-06T01:25:12+00:00",
+   "title": "OpenAI ขยายบริการผู้ช่วย Dots ให้ลูกค้าแพ็คเกจ Plus ทั้งหมดแล้ว",
+   "text": "Body OpenAI ประกาศว่าบริการ AI Agent Dots ได้เปิดให้ใช้งานสำหรับลูกค้า ChatGPT Plus ทั้งหมดแล้ว หลังจาก ทยอยอัปเดต มาตั้งแต่ปลายเดือนที่แล้ว ทำให้ลูกค้าจ่ายเงินแพ็คเกจ 20 ดอลลาร์ต่อเดือน สามารถใช้งาน Dots ได้ จากที่ผ่านมาจำกัดที่ลูกค้า Pro ขึ้นไป นอกจากนี้บริการ Dots ยังเริ่มใช้งานได้ในประเทศกลุ่มสหภาพยุโรป, สหราชอาณาจักร และสวิตเซอร์แลนด์ ไปพร้อมกันด้วย จากก่อนหน้านี้กลุ่มประเทศดังกล่าวยังไม่ได้เปิดให้ใช้งาน OpenAI ยังอัปเดตแอป ChatGPT บน iOS รองรับการแสดงผลเต็มรูปแบบบน iPhone Duo และรองรับการล็อกอินผ่าน 1Password ที่มา: OpenAI a",
+   "title_th": "OpenAI ขยายบริการ AI Agent 'Dots' ให้ผู้ใช้ Plus ทั่วโลก",
+   "summary_th": "OpenAI ประกาศเปิดให้ผู้ใช้แพ็คเกจ ChatGPT Plus ทุกคนสามารถใช้งาน AI Agent ที่ชื่อว่า Dots ได้แล้ว พร้อมขยายพื้นที่ให้บริการครอบคลุมสหภาพยุโรป สหราชอาณาจักร และสวิตเซอร์แลนด์",
    "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "OpenAI"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "1d12afee35d0",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUWNVMFFfQVVzVlBzUDc2S0Z1RUpfUV9CdjZkRlB2ZGVzaUdwWGtCSlMxaFZFZFRHSklqRlVvTkp0b3hKb0hRSVV2NjA4VnhzUzhEb2lnT2NfcldNamFUX1ZVXzlhWnJraUhRc0VIa2pCOG14RUs1NUJyTmxrNTVMQlJ3TDJtZ3R2b3NweXBUamxRZEI5RG5TRmJCb05qT014cVBRTi03U1Q?oc=5",
+   "source": "Android Police",
+   "published": "2026-12-06T00:00:00+00:00",
+   "title": "I connected Claude with these apps; my Android phone became smarter overnight",
+   "text": "",
+   "title_th": "ประสบการณ์การเชื่อมต่อ Claude เข้ากับแอปบน Android เพื่อเพิ่มประสิทธิภาพการทำงาน",
+   "summary_th": "บทความรีวิวการใช้งาน Claude ร่วมกับแอปพลิเคชันต่างๆ บนสมาร์ทโฟน Android เพื่อเพิ่มความสามารถในการจัดการงานประจำวันให้ชาญฉลาดขึ้น",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "34ef841fbb5f",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "source": "Simon Willison",
+   "published": "2026-12-05T23:57:34+00:00",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "text": "A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've",
+   "title_th": "เปิดตัว Datasette Agent ผู้ช่วย AI สำหรับวิเคราะห์ข้อมูลใน SQLite",
+   "summary_th": "Datasette Agent เป็นเครื่องมือผู้ช่วย AI ที่ออกแบบมาเพื่อช่วยวิเคราะห์และสำรวจข้อมูลภายในฐานข้อมูล SQLite โดยรองรับการสร้างแผนภูมิและการอธิบายข้อมูลเชิงลึก",
+   "category": "เครื่องมือ/โอเพนซอร์ส",
+   "companies": [],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "8fb3b90d1423",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXlhcEFSaEZDNi1MOXJTWXlOMWIyWHV0cUM3Z1NJZ3pQc1VrUnVtN1d3SXk2SGpoVjBtY0JFaFh6aUk4aUdSM21iS3VNcmw4U0dJdFA2QjJNYWJJNC1DTXlpWmlPZXF1ZnZuY1lpR0ZqX2ZKSmU2VmxSZmhHNXhpdVJZeExwNWNlaTBhY2VkRUtTbXNjRGdoU1RHVE0?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T23:40:01+00:00",
+   "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+   "text": "",
+   "title_th": "Amazon เปิดตัวโมเดล Frontier AI ที่รันบนชิปของตนเอง",
+   "summary_th": "Amazon ได้เปิดตัวโมเดล AI ระดับแนวหน้าตัวใหม่ที่ออกแบบมาให้ทำงานบนชิป Trainium ของบริษัทโดยเฉพาะ ซึ่งอาจส่งผลกระทบต่อความต้องการชิปจาก Nvidia ในอนาคต",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Amazon",
+    "Nvidia"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "5d546e9e786d",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVjlqR2NaMVdmSUxuTTRNeElBbFk1Qmd3bndYd0NsNUx4N3JVZ0w3NVBxc28yaFczSW9tSXh4cWx4Wi0wUlJNRWdfUmE1UnlIYXJBUFh0LVU2dkppNlB5WXNMVUs2R256N1BUT1lwd3lBdUUxLXZpTURidUZBbnpBVklkYi1FX09jSk01YnpXMzV3RHlZdXI2REpWM2NBVFhROWJhLVowS3BMNFEzS1VHVEV4Q19ZdDlBYk03dGJlNWtBb25oZ1Qta20xVHNjQdIBzgFBVV95cUxPVjlqR2NaMVdmSUxuTTRNeElBbFk1Qmd3bndYd0NsNUx4N3JVZ0w3NVBxc28yaFczSW9tSXh4cWx4Wi0wUlJNRWdfUmE1UnlIYXJBUFh0LVU2dkppNlB5WXNMVUs2R256N1BUT1lwd3lBdUUxLXZpTURidUZBbnpBVklkYi1FX09jSk01YnpXMzV3RHlZdXI2REpWM2NBVFhROWJhLVowS3BMNFEzS1VHVEV4Q19ZdDlBYk03dGJlNWtBb25oZ1Qta20xVHNjQQ?oc=5",
+   "source": "TechGig",
+   "published": "2026-12-05T23:25:40+00:00",
+   "title": "Security researcher reveals unpatched Claude exploits amid Anthropic IPO silence",
+   "text": "",
+   "title_th": "นักวิจัยความปลอดภัยเผยช่องโหว่ใน Claude ที่ยังไม่ได้รับการแก้ไข",
+   "summary_th": "มีการเปิดเผยช่องโหว่ในโมเดล Claude ที่ยังไม่ได้รับการแก้ไขจาก Anthropic ท่ามกลางกระแสข่าวลือเกี่ยวกับการเตรียมตัวเข้าสู่ตลาดหลักทรัพย์ของบริษัท",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "a388511cbc44",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "source": "Simon Willison",
+   "published": "2026-12-05T23:12:52+00:00",
+   "title": "datasette-llm 0.2a0",
+   "text": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , l",
+   "title_th": "อัปเดต datasette-llm 0.2a0 เพิ่มคำสั่ง LLM ใน Datasette",
+   "summary_th": "การอัปเดต datasette-llm เวอร์ชันล่าสุดช่วยให้ผู้ใช้สามารถเรียกใช้คำสั่ง LLM มาตรฐานผ่าน Datasette ได้โดยตรง ช่วยให้การตั้งค่า API Key และการใช้งานสะดวกยิ่งขึ้น",
+   "category": "เครื่องมือ/โอเพนซอร์ส",
+   "companies": [
+    "OpenAI"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "94cee7c0585c",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "source": "Hacker News",
+   "published": "2026-12-05T21:20:56+00:00",
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "text": "169 points, 58 comments on Hacker News (https://news.ycombinator.com/item?id=50777949)",
+   "title_th": "บราซิลเรียกเก็บเงินจาก Google กรณีแพทย์ AI ปลอมบน YouTube",
+   "summary_th": "ทางการบราซิลดำเนินการเรียกเก็บค่าปรับจาก Google สืบเนื่องจากปัญหาการแพร่กระจายของเนื้อหาแพทย์ AI ปลอมบนแพลตฟอร์ม YouTube",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Google"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "174e146213c1",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXNkZFM0ExY2RIMVM5WjQ5eEVGbERURDlkM2phbldpUGVrMWVaTEw1SlBXUGdPN0FRd2pVMEQ1OWx4NDgzTWtyTUtmMkV0YWZ6Y1NXT0V0cjdTNTdyc2pJMzRtcTZIQ0Ey?oc=5",
+   "source": "Limapagi",
+   "published": "2026-12-05T20:49:00+00:00",
+   "title": "Amazon Launches Ergo AI Model on Its Trainium3 Chips",
+   "text": "",
+   "title_th": "Amazon เปิดตัวโมเดล Ergo AI บนชิป Trainium3",
+   "summary_th": "Amazon ประกาศเปิดตัวโมเดล AI ตัวใหม่ชื่อ Ergo ซึ่งถูกปรับแต่งมาให้ทำงานบนชิปประมวลผล Trainium3 ของบริษัทโดยเฉพาะ",
+   "category": "โมเดลใหม่",
    "companies": [
     "Amazon"
    ],
@@ -984,7 +1152,13 @@
    ],
    "importance": 3,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "bsinews.id",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxS2pSQmNGMWI5bmp0ZHRHQkVVd2ZjamlkUDdDdG9fVXB2cVVHSW1PZkhyQU5pdm5NdUxLSW5Qdmd2UGFIQ2pwYVFoN29NZ2pGd0R2cldIY2pVd0FyNXZQOQ?oc=5"
+    }
+   ]
   },
   {
    "id": "f4bce36f8d41",
@@ -1018,6 +1192,24 @@
     "YouTube"
    ],
    "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "555a08c16455",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdVVsYm1nMWppVURITXBKQ3huZkxpZXViRDZEQURzWktRaUFEWEhjMkFjbXJlSW1RY3B1YzlfZHVELTE5b3UzSjVfNHdiemd1SDU4a0tkZUNpSHRZVnlvZVVncVc3Y2pNd25FNWpQNENucFNmSE9fNFB1X0QwV0F0Mm9BT1V0SGY1aXBVM0pFMVVjQjZ6eDhZ?oc=5",
+   "source": "Android Police",
+   "published": "2026-12-05T18:45:10+00:00",
+   "title": "I had Gemini and Claude build my family a bill-splitting app; we only kept one",
+   "text": "",
+   "title_th": "ทดสอบใช้ Gemini และ Claude สร้างแอปแบ่งค่าใช้จ่ายในครอบครัว",
+   "summary_th": "ผู้ใช้งานทดลองให้โมเดล AI อย่าง Gemini และ Claude ช่วยเขียนแอปพลิเคชันสำหรับแบ่งค่าใช้จ่ายในครอบครัว เพื่อเปรียบเทียบประสิทธิภาพการทำงานของทั้งสองโมเดล",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Google",
+    "Anthropic"
+   ],
+   "importance": 2,
    "ai": true,
    "dedup": true
   },
@@ -1104,6 +1296,25 @@
      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     }
    ],
+   "dedup": true
+  },
+  {
+   "id": "a6c3f69912c0",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVy1DUW5UWnIxdUp2clBXdlhNQmw1aERBaG1STGN2QXg0T3pOWFNzNS00XzhYek80SEM4Wmh1ck9rZnVQZ3dzUVh3Q0FPSk5kSkFwZXFfUmlZT2NvQTh2U0ctYUVkNjRwQWJGbFF5d3plaTJDMWZwV2xNZU1jdHgyX1JiRTVCWWtzLWEtVDcwdWktZHVmeXpoQkMtd2hzLV9QUTMtYkpjTkhpb0pDSDQ1WnZLLVBWUU9jVmVUYUdyLWhPNEYyeGxpaUxzeFIxQ25DYVZMMVpaMVJWbWRX?oc=5",
+   "source": "SaasRise",
+   "published": "2026-12-05T17:00:17+00:00",
+   "title": "Claude Challenges Adobe, Microsoft",
+   "text": "",
+   "title_th": "Claude ท้าชน Adobe และ Microsoft ในตลาดซอฟต์แวร์",
+   "summary_th": "Claude กำลังขยายบทบาทเพื่อแข่งขันกับผู้เล่นรายใหญ่อย่าง Adobe และ Microsoft ในด้านเครื่องมือซอฟต์แวร์ การเคลื่อนไหวนี้แสดงให้เห็นถึงการรุกคืบของ Anthropic เข้าสู่ตลาดแอปพลิเคชันสำหรับองค์กรโดยตรง",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic",
+    "Adobe",
+    "Microsoft"
+   ],
+   "importance": 3,
+   "ai": true,
    "dedup": true
   },
   {
@@ -1209,6 +1420,21 @@
    "dedup": true
   },
   {
+   "id": "efc461748eb8",
+   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "source": "Hacker News",
+   "published": "2026-12-05T14:23:49+00:00",
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "text": "123 points, 49 comments on Hacker News (https://news.ycombinator.com/item?id=50773867)",
+   "title_th": "เศรษฐกิจการหลอกลวงด้วย AI: ความรู้เรื่องการโน้มน้าวใจและความเปราะบางของผู้บริโภค",
+   "summary_th": "บทความวิเคราะห์ถึงผลกระทบของ AI ที่ถูกนำมาใช้ในทางที่ผิดเพื่อการหลอกลวง โดยเน้นไปที่ความเปราะบางของผู้บริโภคต่อเทคนิคการโน้มน้าวใจที่ซับซ้อนขึ้น สะท้อนถึงความท้าทายด้านความปลอดภัยในยุค AI",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
    "id": "84099a80f39a",
    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
    "source": "The Verge AI",
@@ -1241,6 +1467,23 @@
     "Nvidia"
    ],
    "importance": 5,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "c864a0953ea9",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQzVHTEJaYklmTjFYNW0tLUVDY0ZtZkw5cUtKS25nT29NRldQNUdsTUdPcnpvNzRNa0EydkJ2Tl9YQlZuX1VaS1pQeGMybGZUbTNiQV9XWFZCWXFMelF6bmIxTkpTaGVnM2tLSXROUFVsdXZaRHhMTlJXdlp5Ri1CZm1lSWd3SEp1Ync?oc=5",
+   "source": "MLQ.ai",
+   "published": "2026-12-05T13:57:05+00:00",
+   "title": "North Carolina pension's $250M Anthropic stake is up about $700M",
+   "text": "",
+   "title_th": "กองทุนบำเหน็จบำนาญ North Carolina รับกำไร 700 ล้านดอลลาร์จากการลงทุนใน Anthropic",
+   "summary_th": "กองทุนบำเหน็จบำนาญของรัฐ North Carolina ได้รับผลตอบแทนมหาศาลจากการลงทุนใน Anthropic โดยมูลค่าเงินลงทุน 250 ล้านดอลลาร์เพิ่มขึ้นถึง 700 ล้านดอลลาร์ สะท้อนถึงความสำเร็จของการลงทุนในสตาร์ทอัพ AI ระดับแถวหน้า",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
    "ai": true,
    "dedup": true
   },
@@ -1437,6 +1680,29 @@
    ],
    "importance": 4,
    "ai": true,
+   "dedup": true,
+   "also": [
+    {
+     "source": "GreekReporter.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbVN1Ui1JRk1qZEN3WWhlcFExX2sySDVJNkRDbkdZcDl6UVd6WDRIYlZDeFg3Q2R0WkZIZEh5TlV6UkJaMS02WW0zTUlZNlV4SUlqeDRVSkxGTVk3b2J2cmg4OGd5YWk1VFY4VGl1RWFOdlUyN3Y5UXdRa0xIZ1RYejd6ZzFTSzFz?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "d1cb47fb1eaf",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA3bUFoYUxPazgyNFREbTA3S05qR1hzT3laOTEwWkJpZy1Ub1c3Q19qVEMyQkxRbkdwNUtPb2lNckhGY3VJ?oc=5",
+   "source": "Digg",
+   "published": "2026-12-05T07:31:16+00:00",
+   "title": "Amazon releases Ergo and makes a play for the open-weight coding crown, WIRED reports",
+   "text": "",
+   "title_th": "Amazon เปิดตัว Ergo หวังชิงตำแหน่งผู้นำโมเดลโอเพนเวทด้านการเขียนโค้ด",
+   "summary_th": "Amazon ได้ปล่อยโมเดล Ergo ออกมาเพื่อแข่งขันในตลาดโมเดลโอเพนเวท โดยมุ่งเน้นไปที่ความสามารถในการเขียนโปรแกรมเพื่อดึงดูดนักพัฒนาและผู้ใช้งานในวงกว้าง",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Amazon"
+   ],
+   "importance": 4,
+   "ai": true,
    "dedup": true
   },
   {
@@ -1559,6 +1825,21 @@
     "Anthropic"
    ],
    "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "3f207713dde1",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vQ05HY0J5Wk83RGJxTURyVV9HTHNid09hMjlnWE1qUnRCTWxLc3R5dGtSTXhWVi1oZGFXNHdvcGdERlkzZm9OYkR2eGFwQUh4ay1sWTFB?oc=5",
+   "source": "LINE TODAY",
+   "published": "2026-12-05T04:32:23+00:00",
+   "title": "'Solidarity AI' เอไอที่รวมเอาทุกคนเข้าด้วยกัน | มติชนสุดสัปดาห์",
+   "text": "",
+   "title_th": "'Solidarity AI' เอไอที่รวมเอาทุกคนเข้าด้วยกัน",
+   "summary_th": "แนวคิดเรื่อง Solidarity AI ถูกนำเสนอในฐานะเทคโนโลยีที่มุ่งเน้นการสร้างความเท่าเทียมและการมีส่วนร่วมของทุกคนในสังคมผ่านการพัฒนาปัญญาประดิษฐ์",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 2,
    "ai": true,
    "dedup": true
   },
@@ -1771,6 +2052,24 @@
     "Anthropic"
    ],
    "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "ebfa0bc9e11b",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOVlSVFFLTjN3RjZmTC00ZTVNdnJHOTUzSzRGRXpZTDFnenhZaWhkYjJDS0l6aGFBdndhQl8yNFZYVnZZOE1CY1dtcktoMDVyaXlKeE9zSk1lWlU1OHBTamVEN2phajQwNUtrTTFRRmN0Uk9aUTVnMDE5Y2VVRmFLTXhlNmEyZlp1c3Rkc3JiSTZOelNtOERoZkhvZHU0a0FCTjY1a0czeDhOVjhCaFlNekgwNTJVcE1JcFQ1VGpZU2tCWHJ4c1hXX19ERUlZTHY1QUhKVlVYOVZlT3RmTGlLU0I5OHZZT2_SAbcBQVVfeXFMTmpWUE1TUWl6eGdRYlJ1MUh3eEJxN1dLNmZZWjIxUWVROTMwajUycnJKTDZTZ1JrUUl2bXlpOUJqNW9uUjExQ2x3ZlR5Ukl1WWtsNG10WGQ5dGx5UzFtSXNSYzRQam1ubmhOa1h3NC0wSDJ0c19HTDhPLVdvb3AtVm16NW8zOXZwdW5PTWZOLWEwcVRBTE1JV1YxMTFfejhCdG9JWXNuazFDczNSdEFfVy16Z1BwZ3hZ?oc=5",
+   "source": "TechGig",
+   "published": "2026-12-04T23:51:10+00:00",
+   "title": "Dell brings Amazon open-weight Ergo model to on-premises AI infrastructure",
+   "text": "",
+   "title_th": "Dell นำโมเดล Ergo ของ Amazon มาใช้ในโครงสร้างพื้นฐาน AI แบบ On-premises",
+   "summary_th": "Dell ประกาศรองรับโมเดล Ergo ของ Amazon บนโครงสร้างพื้นฐาน AI ของตนเอง เพื่อช่วยให้องค์กรสามารถใช้งานโมเดลโอเพนเวทได้ภายในระบบของตนเองอย่างปลอดภัย",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Dell",
+    "Amazon"
+   ],
+   "importance": 3,
    "ai": true,
    "dedup": true
   },
@@ -2569,6 +2868,10 @@
     {
      "source": "YourStory.com",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Id1dsS1ZQNE90TVlrZnNYSmc1WklnbER6d3RlNzkxZ0lYWnJVa3lmRFFTa3ZjaVFFSWl4ZEFNNHZ5U25OMEtnb2lXbS1fY2NFclJNMTVvSlBnd190eENEMTVRdW9FTDJ5VGZ1TElERFFod09UaDR1Uw?oc=5"
+    },
+    {
+     "source": "TechGig",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVjF0dFRDRE1ndEs5YmhKenhMRmxILUI4MXFmczJ1WFh0ZUJVQTRrS1BzUEh5a2JtelpNdXJMYjZnT2VfYUoxS0d6eU1IUExMN2tQcGJ6Mm5rRkxNZ3RIZTh6aWJ4UVlsQjhfRHVyZkxUSzhUUGNTTjJ5U2tfVnpnZjhnSDJDRGRHLWY3a19lS3RvX3h1TUFFZXB1TXptZGFHUGNfTmpUbnN2Q0V50gGyAUFVX3lxTE12UEJJMmo3eFFtWktVdFM0TzY3aVA0S3kwX0ZTRUttbHVKMjJtZlR3T2d6aFQ1ZElHVTB3Y2MxdVhHMmhlV2J2Rl82SzduaV9TcmpUMWhvNXZEQ1VoTWJkQ2hmN24zNVpmUnhHbmV4ZmVlQ1oyNDZFZGhKVTYxYXY0OFdWQ21FQ1RxUUc3RnJWNERNclFDd2plZHQ2WFhSV21hdnA1STROZkZNUngybERZMkE?oc=5"
     }
    ],
    "dedup": true
@@ -3572,11 +3875,18 @@
    "summary_th": "Hugging Face เปิดตัว Molmo 3 ซึ่งเป็นโมเดล Vision-Language แบบเปิดที่เน้นความสามารถในการเข้าใจและประมวลผลข้อมูลในรูปแบบ 3D ได้อย่างแม่นยำ",
    "category": "โมเดลใหม่",
    "companies": [
-    "Hugging Face"
+    "Hugging Face",
+    "Allen Institute for AI"
    ],
    "importance": 4,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUU1JeDJKVlBsYWVOWTVQOHhYQ2hjTzd5c1BZTHdSWnlXQ29oVHJwS3pHdXVDeDdub3VyWEJZVWotV1YzeFRFLWgwdXU2QXE2WDNiZUdfaEo3UXFkSHJvQjhkWlBZay1BWE9GZmY2Q1c2RVgxakdHQXRKNWFtTFNGblp3?oc=5"
+    }
+   ]
   },
   {
    "id": "3b89e611a996",
@@ -17060,336 +17370,6 @@
    "category": "โมเดลใหม่",
    "companies": [
     "Moonshot"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "3811fe4dfce8",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01MGRrLWtzMFdfa3BRcVdJakZ4NVdUQ2xwME14S1NvNFVwUk5XNkE5a2MzQ3RaSHZOck1UekRRclQ4VTM2c09MOFpZZTBXVkVOWi1pS0xn?oc=5",
-   "source": "LINE TODAY",
-   "published": "2026-11-22T03:13:50+00:00",
-   "title": "ทดลองใช้ AI ช่วยหาโปรโมชัน Black Friday พบราคาคลาดเคลื่อน ลิงก์เสีย-สินค้าไม่ตรงงบ | การเงินธนาคาร",
-   "text": "",
-   "title_th": "ทดลองใช้ AI ช่วยหาโปรโมชัน Black Friday พบปัญหาข้อมูลคลาดเคลื่อน",
-   "summary_th": "ผลการทดสอบการใช้ AI ช่วยค้นหาโปรโมชันพบข้อผิดพลาด เช่น ลิงก์เสียและราคาสินค้าไม่ตรงกับงบประมาณ สะท้อนถึงข้อจำกัดของ AI ในการใช้งานจริง",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "381628060ea9",
-   "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-   "source": "Hacker News",
-   "published": "2026-11-22T02:14:14+00:00",
-   "title": "Data Processing Incidents on Inference Providers",
-   "text": "142 points, 54 comments on Hacker News (https://news.ycombinator.com/item?id=50595554)",
-   "title_th": "รายงานเหตุการณ์ความปลอดภัยในการประมวลผลข้อมูลบนผู้ให้บริการ Inference",
-   "summary_th": "มีการรายงานถึงปัญหาด้านความปลอดภัยในการประมวลผลข้อมูลของผู้ให้บริการ Inference ซึ่งส่งผลกระทบต่อความเชื่อมั่นของผู้ใช้งาน",
-   "category": "อื่นๆ",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "67786b63779f",
-   "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
-   "source": "Hacker News",
-   "published": "2026-11-22T02:10:02+00:00",
-   "title": "The Mythology of Conscious AI",
-   "text": "133 points, 356 comments on Hacker News (https://news.ycombinator.com/item?id=50595537)",
-   "title_th": "ตำนานเรื่อง AI มีจิตสำนึก (The Mythology of Conscious AI)",
-   "summary_th": "บทวิเคราะห์บน Hacker News ที่ถกเถียงเกี่ยวกับแนวคิดเรื่องการมีจิตสำนึกของ AI โดยมองว่าเป็นเพียงความเชื่อหรือตำนานที่ถูกสร้างขึ้นมา",
-   "category": "อื่นๆ",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "529e8f1f1b67",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kZFprWm9SQVVFRDFfYmpFZjlhc2xfalVnOEI2TDFQQlBRUkhBX3R2TzE3TzFDRkxfM1g1VkZma1NxNmpPV212THFiWnBfRE5La0dr?oc=5",
-   "source": "posttoday",
-   "published": "2026-11-22T02:01:00+00:00",
-   "title": "Microsoft ชูอนาคต AI ใหม่ องค์กรต้องเป็นเจ้าของเทคโนโลยี",
-   "text": "",
-   "title_th": "Microsoft ชูวิสัยทัศน์องค์กรต้องเป็นเจ้าของเทคโนโลยี AI",
-   "summary_th": "Microsoft เน้นย้ำถึงความสำคัญที่องค์กรควรเป็นเจ้าของเทคโนโลยี AI เพื่อสร้างความได้เปรียบและเตรียมพร้อมสำหรับอนาคต",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Microsoft"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "658e97edaac8",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdFlxMVFEWUJKWEFhNDJCT09sRFBEak1FZlZEOGlDWlB5Z21NRmVvcVhialJYcUFnZFp0MFg3NmJ2XzdUWGVqZTNfdE9NbE9SOXJjbnpzc2NPdFM0OFlGaVh2T0VaM1NrbjUtZmY2VTRBVGFGeFFxVDNZeG55WUhHWlByN0l1OVFSV0ttZjYtM0g4ZE95MmdLTF8zZ1Bhc0pReVFzR0NmYmt1UlZLUUpMM1hrODNtbFZsTWZFR2dGazVaWElkZzZ2TmZyVkdwTUNEZm9n?oc=5",
-   "source": "디지털투데이",
-   "published": "2026-11-22T01:47:03+00:00",
-   "title": "Thinking Machines Lab unveils laptop-runnable model Inkling 2 Mini, highlighting coding strength",
-   "text": "",
-   "title_th": "Thinking Machines Lab เปิดตัว Inkling 2 Mini โมเดล AI ขนาดเล็กที่รันบนแล็ปท็อปได้",
-   "summary_th": "Thinking Machines Lab เผยโฉม Inkling 2 Mini โมเดล AI ที่เน้นความสามารถด้านการเขียนโค้ดและออกแบบมาให้สามารถรันบนแล็ปท็อปทั่วไปได้",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Thinking Machines Lab",
-    "Hugging Face"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true,
-   "also": [
-    {
-     "source": "Digg",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hNS0xYWVJUnlsVDFLYmVpTnprLUs1SE9ILUt1TXBlSWZnX2JJcENrRUFBZkJySVFNdHpsZmhNRnhMU3JD?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "50693b92b9fc",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOOENJelFNUTVyYjZqWU5VbEFYM084SnlHMUhEdWFwSTVLR3QzRVZMOGNTLVhlMlhKY1BRS3N5S2h0bTdPd0lxQW1yanY0UkhGd3NoU2VXekgtMzFsazZZNWNObFp6RFNsdEpFTGdkVXB0eEtNbEE?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-11-22T01:25:00+00:00",
-   "title": "Chainalysis Finds 55% Jump in China-Linked Stablecoin Payments Tied to AI Proxy Access",
-   "text": "",
-   "title_th": "Chainalysis พบการใช้ Stablecoin เชื่อมโยงจีนพุ่ง 55% หลังการเข้าถึง AI Proxy",
-   "summary_th": "รายงานจาก Chainalysis ระบุว่ามีการใช้ Stablecoin ที่เกี่ยวข้องกับจีนเพิ่มขึ้นอย่างมีนัยสำคัญ ซึ่งเชื่อมโยงกับการเข้าถึงบริการ AI ผ่าน Proxy",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Chainalysis"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true,
-   "also": [
-    {
-     "source": "Crypto Briefing",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV0Q1STZOVllEWmZRZlVtNF9FbDU4Sk0zNUxCOFpfOWYwcEVYcE1oYjY4V05LRzBjR3dneFJ0bUQ3VHVwN1V1NmdWNkFhZVpwZ2FCdzdwWjBPYlM2XzVzZFpHczJlZjZkZWU1eFVRZ2E2WUszODRtZTlYZVpJV2podw?oc=5"
-    },
-    {
-     "source": "Hokanews",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCcldjU1Z4OGthMXFCNmFkRE5aZU11azZkRmtuN013R0FTWXdfblhXNnZaMHV2RDVKVXF4clJBaFI3Y3FUY3JnM0UxSDFza25wQ3NmTnNobTdhVWZYcE5lMTZXclZDMHgtSHJUSEhsbEpLaWhKSkplSl9KRDlldw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "23de634eaf3a",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqWEpRMklleUc3ZDg1UFlNamRKN0hvck0tX0YtSEZnMU1vVURIalY5ZFlvUTNONDBJT1dhSFZTMEhkcHVDVUg1V2hTTGtKbk00dWFVVVF0WlA?oc=5",
-   "source": "Cryptonews.net",
-   "published": "2026-11-22T00:31:51+00:00",
-   "title": "Chainalysis reports 55% surge in China-linked stablecoin payments after US AI launches",
-   "text": "",
-   "title_th": "Chainalysis พบการใช้ Stablecoin เชื่อมโยงจีนพุ่ง 55% หลังสหรัฐฯ เปิดตัว AI",
-   "summary_th": "รายงานจาก Chainalysis ระบุว่ามีการเพิ่มขึ้นของการชำระเงินด้วย Stablecoin ที่เชื่อมโยงกับจีนถึง 55% หลังจากมีการเปิดตัวเทคโนโลยี AI ในสหรัฐอเมริกา",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Chainalysis"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "f598fefaa931",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZk5DTlk1MG9TUTMyOThsVVFKNFc3SG56QS1WMm5mdDZJWk1pTWRJWk1sVnlqSzREdDByVFVXd3JDdkxUR3FFWjNFZFMzNGJqZlZ3UlVsZ1JienhzTVdCVVVLZEFTd05hNGxzbGhidHhvLTRDWFFXSGpNUmVHd0tTQV9DUEJ2NFVuNmJ5d3d3?oc=5",
-   "source": "조선일보",
-   "published": "2026-11-22T00:07:29+00:00",
-   "title": "Anthropic's $2 Trillion IPO Sparks Debate: Can AI Deliver Returns?",
-   "text": "",
-   "title_th": "กระแสวิพากษ์วิจารณ์ IPO มูลค่า 2 ล้านล้านดอลลาร์ของ Anthropic",
-   "summary_th": "การเตรียมตัวเข้าสู่ตลาดหลักทรัพย์ของ Anthropic สร้างข้อถกเถียงในวงกว้างว่าเทคโนโลยี AI จะสามารถสร้างผลตอบแทนได้คุ้มค่าตามมูลค่าที่คาดการณ์ไว้หรือไม่",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "90764538b4df",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOejJmakJOUXNoWV9XYUtYdUZra0V0S21Uc2c4MnhPb3o4WEhEbXcxRi1OLW01cnNVLVVCVGtOZkQ3NU10eURGQy1PNldWSkNuaVNjdmNVVEd0czY3czNIdzlSbkE3eVJtNDhsdGZPYUlYSklyUG10Ny03QlYyV3pNMEJGV0NKSnY3WFZrUUxpcC14NjNwSThrVXp3?oc=5",
-   "source": "explainx.ai",
-   "published": "2026-11-22T00:00:00+00:00",
-   "title": "Inference Optimisation Skill: Claude Code LLM Tuning",
-   "text": "",
-   "title_th": "ทักษะการปรับแต่ง Claude Code LLM เพื่อเพิ่มประสิทธิภาพการทำงาน",
-   "summary_th": "บทความแนะนำเทคนิคการปรับแต่ง (Tuning) โมเดล Claude Code เพื่อเพิ่มประสิทธิภาพในการประมวลผลและลดต้นทุนการใช้งานสำหรับนักพัฒนา",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "9b6792ec45b4",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTjNyTEdfRHJIMjNQeFhZclA0TzdfbUtucWNnMmFLMGN1TG0tZFZ5U0hCMDViYVo3c0tMckVRUTEzOWRvV3VnZjFqa29NME43cmUwMm1vSzA0M0piMWMwdWFNanMtOUxTV3pXTXJkTkgwa1g0WV9hYVlpUkFzNkN0MnEwRzVPbVY1Z3dYcEp5T3JtbDdDcFJn?oc=5",
-   "source": "explainx.ai",
-   "published": "2026-11-22T00:00:00+00:00",
-   "title": "GAMA-Bench: Gender Moral Framing Bias in LLMs",
-   "text": "",
-   "title_th": "GAMA-Bench: การวัดอคติทางศีลธรรมเรื่องเพศใน LLMs",
-   "summary_th": "แนะนำ GAMA-Bench เครื่องมือสำหรับประเมินอคติทางศีลธรรมที่เกี่ยวข้องกับเพศในโมเดลภาษาขนาดใหญ่ เพื่อช่วยให้การพัฒนา AI มีความยุติธรรมมากขึ้น",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "978961a198e8",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMmx1eW9hQXJ4MTRfWkhIYXppb2ZFRE56ckdSYXB1UTY1dFZrblVIaU53bW9QYjRzazRfN3Nabnc0X3FSMmRMUVgzQjA3SWh1ZVNIVUlYR0hYdjNKalhZYWdJRnVwNl9mTXBFLW9PR2lOOXJtLVRSWU8ydkdNc2RNbTF2Q2lrVWQxTUx4c1h3VXU?oc=5",
-   "source": "explainx.ai",
-   "published": "2026-11-22T00:00:00+00:00",
-   "title": "Anthropic IPO: 6-Month Banker Rival Ban Explained",
-   "text": "",
-   "title_th": "เบื้องหลังการห้ามธนาคารรับงาน IPO ของ Anthropic นาน 6 เดือน",
-   "summary_th": "อธิบายเหตุผลและที่มาของการที่ Anthropic ออกกฎห้ามธนาคารที่เกี่ยวข้องกับการทำ IPO เข้ามามีส่วนร่วมในช่วงเวลาที่กำหนด ซึ่งเป็นประเด็นที่น่าสนใจในแวดวงธุรกิจ AI",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "a6878bb3a435",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSGZETjRubFZfbVNCWWU0WmIzQ1RwUlRRVjJyQmUxWlF2dlp4OUFWam1CakVkVGdoNTZZYzFIODdOTmN2WDJwSGY3bVVGVkJmZnJ0WlhqRHlDdzNHQUZEeVltVkRXOUVPbTJ0c2JwSFpLVWR0WGEwSElKUUZJa0pTZ3BsaldaMlZFYVZOWUJCbkZjZ2p0?oc=5",
-   "source": "explainx.ai",
-   "published": "2026-11-22T00:00:00+00:00",
-   "title": "Zero Trust for AI Agents: Anthropic's 3-Tier Guide",
-   "text": "",
-   "title_th": "Zero Trust สำหรับ AI Agents: คู่มือ 3 ระดับจาก Anthropic",
-   "summary_th": "Anthropic เผยแพร่แนวทางความปลอดภัยแบบ Zero Trust สำหรับการใช้งาน AI Agents โดยแบ่งออกเป็น 3 ระดับ เพื่อช่วยให้องค์กรจัดการความเสี่ยงได้อย่างมีประสิทธิภาพ",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "a95f5b13b9c4",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2VlSE5neWNfbFUzU2V1c2N1dTBvUnh4YzV1UVFwQ3NBZUxmS0pwWlhteWtVRldfSndxSkM1VEdmM0staElVbXdLUHYtVGdObm5fT2g1eWE3MnNLMzR6R3pmWVYzSjVXX1NKVnJaNVJpWHMzcF9GbWxRM054dG02N2luX3ZwcTZseERQWXpnZEVtOFZNYlVTMmFSb0FXU1RMZEtJZTNR?oc=5",
-   "source": "explainx.ai",
-   "published": "2026-11-22T00:00:00+00:00",
-   "title": "Anthropic Data Center Power: 87% Gas and 11% Coal by 2028 in New Study",
-   "text": "",
-   "title_th": "ผลวิจัยชี้ Data Center ของ Anthropic ใช้ก๊าซ 87% และถ่านหิน 11% ภายในปี 2028",
-   "summary_th": "งานวิจัยใหม่เปิดเผยสัดส่วนการใช้พลังงานของศูนย์ข้อมูล Anthropic ในอนาคต ซึ่งสะท้อนถึงความท้าทายด้านสิ่งแวดล้อมจากการขยายตัวของโครงสร้างพื้นฐาน AI",
-   "category": "อื่นๆ",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "a1f60855c761",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQXzJkRmJ5SG9Ial9xRVRpWW00bW4wQV9Rb2lpZ0Z6bEdwUXBRaXhWZWNiT2ZzcjhERmJvMWNub3NxamY3ek1xMUdQTFFVOE9mbF9jQ2NFM1VEa3U1LUtBME5RVlFMRlBKUkZCSExWNkxReEZ0Rk80WjVGN3B3dDFZemxIUmdSUjZRMVJQSXNIaw?oc=5",
-   "source": "explainx.ai",
-   "published": "2026-11-22T00:00:00+00:00",
-   "title": "Claude AI Workshop: Free, Paid, and Official Formats (2026)",
-   "text": "",
-   "title_th": "สรุปรูปแบบการใช้งาน Claude AI: ฟรี จ่ายเงิน และแบบทางการ (2026)",
-   "summary_th": "รวบรวมข้อมูลรูปแบบการเข้าถึงและใช้งาน Claude AI ในปี 2026 ทั้งเวอร์ชันฟรีและเวอร์ชันสำหรับองค์กร เพื่อเป็นแนวทางสำหรับผู้ใช้งาน",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "de5cd1a6d51d",
-   "url": "https://openai.com/index/perplexity-and-intelligence",
-   "source": "OpenAI",
-   "published": "2026-11-22T00:00:00+00:00",
-   "title": "Perplexity and Intelligence",
-   "text": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-   "title_th": "ทำความเข้าใจ Perplexity กับการวัดประสิทธิภาพโมเดล AI",
-   "summary_th": "OpenAI อธิบายถึงการใช้ค่า Perplexity เพื่อวัดความก้าวหน้าของโมเดล AI โดยเน้นย้ำว่าวิธีนี้สามารถช่วยให้นักพัฒนาสร้างแนวทางร่วมกันในการประเมินความสามารถของโมเดลที่เกิดขึ้นใหม่ได้",
-   "category": "งานวิจัย",
-   "companies": [
-    "OpenAI"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "21bd1d482ae2",
-   "url": "https://simonwillison.net/2026/Nov/21/muru/",
-   "source": "Simon Willison",
-   "published": "2026-11-21T23:56:28+00:00",
-   "title": "Muru",
-   "text": "Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since. Muru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps both in development and production. As he did with wrapture , he's been publishing an extraordinarily detailed account of the project as he works on it - as part of his development process. Here's everything he's published so far, all in the last three weeks: 2026-11-04 — Twenty years of mod_wsgi, and what comes next 202",
-   "title_th": "เปิดตัว Muru เซิร์ฟเวอร์ Python ที่ใช้ AI ช่วยในการพัฒนา",
-   "summary_th": "Muru เป็นเซิร์ฟเวอร์ Rust ตัวใหม่ที่ออกแบบมาเพื่อรันแอปพลิเคชัน Python ทั้งในระดับพัฒนาและใช้งานจริง โดยมีจุดเด่นคือการนำ AI มาช่วยเพิ่มประสิทธิภาพในการทำงาน",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "1107ca7f4064",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSm1TRFdNdzF0cW1QanRoODY2VkMyRmlGWHRVYWxsb3JFT190Q2xtQzRuX2oxMEhLeFo4TTFPMHF1WUtqNnUtUW5WVnpMYXJsazZGZTNHYUFNaWZXUmlvdXZpdGlmeGZEY3NydnV4OFhTZnU1c190d280UmpjSF81VWZ3?oc=5",
-   "source": "Bleap",
-   "published": "2026-11-21T22:45:46+00:00",
-   "title": "Anthropic ANT IPO: Claude Stock Price and Key Facts 2026",
-   "text": "",
-   "title_th": "ข้อมูลสำคัญเกี่ยวกับราคาหุ้นและ IPO ของ Anthropic ในปี 2026",
-   "summary_th": "สรุปข้อมูลเบื้องต้นเกี่ยวกับการเสนอขายหุ้น IPO ของ Anthropic และการวิเคราะห์ราคาหุ้น Claude ที่นักลงทุนควรทราบ",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "036c3debea8a",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONlA3YmE1SENKMHdqY2MwSEVFRFQ3eW9URjRhTW83QjNCN0U3SUhweC1vTGhfYml6SG9Sc19wVHVhY1VobG9NLVM4V29Ca2QzMnByUjh0clFFOGhFSE9XcVVfNUxlVTdnRTE3ak5oYzd0alQ4QkV3NUYydFIxYXBOWEhtblhQM25NRDY4czBDMHE5VUQxc1B6N3Q3eXNoazk0TE9PbG13?oc=5",
-   "source": "Startup Fortune",
-   "published": "2026-11-21T22:23:08+00:00",
-   "title": "Lean groups certify Claude-assisted Riemann hypothesis proof from Anthropic",
-   "text": "",
-   "title_th": "กลุ่มนักวิจัยตรวจสอบการพิสูจน์สมมติฐาน Riemann ที่ช่วยโดย Claude",
-   "summary_th": "มีการตรวจสอบการพิสูจน์สมมติฐานทางคณิตศาสตร์ Riemann ที่อ้างว่าทำสำเร็จโดยความช่วยเหลือจากโมเดล Claude ของ Anthropic",
-   "category": "งานวิจัย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "204f20d1975d",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtanMyOVRpbzZVaVYwVVJJbnVmMjRDT0tGX1hSbUE2QXlQTDB6Sm05UUNXSXdRbHE0TFdUeGdXbXdLS3R0Y1poSA?oc=5",
-   "source": "Digg",
-   "published": "2026-11-21T22:04:38+00:00",
-   "title": "Anthropic’s Levent Alpöge claims a Claude-assisted proof of the Riemann hypothesis",
-   "text": "",
-   "title_th": "Levent Alpöge จาก Anthropic อ้างการพิสูจน์ Riemann hypothesis โดยใช้ Claude",
-   "summary_th": "Levent Alpöge นักวิจัยจาก Anthropic ได้นำเสนอผลงานการพิสูจน์สมมติฐานทางคณิตศาสตร์ที่ซับซ้อนโดยอาศัยความช่วยเหลือจากโมเดล Claude",
-   "category": "งานวิจัย",
-   "companies": [
-    "Anthropic"
    ],
    "importance": 4,
    "ai": true,

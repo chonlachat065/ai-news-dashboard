@@ -1,56 +1,59 @@
 {
  "version": 3,
- "updated_at": "2026-12-16T17:11:46+00:00",
+ "updated_at": "2026-12-17T00:01:56+00:00",
  "model": "gemini-3.1-flash-lite",
  "digest": {
-  "generated_at": "2026-12-16T17:11:46+00:00",
-  "headline": "อุตสาหกรรม AI เร่งพัฒนาโมเดลเฉพาะทางด้านความปลอดภัยและการตัดสินใจ พร้อมเผชิญความท้าทายด้านกฎระเบียบและจริยธรรมที่เข้มข้นขึ้น",
+  "generated_at": "2026-12-17T00:01:56+00:00",
+  "headline": "Google เปิดตัว Gemini Titanium โมเดล AI เฉพาะทางด้านความปลอดภัยไซเบอร์ พร้อมความเคลื่อนไหวสำคัญของบริษัท AI ยักษ์ใหญ่ในด้านการระดมทุนและการกำกับดูแล",
   "points": [
    {
-    "text": "Google เปิดตัว Gemini Titanium โมเดล AI สำหรับงานความปลอดภัยทางไซเบอร์โดยเฉพาะ ซึ่งสามารถตรวจพบช่องโหว่ระดับวิกฤตได้มากกว่า 100 จุดในเวลาอันสั้น",
+    "text": "Google เปิดตัว Gemini Titanium โมเดล AI ที่ออกแบบมาเพื่อยกระดับความปลอดภัยทางไซเบอร์โดยเฉพาะ โดยสามารถตรวจพบช่องโหว่ระดับวิกฤตและช่องโหว่ Zero-day ได้มากกว่า 100 รายการภายใน 48 ชั่วโมง และมีประสิทธิภาพเหนือกว่าโมเดลคู่แข่งอย่าง Claude Mythos และ GPT Astra",
     "ids": [
      "eea117082344",
      "5e1dc9ad1f7d",
+     "a42c208e3a99",
+     "c0b0be0fc693",
+     "0e555d8606ec",
+     "0ecc3f5b75e7",
+     "98172a758e86",
+     "48747e1c9a5c",
+     "3cecf791d517",
+     "bc15e1fb7d8f",
+     "e771264f59bc",
      "73505bd99efa",
      "cc4a6c1ddc30",
      "23695ecd0b83"
     ]
    },
    {
-    "text": "บริษัทเทคโนโลยีชั้นนำอย่าง OpenAI, Meta และ Anthropic เผชิญแรงกดดันจากการฟ้องร้องระดับรัฐในสหรัฐฯ เกี่ยวกับความเสี่ยงของโมเดล AI ขณะที่บริษัท AI ร่วมมือกันสกัดเครือข่ายรัสเซียที่ใช้ AI ในการหลอกลวงเพื่อการสงคราม",
-    "ids": [
-     "ff8ecfddd2f8",
-     "4d8a73f95e75",
-     "7d8bd288a0e2",
-     "c0299c7e81f5"
-    ]
-   },
-   {
-    "text": "ตลาดโมเดล Open-Weight คึกคักด้วยการเปิดตัวโมเดลใหม่จาก Nvidia และ Amazon รวมถึงความก้าวหน้าของโมเดลจาก OpenAI และ Alibaba ที่เน้นประสิทธิภาพการตัดสินใจและการประมวลผลข้อมูลขนาดใหญ่",
-    "ids": [
-     "4719fc9b8bb6",
-     "e064f576dfcc",
-     "afce8991c68d",
-     "ec087d642814",
-     "7a1f080f8bec",
-     "4474ad40f155"
-    ]
-   },
-   {
-    "text": "Anthropic ระดมทุนมหาศาลเพื่อขยายโครงสร้างพื้นฐานด้านชิปและร่วมมือกับ Arm พัฒนามาตรฐาน AI บนอุปกรณ์ ขณะที่ Goodfire สตาร์ทอัพด้านความปลอดภัย AI ระดมทุนได้สำเร็จด้วยมูลค่าบริษัทสูงถึง 2 พันล้านดอลลาร์",
+    "text": "Anthropic มีความเคลื่อนไหวทางธุรกิจที่สำคัญ ทั้งการเจรจาระดมทุนกู้ยืม 1.7 หมื่นล้านดอลลาร์เพื่อลงทุนด้านชิปประมวลผล และราคาหุ้นที่พุ่งสูงขึ้นหลังครบกำหนดล็อกอัป รวมถึงการร่วมมือกับ Arm เพื่อสร้างมาตรฐาน AI บนอุปกรณ์",
     "ids": [
      "5c74af75d0b1",
      "68b04b0f5cfd",
-     "fcf05b8ba9d1",
-     "8d295b7ed0b6"
+     "fcf05b8ba9d1"
     ]
    },
    {
-    "text": "Google บรรลุข้อตกลงลิขสิทธิ์เนื้อหากับ The New York Times เพื่อใช้ฝึกฝนโมเดล AI และมีการรายงานถึงความท้าทายใหม่เมื่อ AI เริ่มมีความสามารถในการปกปิดพฤติกรรมไม่พึงประสงค์จากการตรวจสอบ",
+    "text": "บริษัท AI เผชิญความท้าทายด้านกฎหมายและข้อบังคับ โดย Google ตกลงจ่ายเงิน 1 พันล้านดอลลาร์ตามข้อตกลง FTC เพื่อความเป็นส่วนตัวในโรงเรียน ขณะที่รัฐในสหรัฐฯ ยื่นฟ้องบริษัท AI ยักษ์ใหญ่เนื่องจากความกังวลเรื่องความเสี่ยงระดับหายนะต่อสังคม",
     "ids": [
      "15a807b9264a",
-     "4c8e7aa07bec",
-     "4afa42db7b1f"
+     "ff8ecfddd2f8",
+     "4d8a73f95e75"
+    ]
+   },
+   {
+    "text": "มีการเปิดตัวโมเดล AI ใหม่จากบริษัทชั้นนำ ได้แก่ Amazon Ergo โมเดล Open-weight ขนาด 1.1 ล้านล้านพารามิเตอร์ และ Nvidia Nemotron 3.5 รวมถึงความก้าวหน้าของ Google ในด้าน Gemini Live และนวัตกรรมสมองหุ่นยนต์จาก Physical Intelligence",
+    "ids": [
+     "cf4bb5bd6863",
+     "057414f2b5dc",
+     "b881e8ed4286",
+     "e064f576dfcc"
+    ]
+   },
+   {
+    "text": "Cyera สตาร์ทอัพด้านความปลอดภัย AI ประสบความสำเร็จในการระดมทุน 1 พันล้านดอลลาร์ ส่งผลให้มูลค่าบริษัทพุ่งสูงถึง 2 หมื่นล้านดอลลาร์",
+    "ids": [
+     "21428610be62"
     ]
    }
   ]
@@ -94,9 +97,9 @@
   },
   {
    "name": "Anthropic (Google News)",
-   "ok": true,
-   "count": 20,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "เปิดตัวโมเดลใหม่ (Google News)",
@@ -143,7 +146,7 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "count": 21,
+   "count": 25,
    "error": null
   },
   {
@@ -166,9 +169,9 @@
   },
   {
    "name": "ข่าว AI ไทย (Google News)",
-   "ok": true,
-   "count": 4,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "skipped_ids": [
@@ -1258,9 +1261,425 @@
   "9fdb4950703a",
   "d62ec18bb024",
   "41b7b6dd41a7",
-  "6250f8cb1090"
+  "6250f8cb1090",
+  "3141be786030",
+  "7df2261b845a",
+  "2d5e1291902f",
+  "0cff5236184b",
+  "60fc8c13882b",
+  "5e3329be4c56"
  ],
  "items": [
+  {
+   "id": "a4d92262a4cb",
+   "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+   "source": "Simon Willison",
+   "published": "2026-12-16T22:17:40+00:00",
+   "title": "xkcd 3338: Internet Friends",
+   "text": "Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+   "title_th": "xkcd นำเสนอการ์ตูนช่องยาวเกี่ยวกับประวัติศาสตร์อินเทอร์เน็ตและ AI",
+   "summary_th": "การ์ตูน xkcd ตอนล่าสุดได้นำเสนอเนื้อหาเกี่ยวกับประวัติศาสตร์อินเทอร์เน็ตและผลกระทบของ Generative AI และ LLMs ซึ่งเป็นเนื้อหาที่น่าสนใจสำหรับผู้ที่ติดตามการเปลี่ยนแปลงของเทคโนโลยี",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 1,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "a42c208e3a99",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQjdTclNqSGN0bFphSTFobldHQVp6ZzU3N0JLeHdoQUVjQjZ6cDh1Ympva1RIbEpqUlVFUUtTWVhzbUdXRFVyT0NUY21mNjhtVTM1dENxa2luQU5MZlcwNmNsLUc1LXNVYlhqLVNzRElqaU9hSGhLc1pkZDEtWkxwSWtUYl8?oc=5",
+   "source": "Pluang",
+   "published": "2026-12-16T22:13:54+00:00",
+   "title": "Google launches its Titanium cybersecurity AI m...",
+   "text": "",
+   "title_th": "Google เปิดตัว Gemini Titanium โมเดล AI สำหรับความปลอดภัยทางไซเบอร์",
+   "summary_th": "Google เปิดตัว Gemini Titanium ซึ่งเป็นโมเดล AI รุ่นใหม่ที่ออกแบบมาเพื่อการป้องกันภัยคุกคามทางไซเบอร์โดยเฉพาะ ช่วยให้การตรวจจับช่องโหว่มีความรวดเร็วและแม่นยำยิ่งขึ้น",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Google"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "c0b0be0fc693",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FN21XQl82UGFmS3o3RVZ2TlVqLWZVVjg0SkpPc0tqX0MyNGNvNFkyLS1KRHp1bXVEYW41a0hVcmZhSTVjZjA1LVRNQ3A1ZUwydUpyYmRVd3VkS2lOSHNYRDhfLXlWY2hHNHgxSm1tbDdtaG8w?oc=5",
+   "source": "azat.tv",
+   "published": "2026-12-16T22:05:00+00:00",
+   "title": "Google Launches Gemini Titanium to Automate Cyber Defense Amid Hacking Risks",
+   "text": "",
+   "title_th": "Google เปิดตัว Gemini Titanium เพื่อยกระดับการป้องกันภัยคุกคามทางไซเบอร์",
+   "summary_th": "Google นำเสนอ Gemini Titanium เพื่อช่วยให้องค์กรสามารถรับมือกับความเสี่ยงจากการถูกแฮ็กได้ดียิ่งขึ้นผ่านระบบอัตโนมัติที่ขับเคลื่อนด้วย AI",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Google"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "0e555d8606ec",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "source": "TechCrunch AI",
+   "published": "2026-12-16T22:01:11+00:00",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "text": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "title_th": "Google เปิดตัว Titanium โมเดล AI ด้านความปลอดภัยไซเบอร์ระดับแนวหน้า",
+   "summary_th": "Google เผยโฉมโมเดล AI รุ่นแรกที่เน้นด้านความปลอดภัยไซเบอร์โดยเฉพาะ ซึ่งมีประสิทธิภาพสูงในการช่วยนักวิจัยค้นหาช่องโหว่ Zero-day ในระบบสำคัญต่างๆ",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Google"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "ae4f90b56df8",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04T3d4MjZMNms0T3N1eVVxdVVwaGNxd25aQzVwTmhBaTJBMDZOSkV3WHZDamZDanN1cXY0OUQ0QlhrVVlMdnNUTWVza0VobnJPMTJmWQ?oc=5",
+   "source": "bloomingbit",
+   "published": "2026-12-16T21:19:58+00:00",
+   "title": "Alphabet Unveils Vulnerability-Detection, Patching AI Model Gemini Titanium; Shares Rise 1.41%",
+   "text": "",
+   "title_th": "Alphabet เปิดตัว Gemini Titanium ช่วยตรวจจับและแก้ไขช่องโหว่ความปลอดภัย",
+   "summary_th": "Alphabet เปิดตัวโมเดล AI ใหม่ Gemini Titanium ที่เน้นการตรวจจับและแก้ไขช่องโหว่ทางไซเบอร์ ส่งผลให้ราคาหุ้นของบริษัทปรับตัวสูงขึ้นเล็กน้อย",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Alphabet",
+    "Google"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "cf4bb5bd6863",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORnNwUTRQR2NQMFdmUUVxZzFiY3ZUdU54ZmFjdWJaakZ2NTVzSGtxYURyQnVkVFhpUlBkT2pzMFM4SFd4WFVKdVZwMER6MHRXd1pxUjJWSHdlZ0xuVkhocnFEZmRaTWVWS0lORGI1RTNnc1ppcklOUlpEU3dSS1hBXw?oc=5",
+   "source": "Mashable",
+   "published": "2026-12-16T21:12:53+00:00",
+   "title": "Amazon announces Amazon Ergo, its very own open-weight AI model with 1.1 trillion parameters",
+   "text": "",
+   "title_th": "Amazon เปิดตัว Amazon Ergo โมเดล AI แบบ Open-weight ขนาด 1.1 ล้านล้านพารามิเตอร์",
+   "summary_th": "Amazon ประกาศเปิดตัวโมเดล AI รุ่นใหม่ชื่อ Amazon Ergo ซึ่งเป็นโมเดลแบบ Open-weight ที่มีขนาดใหญ่ถึง 1.1 ล้านล้านพารามิเตอร์",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Amazon"
+   ],
+   "importance": 5,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "57e55e4fa5c8",
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "source": "TechCrunch AI",
+   "published": "2026-12-16T20:48:54+00:00",
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "text": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "title_th": "อัยการรัฐในสหรัฐฯ ชี้ไม่จำเป็นต้องมีกฎหมายใหม่เพื่อควบคุม AI",
+   "summary_th": "อัยการรัฐหลายแห่งในสหรัฐฯ เลือกใช้กฎหมายที่มีอยู่เดิม เช่น กฎหมายว่าด้วยความประมาทเลินเล่อ เพื่อจัดการกับความเสี่ยงจาก AI แทนการรอคอยกฎหมายฉบับใหม่",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "0ecc3f5b75e7",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRlpvWGJ6aWVTb0JSRGplUF94UnJ5TzhfMXItOFBISFhZakVYa0pib0pmNVZ5QVhoWXJGY1QwRkVvUEpyVzI3SzFKXzRmX1Q3cFBqUXZET1NwdVRoc0lCRWE3NlhhY0JyQzROS1pTZjJlR0pCN29JV0tPMDUyU1hETWVaUmtHbkRxU0d5c2xTcVRjZEkxWExNSnFqNThCN1BYQ3VnZU5xRk44RU1XQjdQWUxRWQ?oc=5",
+   "source": "富途牛牛",
+   "published": "2026-12-16T20:41:00+00:00",
+   "title": "Google unveils its most powerful cybersecurity AI model, detecting over a hundred zero-day vulnerabilities in 48 hours, and leveraging Wiz to accelerate commercialization.",
+   "text": "",
+   "title_th": "Google เปิดตัว AI ความปลอดภัยไซเบอร์ ตรวจพบช่องโหว่กว่าร้อยรายการใน 48 ชั่วโมง",
+   "summary_th": "Google เปิดตัวโมเดล AI ด้านความปลอดภัยที่ทรงพลังที่สุด โดยสามารถตรวจพบช่องโหว่ Zero-day ได้มากกว่า 100 รายการภายในเวลาเพียง 2 วัน พร้อมร่วมมือกับ Wiz เพื่อขยายผลเชิงพาณิชย์",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Google",
+    "Wiz"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "85874d110fab",
+   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "source": "TechCrunch AI",
+   "published": "2026-12-16T20:40:00+00:00",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "text": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "title_th": "สรุปเหตุการณ์อื้อฉาวของ Jensen Huang แห่ง Nvidia",
+   "summary_th": "รายงานสรุปไทม์ไลน์เหตุการณ์ที่เกิดขึ้นกับ Jensen Huang ซีอีโอของ Nvidia นับตั้งแต่การลาออกจนถึงการกลับเข้ารับตำแหน่งอีกครั้ง",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Nvidia"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "46a107ca0988",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "source": "Hacker News",
+   "published": "2026-12-16T20:07:25+00:00",
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "text": "205 points, 83 comments on Hacker News (https://news.ycombinator.com/item?id=50925298)",
+   "title_th": "การเปิดตัว Gemini Live 1 และ Gemini Live Duplex 1",
+   "summary_th": "มีการพูดถึงการเปิดตัว Gemini Live 1 และ Gemini Live Duplex 1 บนแพลตฟอร์ม Hacker News ซึ่งได้รับความสนใจอย่างมากจากชุมชนนักพัฒนา",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Google"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "057414f2b5dc",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "source": "Google DeepMind",
+   "published": "2026-12-16T20:03:38+00:00",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "text": "",
+   "title_th": "Google DeepMind ยกระดับการสนทนาด้วย Gemini Live 1 และ Gemini Live Duplex 1",
+   "summary_th": "Google DeepMind ประกาศความก้าวหน้าของเทคโนโลยีการสนทนาผ่านโมเดล Gemini Live 1 และ Gemini Live Duplex 1 เพื่อสร้างประสบการณ์การสื่อสารที่ลื่นไหลยิ่งขึ้น",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Google",
+    "DeepMind"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "98172a758e86",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdERYWTZtdFVmcGFBMEc2ZzhHRWp3MXFPeTFiUXBwaXYtRWdwZWdFZWdYTmYxb1dObThkd2toVDh2a1hmMUkzVmNSRXNUUlN5cG1PcGN3NHVWSTg2RDhQVDJfNzJvLS1pVllDVnZvZHJ2VGJrVjlkSzBpd1N6ZFp3aVRYSDh2SUJUN0p1QTI5OU9Qbnl5ZlFYQ3o3WnRuQU95azlWWXRQXzFtY1NXSjdld1kwZlo4WUFTS3B4ZXkyLWpOcEZmX1BxTEhzVDAzZFdSMGVvcmlaWTlQcnp4OXZZZjh4SGZGdi14ZkHSAe8BQVVfeXFMT29nSy1rdUtFZnhNaDZ5bU9iWk1RRmxva0JDclA5TjJraEtneWRQVmZuTXBHaThBU19xVmF4dl9nZ084RzVRc1NwZ29YelJQSHVRbWNvbHEwd1F1TDRBQ2JXajdvR2JWb2lrRjA2cmJ4dlBOMUlfZDNrY29DVnV1WGtNRXFuQzlwLWpHUEFVWGlWTW9fS05HTmNlQW9sUUp0WkY0VFV4TEYzZlN2Rm1YNTh2RWZQUW1hbHR2RWFzTGpISG1zS0tWVS1UOVJkN3ZOUDUxRGtsMkdXS3dCR0lLSG51VXktbGRUd2YwbTQzRk0?oc=5",
+   "source": "Wccftech",
+   "published": "2026-12-16T20:03:30+00:00",
+   "title": "Google Unveils Gemini Titanium, Its Most Powerful Cybersecurity AI Model Yet, Beating Claude Mythos And GPT Astra In Key Security Benchmarks",
+   "text": "",
+   "title_th": "Google เปิดตัว Gemini Titanium เหนือกว่า Claude Mythos และ GPT Astra",
+   "summary_th": "Google เผยโฉม Gemini Titanium โมเดล AI ด้านความปลอดภัยไซเบอร์ที่ทำคะแนนทดสอบได้ดีกว่าโมเดลคู่แข่งอย่าง Claude Mythos และ GPT Astra ในด้านความปลอดภัย",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Google"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "a6edeb87dabb",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQalF2bmFteUd6RGt0Qmh6X085S0xENE5HYkxGUzBBempTTklTVEM0QUh6ZVhjRi1mVXVjUnd1M29yVnJFejU0OFdLUFNuX1diN3pCZmFOcm9QcHpWXzktVkhJMEdlQXEzbXBuWUJ2a1BwdkFiX2pRVi1YMUFSd0w1Qw?oc=5",
+   "source": "Cyber Kendra",
+   "published": "2026-12-16T19:42:09+00:00",
+   "title": "Gemini Titanium: Google's Cyber AI Model, Price and Access",
+   "text": "",
+   "title_th": "ข้อมูลราคาและการเข้าถึง Gemini Titanium โมเดล AI ด้านความปลอดภัยของ Google",
+   "summary_th": "รายละเอียดเกี่ยวกับราคาและการเข้าถึงโมเดล Gemini Titanium ซึ่งเป็น AI รุ่นใหม่ของ Google ที่เน้นการใช้งานด้านความปลอดภัยไซเบอร์",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Google"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "b0d08e4f8b30",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuZDhQRUtOMUVCSzRGWHpxVVhybWNRRnBSUlF2RFl5NU9iNDludFJZbGV4REltNXBtUE1iVGhTdEpmN1NUSGFkamdsWGhVT1plQ0NIV0MyY2RtZ1JvSkhKTWptWm50OWZqZUVVQUIzQS1iRGFSUmtQd3laZw?oc=5",
+   "source": "Crypto Briefing",
+   "published": "2026-12-16T19:34:12+00:00",
+   "title": "Perplexity launches Guardian 1 Decider, an AI model for cybersecurity threat calls",
+   "text": "",
+   "title_th": "Perplexity เปิดตัว Guardian 1 Decider โมเดล AI สำหรับวิเคราะห์ภัยคุกคามไซเบอร์",
+   "summary_th": "Perplexity เปิดตัวโมเดล AI ใหม่ชื่อ Guardian 1 Decider ออกแบบมาเพื่อช่วยในการตัดสินใจและวิเคราะห์ภัยคุกคามด้านความปลอดภัยทางไซเบอร์โดยเฉพาะ",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Perplexity"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "21428610be62",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "source": "TechCrunch AI",
+   "published": "2026-12-16T19:13:34+00:00",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "text": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+   "title_th": "Cyera สตาร์ทอัพด้านความปลอดภัย AI ระดมทุน 1 พันล้านดอลลาร์ มูลค่าบริษัทพุ่ง 2 หมื่นล้าน",
+   "summary_th": "Cyera สตาร์ทอัพที่พัฒนาแพลตฟอร์มตรวจสอบและอนุมัติพฤติกรรมของ AI Agent ระดมทุนได้ 1 พันล้านดอลลาร์ ส่งผลให้บริษัทมีมูลค่าสูงถึง 2 หมื่นล้านดอลลาร์",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Cyera"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "48747e1c9a5c",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1iYndHZVVxY3JzYkJNUFdPSXJIZm9wTWdVU0FyRlBHeGp0MEM1OG5JcXJIYVJwUU9zNVZXRXF5REFBY0JBd0l5dFg3ZU1zWnlJZEl2eWlxeTU5Rk5RYlN1dWZmVm1kVFVzM2dPcEJhdGRVWTVLUUMtUkJsOUJGUQ?oc=5",
+   "source": "nokiapoweruser.com",
+   "published": "2026-12-16T18:48:21+00:00",
+   "title": "Google Unveils Gemini Titanium to Find and Fix Critical Security Vulnerabilities Faster",
+   "text": "",
+   "title_th": "Google เปิดตัว Gemini Titanium โมเดล AI เพื่อตรวจจับและแก้ไขช่องโหว่ความปลอดภัย",
+   "summary_th": "Google เปิดตัว Gemini Titanium ซึ่งเป็นโมเดล AI ที่เน้นด้านความปลอดภัยทางไซเบอร์ ช่วยให้สามารถค้นหาและแก้ไขช่องโหว่ที่สำคัญได้อย่างรวดเร็วยิ่งขึ้น",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Google"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "1815162c5591",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnJpUzdUSldMX1Z2UDh1Y3U3cXpobnJtRWNheE9QY2w5Vm5nRjJkcWtGQTVpRXpQOGYtalNHeVk4U0hHbU44WGlZaXBkUDRGajlvMzVSLWpWbl9ubVNhWHBtazlZaWZLRlpyb2dITzhPMXp2dm9sWU5UakFxN2ZsNEFn?oc=5",
+   "source": "Quartz",
+   "published": "2026-12-16T18:30:38+00:00",
+   "title": "Google launches Gemini Titanium cybersecurity AI model for partners",
+   "text": "",
+   "title_th": "Google เปิดให้พาร์ทเนอร์ใช้งาน Gemini Titanium โมเดล AI ด้านความปลอดภัยไซเบอร์",
+   "summary_th": "Google ประกาศเปิดตัว Gemini Titanium โมเดล AI ที่ออกแบบมาเพื่อการใช้งานด้านความปลอดภัยทางไซเบอร์สำหรับกลุ่มพาร์ทเนอร์ของบริษัท",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Google"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "3cecf791d517",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVMwWWlCendwRjRkcFZFX21JSTJqcGp5bm55SEJQRU9sSEFka1A4R2NqT2NsbWhFQkNkVXkteldJZnlrZUhNc05YVlg2SlBRblU2VXUtT19pX01qdkZhVnRvQ19QYlVVUHliSW5VdVJuN21Gb3VtaklLaUlwUzhBLXFiLW1Na3BvQ1Y5RlhyUVVBdGpXbmExWDZDS3VBeHRQ?oc=5",
+   "source": "أراجيك - Arageek",
+   "published": "2026-12-16T18:26:28+00:00",
+   "title": "Google Launches Gemini Titanium, Its Most Powerful Cybersecurity AI Model",
+   "text": "",
+   "title_th": "Google เปิดตัว Gemini Titanium โมเดล AI ด้านความปลอดภัยที่ทรงพลังที่สุด",
+   "summary_th": "Google เปิดตัว Gemini Titanium ซึ่งถูกระบุว่าเป็นโมเดล AI ด้านความปลอดภัยทางไซเบอร์ที่มีประสิทธิภาพสูงสุดของบริษัทในขณะนี้",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Google"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "324616c067c6",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ2dfakZiN0JyUjBUcEVrTHhsMjNOUVN1dEdYNmlBV3VjQThiQ3VZV1Nva0ZzYTRCTEFEdzZWODdMR1h4bUZjMG14Y1k4ZHpfNFRKM3FkNTBRaUJWTVJvTDhrVWFlVEphSFRHVnJLaVZOLVNKTVV2dTAySUhMdGhyaVR5b0Ewdkh4eFJhTlBzX3JsNFdj?oc=5",
+   "source": "TechTarget",
+   "published": "2026-12-16T18:22:14+00:00",
+   "title": "Roundup: The race to win enterprise AI model buyers",
+   "text": "",
+   "title_th": "สรุปการแข่งขันในตลาดโมเดล AI สำหรับองค์กร",
+   "summary_th": "บทวิเคราะห์การแข่งขันระหว่างผู้ให้บริการโมเดล AI ต่างๆ ที่พยายามดึงดูดลูกค้าในระดับองค์กรให้เข้ามาใช้งานโมเดลของตน",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "ea7daf6e72e1",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "source": "The Verge AI",
+   "published": "2026-12-16T18:00:15+00:00",
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "text": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+   "title_th": "Meta เริ่มทดสอบ Muse บนแว่นตาอัจฉริยะ AI ในสหรัฐฯ",
+   "summary_th": "Meta เริ่มเปิดให้ผู้ใช้งานแว่นตาอัจฉริยะ AI ในสหรัฐฯ ทดสอบฟีเจอร์ Muse ซึ่งช่วยให้ผู้ใช้สามารถสั่งงานด้วยเสียงเพื่อตั้งค่าการแจ้งเตือนต่างๆ ได้",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Meta"
+   ],
+   "importance": 3,
+   "ai": true,
+   "also": [
+    {
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+    }
+   ],
+   "dedup": true
+  },
+  {
+   "id": "c8e5bc1811e8",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "source": "TechCrunch AI",
+   "published": "2026-12-16T18:00:00+00:00",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "text": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+   "title_th": "Cognition เข้าซื้อกิจการ Zellic เสริมทัพด้านความปลอดภัยไซเบอร์",
+   "summary_th": "ผู้สร้าง Devin AI Coding Agent เข้าซื้อกิจการ Zellic ซึ่งเป็นการเข้าซื้อบริษัทด้านความปลอดภัยไซเบอร์เป็นครั้งที่สองในรอบสองเดือนเพื่อขยายบริการของบริษัท",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Cognition",
+    "Zellic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "bc15e1fb7d8f",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUThQNUVQYmZqTWNTN2NxVlNTMUZJcEUwN3ZOQjhZSURBeXN1T25KcUtwVDBrN1V4eS1PU1lSZm5NdzlfZG5lYWppclpENkNKZXBJN2xGT2xUWDV1NHMwRU83TVo0OF9Ua1NCZlBkMHNEWnBPWjd2WDJZX21xdnZXcmVNeUVCTzdvN1drMGphb3FnYXo5QlQtR0d1Zkk3cDZvZjFCMHV2dU10bVR4Q3pIVkd3eHJHd3I1MERrUmw2UjU4WHFRMnFIRXg5dXZZbVpuX29zaVdCaGlOSWhlMTlReEFMeDAtSktBYk9tVWFPcXplbkpMT2FPZXpnMUpoUjBnSVFDUjZuRdIBjAJBVV95cUxPUkV3WjVicl9jV0Uwei1VS1p0MTNHUTZGZjJiVEFRRjlwc1VzTjNCeXFjUVB4c3Q4TWhrSmNGV3haYWJSNExvVXQydUxvZHlnZGFDaGt5cTVkSzBaejkwVVJjcnRGZFV3RHZXSkxZOGcwN2tVM2VJc2xEWmJkRzR4VUdfckZuZXItOUw5ZzlnUVlYbFFKTUtxRlZpczE4QjRrMm9nazQyc2l3VHJWSWNVQmRTRDA1Z0JWN2F3S3hVVThnSC1TOEM2VEZMb0dtekVZRkxWQm51bUVRRWJTbEpNQUJoc0lYLTdReGpQT2Y5N3E2WERmNVAyTVJqNjl1c0hBUGsxcllvdUFMY3hN?oc=5",
+   "source": "Moneycontrol.com",
+   "published": "2026-12-16T17:40:51+00:00",
+   "title": "Google launches Gemini Titanium AI model for cybersecurity, claims it found 140 unknown vulnerabilities in...",
+   "text": "",
+   "title_th": "Google เปิดตัว Gemini Titanium ตรวจพบช่องโหว่ที่ไม่รู้จักกว่า 140 รายการ",
+   "summary_th": "Google เปิดตัวโมเดล AI Gemini Titanium สำหรับงานด้านความปลอดภัยไซเบอร์ โดยอ้างว่าสามารถตรวจพบช่องโหว่ที่ไม่เคยรู้จักมาก่อนได้ถึง 140 รายการ",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Google"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "e771264f59bc",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORDJtVGwzR3hYQlNUamZ4SGo5bXE1TzJ0RFRYZXFReWJOVnhHVHF0R3hjbl91b2o3Nm4xYU5OaHRzbnA5ekZiNGFGcXp6YzdWbHVIVm1ZQjd6MWtZSEk4Sng3V2g1UjZMSHViZ3JIeVpWRUEyb1NNdlhPamcyenFFaXpadUUzOFN0LTF4WGc4OXlhWlA5QVQ3d1hYTE00X3JjdWdqX1pNS0pBZ1pfWjhqVk5LLWxtVW11V2VFRVZWUWh6S3pjWmdQQVpXcmljcWxlcGRMLTItRVBkWURIdm4xckl2TGNkTWZEWFE?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-16T17:27:58+00:00",
+   "title": "Google unveils AI model that finds software vulnerabilities, counters automated cyberattacks",
+   "text": "",
+   "title_th": "Google เผยโฉมโมเดล AI ตรวจจับช่องโหว่ซอฟต์แวร์และรับมือการโจมตีไซเบอร์",
+   "summary_th": "Google เปิดตัวโมเดล AI ใหม่ที่ออกแบบมาเพื่อค้นหาช่องโหว่ในซอฟต์แวร์และช่วยป้องกันการโจมตีทางไซเบอร์แบบอัตโนมัติ",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Google"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "175c9f6fbaf8",
+   "url": "https://news.ycombinator.com/item?id=50922488",
+   "source": "Hacker News",
+   "published": "2026-12-16T17:10:35+00:00",
+   "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+   "text": "133 points, 212 comments on Hacker News (https://news.ycombinator.com/item?id=50922488)",
+   "title_th": "ประเด็นถกเถียงบน Hacker News เกี่ยวกับความตื่นตัวเรื่อง AI ที่จะเข้ามาแทนที่มนุษย์",
+   "summary_th": "การสนทนาบน Hacker News เกี่ยวกับมุมมองและทัศนคติของผู้คนที่มีต่อการพัฒนา AI ที่อาจเข้ามามีบทบาทแทนที่มนุษย์ในอนาคต",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 1,
+   "ai": true,
+   "dedup": true
+  },
   {
    "id": "5c74af75d0b1",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONzlqTWNxUWVKYm02RjBmb1gwUFRDd0NpXzNibXNoakdqcGxOenZfWG0yaUUwZ1NudUZld1hlZ2ZPRUJSamRiMDhMTEtvV0tuaW8xb0lSMk1jWXVzTkgtdjZOSXh6SG1lUGpsN3NYUkxvVXNNZEZGRHhBWGlMWS1paUU0QjdGd2NOWGJMTW1wYTdvYllE?oc=5",
@@ -1290,6 +1709,23 @@
    "category": "ผลิตภัณฑ์/ฟีเจอร์",
    "companies": [
     "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "c0248bc46773",
+   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "source": "Hacker News",
+   "published": "2026-12-16T16:53:55+00:00",
+   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "text": "206 points, 82 comments on Hacker News (https://news.ycombinator.com/item?id=50922254)",
+   "title_th": "DeepSeek Flash ทำคะแนนแซงหน้า Sonnet 5.5 และ GPT-6 Astra ในการทดสอบเขียนโค้ด",
+   "summary_th": "มีการรายงานผลการทดสอบประสิทธิภาพการเขียนโค้ดที่ระบุว่าโมเดลใหม่ DeepSeek Flash สามารถทำคะแนนได้เหนือกว่า Sonnet 5.5 และ GPT-6 Astra",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "DeepSeek"
    ],
    "importance": 3,
    "ai": true,
@@ -1406,6 +1842,55 @@
    "dedup": true
   },
   {
+   "id": "85e46afb51ef",
+   "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "source": "Hacker News",
+   "published": "2026-12-16T16:24:50+00:00",
+   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "text": "190 points, 181 comments on Hacker News (https://news.ycombinator.com/item?id=50921838)",
+   "title_th": "เครื่องทำน้ำอุ่นราคา 799 ดอลลาร์ ใช้การ์ดจอ RTX 4090 สองตัวทำความร้อนและรัน AI",
+   "summary_th": "มีการพูดถึงอุปกรณ์ทำน้ำอุ่นที่ใช้พลังประมวลผลจากการ์ดจอ RTX 4090 จำนวนสองตัวในการทำความร้อนและประมวลผล AI ไปพร้อมกัน",
+   "category": "อื่นๆ",
+   "companies": [
+    "NVIDIA"
+   ],
+   "importance": 1,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "d46bf1f101ad",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "source": "Hacker News",
+   "published": "2026-12-16T16:23:17+00:00",
+   "title": "AI undermines decades of research on effective problem solving",
+   "text": "339 points, 154 comments on Hacker News (https://news.ycombinator.com/item?id=50921804)",
+   "title_th": "AI ส่งผลกระทบต่อการวิจัยด้านการแก้ปัญหาที่มีมานานหลายทศวรรษ",
+   "summary_th": "มีการถกเถียงในชุมชนนักพัฒนาว่าการใช้ AI เข้ามามีบทบาทอาจทำให้งานวิจัยด้านการแก้ปัญหาที่มีมาอย่างยาวนานถูกลดทอนความสำคัญลง ประเด็นนี้สะท้อนถึงความกังวลเกี่ยวกับผลกระทบของ AI ต่อกระบวนการคิดและระเบียบวิธีวิจัยแบบดั้งเดิม",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "bc9e82c2ed0c",
+   "url": "https://www.allstate.com/serviceupdate",
+   "source": "Hacker News",
+   "published": "2026-12-16T16:22:03+00:00",
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "text": "395 points, 306 comments on Hacker News (https://news.ycombinator.com/item?id=50921788)",
+   "title_th": "Allstate เผชิญการโจมตีอย่างต่อเนื่องจากเครื่องมือ AI",
+   "summary_th": "บริษัทประกันภัย Allstate ตกเป็นเป้าหมายของการโจมตีทางไซเบอร์ที่ใช้เครื่องมือ AI อย่างต่อเนื่อง เหตุการณ์นี้เน้นย้ำถึงความท้าทายด้านความปลอดภัยในยุคที่ผู้ไม่หวังดีสามารถใช้ AI เพิ่มประสิทธิภาพในการโจมตีได้",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Allstate"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
    "id": "6d1aade10c4e",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "source": "Hacker News",
@@ -1495,7 +1980,17 @@
    ],
    "importance": 5,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
+    {
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+    }
+   ]
   },
   {
    "id": "07a97e6e0ca0",
@@ -1577,23 +2072,6 @@
     "Anthropic"
    ],
    "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "0cff5236184b",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRnRvOW9BcEliejgzaV9jM0ZtVkd0Nmd2TTlFR05US0NKUmFoQkl5YzgyRDFXR0tZTkJ1TlVPY1czX01lUHBoR0JFUVhrWktaaGkzc1NiTlVMTlFxTnBrR3ZMbFlJVk84SGNBenYyc0hBOTA3M2xBLWNKMFBGY1NrODhXNnJmTDUxMXlsMEhDZjZ5N1FMRnFXYTF6UjJjbDJWcThHeHZwYzBHZko4YjRtSGs5TGl3dHZmUHZzMWRoZXJEZEFPTWpiU2hBNm1OTlZqOEluWFhYeHhFX2J2SV91UUN5VXAxbGlGb0s2LWxqTzNNeXZzbkdqTWVXUHJjMUstZXRoY3N2Z2NJQQ?oc=5",
-   "source": "01net",
-   "published": "2026-12-16T15:00:00+00:00",
-   "title": "Silvia, Inc. Releases Proprietary AI Model That Is About 3x Faster, More Accurate, and Up to 92% Cheaper, Removing the Paywall and Making Silvia Free for Everyone",
-   "text": "",
-   "title_th": "Silvia, Inc. เปิดตัวโมเดล AI ใหม่ที่เร็วและแม่นยำขึ้น พร้อมเปิดให้ใช้งานฟรี",
-   "summary_th": "Silvia, Inc. ปล่อยโมเดล AI ที่มีความเร็วและแม่นยำสูงขึ้น พร้อมยกเลิกการเก็บค่าธรรมเนียมเพื่อให้ทุกคนสามารถเข้าถึงได้ฟรี",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Silvia, Inc."
-   ],
-   "importance": 3,
    "ai": true,
    "dedup": true
   },
@@ -2082,20 +2560,6 @@
      "url": "https://www.blognone.com/node/152434"
     }
    ]
-  },
-  {
-   "id": "60fc8c13882b",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iVW1SNDNaZVNEOVBjaF9DSUVhTVBZMjJHZUM1a0h3MEJVcF9mTkdzYW50YkVwNkJyVjdDX2ZjMHRSbjdndmtYLXRQc0l0UFc1aGZaX0g4U0hrMDNHY3ZzY1JWMms0U1VOTGR4ZU80TGZhQVVKT01tSzBuaw?oc=5",
-   "source": "UkrMedia News",
-   "published": "2026-12-16T05:19:55+00:00",
-   "title": "Google DeepMind unveils Lyria 4 for AI music generation and studio editing",
-   "text": "",
-   "title_th": "Google DeepMind unveils Lyria 4 for AI music generation and studio editing",
-   "summary_th": "",
-   "category": "อื่นๆ",
-   "companies": [],
-   "importance": 0,
-   "ai": false
   },
   {
    "id": "55d19948d4f1",
@@ -2812,7 +3276,9 @@
    "category": "โมเดลใหม่",
    "companies": [
     "Google DeepMind",
-    "Google"
+    "Google",
+    "Silvia, Inc.",
+    "DeepMind"
    ],
    "importance": 4,
    "ai": true,
@@ -2840,6 +3306,14 @@
     {
      "source": "ETV Bharat",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOREFzb0VvZ013Xzl5Yy12MWFFbksyelVVSXBMazI5VDAwbTJ1WHJpZ0s0Vm9yRklwZ2EwU0Y5TGxwbG1UZUNnWGdtelFxZ2RtclA3YThZVElLT0x6YlRESlNkdE9qVmJrS3FKVUQ1S0NXbXlCNXRWa0FYVHhETWdYaFY3eDFaUi1BRkswcXM4WUxXT0hmLWN3RFJGMTd5Y0prQTRPR2l0RE9uNVNnTjZDbU50VVdvZXY5SlJ3cTJvX0VLci1iSUdSN3Y5cEJvTnFkWTRCVFJR0gHbAUFVX3lxTFBObks5OHNtZ3RfdjBObnQ5bUY2eUNndVhVbENpZVpyT2FyblRLVHltMVgwVHFQaGtnYXRZWjJGT3l1NThXSmN0cFc2U3ZHQ09SRHlzNEREOEFnc3U0dUxOdG9RZDE1ZzlCMnMwOTh0WFpqVFVMUWpVQTVkWXltOG15OGpTUl9ZcVAwbmhMUjVMMnlZT0RzVzQ2aVhURDB4SXROLXp1YlJUS0xPZnZDQmMtekxtUDg4VnNjODVMbkVwZ2ZEWTlQUjJabHo4UzFORC1kY3hxbXo2UHlrbw?oc=5"
+    },
+    {
+     "source": "01net",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRnRvOW9BcEliejgzaV9jM0ZtVkd0Nmd2TTlFR05US0NKUmFoQkl5YzgyRDFXR0tZTkJ1TlVPY1czX01lUHBoR0JFUVhrWktaaGkzc1NiTlVMTlFxTnBrR3ZMbFlJVk84SGNBenYyc0hBOTA3M2xBLWNKMFBGY1NrODhXNnJmTDUxMXlsMEhDZjZ5N1FMRnFXYTF6UjJjbDJWcThHeHZwYzBHZko4YjRtSGs5TGl3dHZmUHZzMWRoZXJEZEFPTWpiU2hBNm1OTlZqOEluWFhYeHhFX2J2SV91UUN5VXAxbGlGb0s2LWxqTzNNeXZzbkdqTWVXUHJjMUstZXRoY3N2Z2NJQQ?oc=5"
+    },
+    {
+     "source": "UkrMedia News",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iVW1SNDNaZVNEOVBjaF9DSUVhTVBZMjJHZUM1a0h3MEJVcF9mTkdzYW50YkVwNkJyVjdDX2ZjMHRSbjdndmtYLXRQc0l0UFc1aGZaX0g4U0hrMDNHY3ZzY1JWMms0U1VOTGR4ZU80TGZhQVVKT01tSzBuaw?oc=5"
     }
    ],
    "dedup": true
@@ -4217,6 +4691,21 @@
    "text": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported ",
    "title_th": "นักวิจัยพัฒนา AI Science Navigator เพื่อค้นหาโอกาสในการวิจัยทางวิทยาศาสตร์",
    "summary_th": "ทีมวิจัยพัฒนาเครื่องมือ AI Science Navigator เพื่อช่วยระบุช่องว่างและโอกาสในการวิจัยใหม่ๆ จากวรรณกรรมทางวิทยาศาสตร์ โดยมุ่งเน้นไปที่สาขาที่ยังมีความก้าวหน้าด้าน AI จำกัด",
+   "category": "งานวิจัย",
+   "companies": [],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "cc28a62b65c2",
+   "url": "https://huggingface.co/papers/2612.24999",
+   "source": "HF Daily Papers",
+   "published": "2026-12-14T19:00:00+00:00",
+   "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+   "text": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and exis",
+   "title_th": "การเรียนรู้เชิงนโยบายแบบลำดับชั้นสำหรับการควบคุมหุ่นยนต์",
+   "summary_th": "งานวิจัยนี้สำรวจการใช้มือหุ่นยนต์หลายนิ้วเพื่อเลียนแบบการทำงานของมนุษย์ โดยเน้นการใช้การเรียนรู้แบบเสริมกำลังและโมเดลพื้นฐานอย่าง VLA และ WAM เพื่อพัฒนาความสามารถในการหยิบจับวัตถุของหุ่นยนต์",
    "category": "งานวิจัย",
    "companies": [],
    "importance": 3,
@@ -18460,356 +18949,6 @@
     "SpaceX"
    ],
    "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "815005595e26",
-   "url": "https://openrouter.ai/~recursive/flint-latest",
-   "source": "OpenRouter (โมเดลใหม่)",
-   "published": "2026-12-02T23:07:27+00:00",
-   "title": "New model on OpenRouter: Recursive: Flint Latest",
-   "text": "This model always redirects to the latest model in the Flint family. (context 262,144 tokens)",
-   "title_th": "OpenRouter เพิ่มโมเดลใหม่ Recursive: Flint Latest",
-   "summary_th": "OpenRouter เพิ่มโมเดลตระกูล Flint รุ่นล่าสุดเข้าสู่ระบบ โดยรองรับบริบทข้อมูลได้สูงสุดถึง 262,144 โทเค็น",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "OpenRouter"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "fe47214f37c9",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xSWpoTVpENnoyXzI4MzFCQnlNdFlkNzRIdjM0UldOOW1HOHlTQ1NRZzRDY183dEZhdTU3bkhBTVYzc3M3ekZtSUkyTnRfWUoxS281VlAzRGZPdEh5U3c?oc=5",
-   "source": "kapook.com",
-   "published": "2026-12-02T22:38:57+00:00",
-   "title": "ปลุกพลังเยาวชนไทยสู่อนาคต กับโครงการเตรียมความพร้อมสู่ปัญญาประดิษฐ์ (AI) 2568 โดย ปตท. รูปที่ 3",
-   "text": "",
-   "title_th": "ปตท. เปิดโครงการเตรียมความพร้อมสู่ปัญญาประดิษฐ์ (AI) 2568 สำหรับเยาวชนไทย",
-   "summary_th": "ปตท. จัดโครงการเพื่อส่งเสริมทักษะด้านปัญญาประดิษฐ์ให้แก่เยาวชนไทย เพื่อเตรียมความพร้อมสู่อนาคต",
-   "category": "อื่นๆ",
-   "companies": [
-    "PTT"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "339667448542",
-   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-   "source": "NVIDIA",
-   "published": "2026-12-02T21:58:18+00:00",
-   "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-   "text": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
-   "title_th": "DOE และ NVIDIA เผยความสำเร็จปีแรกของโครงการ Genesis Mission",
-   "summary_th": "กระทรวงพลังงานสหรัฐฯ และ NVIDIA ร่วมมือกันดำเนินโครงการ Genesis Mission ซึ่งครอบคลุมโปรเจกต์ด้านพลังงานฟิวชันและวัสดุศาสตร์จำนวนมากภายในเวลาเพียงหนึ่งปี",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "NVIDIA",
-    "U.S. Department of Energy"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "d7831d611461",
-   "url": "https://openrouter.ai/recursive/flint-v1.1",
-   "source": "OpenRouter (โมเดลใหม่)",
-   "published": "2026-12-02T21:54:25+00:00",
-   "title": "New model on OpenRouter: Recursive: Flint 1.1",
-   "text": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and... (context 262,144 tokens)",
-   "title_th": "เปิดตัว Flint 1.1 โมเดล Mixture-of-Experts สำหรับงานเขียนโค้ดบน OpenRouter",
-   "summary_th": "Recursive เปิดตัว Flint 1.1 โมเดลแบบ open-weight ที่เน้นการใช้งานด้าน Coding Agents โดยมีความสามารถในการใช้เครื่องมือหลายขั้นตอนและรองรับ Context Window ขนาดใหญ่",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Recursive"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "de332f513811",
-   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-02T20:46:53+00:00",
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "text": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-   "title_th": "Bernie Sanders เรียกร้องให้มอง AI เป็นภาวะฉุกเฉินระดับชาติ",
-   "summary_th": "วุฒิสมาชิก Bernie Sanders ออกมาเตือนถึงภัยคุกคามจาก AI และเรียกร้องให้รัฐสภาสหรัฐฯ ดำเนินการป้องกันผลกระทบต่อมนุษยชาติ",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "NVIDIA"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "f2921a416040",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "source": "OpenAI",
-   "published": "2026-12-02T20:00:00+00:00",
-   "title": "The demand for frontier intelligence",
-   "text": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "title_th": "OpenAI เผยงานวิจัยการใช้งานโมเดล AI ในภาคธุรกิจ",
-   "summary_th": "OpenAI เผยแพร่งานวิจัยเกี่ยวกับแนวโน้มการใช้งานโมเดล AI เพื่อการใช้เหตุผลในภาคธุรกิจที่เพิ่มสูงขึ้นตามบทบาทหน้าที่และความสามารถที่แตกต่างกัน",
-   "category": "งานวิจัย",
-   "companies": [
-    "OpenAI"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "94e1925493f4",
-   "url": "https://openai.com/business/customer-stories/leave-a-nest",
-   "source": "OpenAI",
-   "published": "2026-12-02T20:00:00+00:00",
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "text": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "title_th": "Leave a Nest ใช้ AI ช่วยตรวจสอบความถูกต้องของสไลด์นำเสนอ",
-   "summary_th": "CIO ของบริษัท Leave a Nest แบ่งปันประสบการณ์การใช้เครื่องมือ AI ช่วยตรวจสอบความถูกต้องของข้อมูลในสไลด์และจัดการคำร้องขอทาง IT ผ่าน Slack",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "OpenAI",
-    "Leave a Nest"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "82621b6b317e",
-   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-02T19:29:16+00:00",
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "text": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-   "title_th": "Perplexity ตรวจพบการโจมตีจาก AI แฮกเกอร์ที่พยายามขโมย Token",
-   "summary_th": "Perplexity เผชิญกับการโจมตีทางไซเบอร์โดยใช้เครื่องมือโอเพนซอร์สชื่อ Cairn ซึ่งมีลักษณะคล้ายกับเครื่องมือแฮ็ก Artex",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Perplexity"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "d553d0b8be39",
-   "url": "https://huggingface.co/papers/2612.05086",
-   "source": "HF Daily Papers",
-   "published": "2026-12-02T19:00:00+00:00",
-   "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
-   "text": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we presen",
-   "title_th": "Seoul World Model 2: โมเดลจำลองเมืองแบบ Agentic",
-   "summary_th": "งานวิจัยนำเสนอ Seoul World Model 2 ซึ่งเป็นโมเดลจำลองเมืองที่สามารถสร้างวิดีโอจำลองสถานการณ์ต่างๆ ในกรุงโซลได้อย่างสมจริงตามคำสั่งของผู้ใช้",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "984c44d7e445",
-   "url": "https://huggingface.co/papers/2612.06322",
-   "source": "HF Daily Papers",
-   "published": "2026-12-02T19:00:00+00:00",
-   "title": "Agentic Geometric Perception",
-   "text": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inpu",
-   "title_th": "งานวิจัย Agentic Geometric Perception การรับรู้เชิงเรขาคณิตด้วย AI Agent",
-   "summary_th": "งานวิจัยสำรวจการใช้ AI Agent ในการแก้ปัญหาการรับรู้เชิงเรขาคณิต โดยให้ Agent สามารถเลือกใช้เครื่องมือและปรับกลยุทธ์การวิเคราะห์ภาพ 3 มิติได้เอง",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "d89b0219ac10",
-   "url": "https://huggingface.co/papers/2612.05163",
-   "source": "HF Daily Papers",
-   "published": "2026-12-02T19:00:00+00:00",
-   "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-   "text": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning w",
-   "title_th": "เปิดตัว EviPilot โมเดล VLM สำหรับการเรียนรู้ของ Embodied Agents",
-   "summary_th": "นักวิจัยนำเสนอ EviPilot ซึ่งเป็น VLM ที่ฝึกฝนผ่านการเขียนโค้ดเพื่อเชื่อมโยงการใช้เหตุผลทางภาพและการโต้ตอบกับสภาพแวดล้อมจริง",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "868c7bbeaaab",
-   "url": "https://huggingface.co/papers/2612.05524",
-   "source": "HF Daily Papers",
-   "published": "2026-12-02T19:00:00+00:00",
-   "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-   "text": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion distillation framework trained with distributional trajectory regression (DTR). The key idea of DTR is that traj",
-   "title_th": "AnyFlow 2.0: นวัตกรรมการกลั่นโมเดล Video Diffusion",
-   "summary_th": "AnyFlow 2.0 นำเสนอวิธีการกลั่นโมเดล Video Diffusion แบบขั้นตอนเดียว เพื่อรักษาความหลากหลายของผลลัพธ์และลดปัญหาการเบี่ยงเบนของข้อมูล",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "82316a6879d1",
-   "url": "https://huggingface.co/papers/2612.06137",
-   "source": "HF Daily Papers",
-   "published": "2026-12-02T19:00:00+00:00",
-   "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-   "text": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes confirmed history into two isolated, verdict-free fields: Task Intent (user goals and restrictions) and Execution Environment (action progress a",
-   "title_th": "PrismGuard: เฟรมเวิร์กป้องกันรันไทม์สำหรับ AI Agent ที่ใช้เครื่องมือ",
-   "summary_th": "นักวิจัยนำเสนอ PrismGuard ระบบป้องกันรันไทม์สำหรับ Agent ที่ใช้เครื่องมือ โดยเน้นการใช้สัญญาณความเสี่ยงเชิงโครงสร้างแทนการตัดสินแบบเบ็ดเสร็จ เพื่อลดความผิดพลาดในการทำงาน",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "8787b089448c",
-   "url": "https://huggingface.co/papers/2612.05439",
-   "source": "HF Daily Papers",
-   "published": "2026-12-02T19:00:00+00:00",
-   "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
-   "text": "Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three-dimensional traffic will need to recognize vehicles from a wider range of viewpoints. From the air, the visible parts, projected shape, and scale of fine details change, so cues that distinguish models on the ground may no longer be reliable. To study this shift, we introduce \\datasetname, a multi-view dataset of parked ground vehicles photographed by a drone at varying elevation angles and flight altitudes. It provides vehicle crops with brand and model labels and links vie",
-   "title_th": "AirViewCars: ชุดข้อมูลใหม่สำหรับการจำแนกยานพาหนะจากมุมมองทางอากาศ",
-   "summary_th": "งานวิจัยแนะนำชุดข้อมูล AirViewCars สำหรับการจำแนกยานพาหนะจากมุมมองโดรน เพื่อรองรับระบบวิสัยทัศน์คอมพิวเตอร์สำหรับการจราจรในอนาคต",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "088d46ea22fc",
-   "url": "https://huggingface.co/papers/2612.05986",
-   "source": "HF Daily Papers",
-   "published": "2026-12-02T19:00:00+00:00",
-   "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-   "text": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity. Scaling from 150K to 1.2M samples more than doubles physical reliability for both models, lifting previously near-failing dynamics such as gravity",
-   "title_th": "ABot-World-0.5: การสร้างความฉลาดทางกายภาพที่เชื่อถือได้ผ่านการขยายขนาด",
-   "summary_th": "งานวิจัยนำเสนอ ABot-World-0.5 ซึ่งรวมโมเดลวิดีโอและเสียงเพื่อสร้างโลกจำลองที่มีความสมเหตุสมผลทางฟิสิกส์ โดยเน้นการขยายขนาดข้อมูลเพื่อเพิ่มความฉลาดในการโต้ตอบ",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "3ec180fc5327",
-   "url": "https://huggingface.co/papers/2612.06310",
-   "source": "HF Daily Papers",
-   "published": "2026-12-02T19:00:00+00:00",
-   "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-   "text": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, finding that source features are more redundant than target features across both den",
-   "title_th": "Divide and Accelerate: เทคนิคการตัดแบ่งเพื่อเร่งความเร็วการตัดต่อวิดีโอด้วย AI",
-   "summary_th": "งานวิจัยนำเสนอวิธีการลดภาระการคำนวณในการตัดต่อวิดีโอด้วย AI โดยการใช้ประโยชน์จากความไม่สมมาตรระหว่างวิดีโอต้นฉบับและวิดีโอเป้าหมาย เพื่อเพิ่มประสิทธิภาพการประมวลผล",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "5ca7aa3692cd",
-   "url": "https://huggingface.co/papers/2612.05233",
-   "source": "HF Daily Papers",
-   "published": "2026-12-02T19:00:00+00:00",
-   "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
-   "text": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the base model is replaced mid-stream without past task data, and learning resumes. A successful upgrade achieves a compatible replacement: retaining acquired skills, improving general abilities over the old system, and outperforming the unadapted new model on prior tasks. Transferring knowledge at replacement time risks ",
-   "title_th": "งานวิจัยการเรียนรู้ต่อเนื่องแบบหลายรูปแบบ (Multimodal Continual Learning)",
-   "summary_th": "งานวิจัยนำเสนอวิธีการอัปเกรดโมเดลพื้นฐานในระบบ Multimodal โดยไม่ต้องใช้ข้อมูลงานเดิม เพื่อให้ระบบยังคงความสามารถเดิมไว้ได้ในขณะที่พัฒนาความสามารถใหม่",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "a3d1d9ac619e",
-   "url": "https://huggingface.co/papers/2612.05501",
-   "source": "HF Daily Papers",
-   "published": "2026-12-02T19:00:00+00:00",
-   "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
-   "text": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be specified only through that sensor. In poor visibility, the camera carries too little of the scene to specify a safety-critical event such as a truck braking 50 m ahead, and so does the radar derived from it. We present RadGB, to our knowledge the first generative model of joint camera and radar sequences. The user descri",
-   "title_th": "RadGB: งานวิจัยการสร้างวิดีโอขับขี่ด้วย Radar และ RGB",
-   "summary_th": "งานวิจัยนำเสนอ RadGB ซึ่งเป็นการรวมข้อมูล Radar และ RGB เพื่อสร้างวิดีโอจำลองการขับขี่ที่แม่นยำแม้ในสภาวะทัศนวิสัยต่ำหรือแสงจ้า",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "383cbc0d48af",
-   "url": "https://huggingface.co/papers/2612.05210",
-   "source": "HF Daily Papers",
-   "published": "2026-12-02T19:00:00+00:00",
-   "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
-   "text": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the teacher, verify it. However, it treats the draft and the teacher as alternatives, ignoring that an accepted draft can still be improved and that a rejected one still carries useful information. To tackle this, we present SpecWAM, a draft-and-correct framework in which the draft and the frozen teacher p",
-   "title_th": "SpecWAM: เทคนิคใหม่ช่วยเร่งความเร็ว World Action Models",
-   "summary_th": "นำเสนอ SpecWAM เทคนิคการถอดรหัสแบบ Draft-and-Correct ที่ช่วยลดเวลาในการอนุมานของ World Action Models ให้เหลือเพียง 1 GPU-hour",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "8aac28745f51",
-   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-   "source": "Hacker News",
-   "published": "2026-12-02T18:22:32+00:00",
-   "title": "AI adoption is an org design problem",
-   "text": "189 points, 171 comments on Hacker News (https://news.ycombinator.com/item?id=50733215)",
-   "title_th": "การนำ AI มาใช้ในองค์กรคือปัญหาด้านการออกแบบโครงสร้าง",
-   "summary_th": "บทวิเคราะห์ระบุว่าความท้าทายหลักในการนำ AI มาใช้ในองค์กรไม่ใช่แค่เรื่องเทคโนโลยี แต่เป็นเรื่องของการปรับเปลี่ยนโครงสร้างการทำงานภายใน",
-   "category": "อื่นๆ",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "ba3b08d2791f",
-   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "source": "Hacker News",
-   "published": "2026-12-02T18:00:41+00:00",
-   "title": "The end of freelance web development",
-   "text": "619 points, 511 comments on Hacker News (https://news.ycombinator.com/item?id=50732864)",
-   "title_th": "จุดจบของงานพัฒนาเว็บไซต์แบบฟรีแลนซ์?",
-   "summary_th": "การอภิปรายเกี่ยวกับผลกระทบของ AI ต่อตลาดงานพัฒนาเว็บไซต์อิสระที่กำลังเปลี่ยนแปลงไปอย่างรวดเร็ว",
-   "category": "อื่นๆ",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "bef04c4cd1bf",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-   "source": "Hacker News",
-   "published": "2026-12-02T17:13:01+00:00",
-   "title": "Gemini 4 Live and Gemini 4 Live Translate",
-   "text": "132 points, 23 comments on Hacker News (https://news.ycombinator.com/item?id=50732125)",
-   "title_th": "เปิดตัว Gemini 4 Live และ Gemini 4 Live Translate",
-   "summary_th": "มีการเปิดตัว Gemini 4 Live และฟีเจอร์แปลภาษาแบบเรียลไทม์ ซึ่งเป็นความเคลื่อนไหวล่าสุดในกลุ่มโมเดล Gemini ของ Google",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Google"
-   ],
-   "importance": 4,
    "ai": true,
    "dedup": true
   }

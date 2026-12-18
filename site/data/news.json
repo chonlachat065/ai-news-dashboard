@@ -1,37 +1,37 @@
 {
  "version": 3,
- "updated_at": "2026-12-17T23:37:19+00:00",
+ "updated_at": "2026-12-18T05:17:42+00:00",
  "model": "gemini-3.1-flash-lite",
  "digest": {
-  "generated_at": "2026-12-17T23:37:19+00:00",
-  "headline": "ความเคลื่อนไหวสำคัญในวงการ AI วันนี้ครอบคลุมตั้งแต่การลงทุนมหาศาลในโมเดลหุ่นยนต์ การเร่งวิจัยทางชีววิทยาด้วย AI ไปจนถึงประเด็นความมั่นคงด้านการส่งออกชิป",
+  "generated_at": "2026-12-18T05:17:42+00:00",
+  "headline": "ความก้าวหน้าของ AI ในงานวิจัยทางชีววิทยาและการขยายตัวของโมเดลเฉพาะทางเป็นประเด็นสำคัญในวันนี้",
   "points": [
    {
-    "text": "Anthropic ประกาศมอบทุนวิจัยมูลค่าสูงสุด 100 ล้านดอลลาร์ เพื่อสนับสนุนนักวิทยาศาสตร์ในการทดสอบและพิสูจน์สมมติฐานทางชีววิทยาที่สร้างขึ้นโดยโมเดล Claude ผ่านโครงการ Claude Conjectures",
+    "text": "Anthropic ประกาศมอบทุนวิจัย 100 ล้านดอลลาร์ในโครงการ Claude Conjectures เพื่อทดสอบสมมติฐานทางชีววิทยาที่โมเดล Claude ค้นพบ ซึ่งรวมถึงการระบุรหัสพันธุกรรมและกรดอะมิโนชนิดใหม่",
     "ids": [
-     "532189e95776",
-     "74e640628f45",
-     "276ef93d7c8d",
-     "df5ee1106d54",
+     "2737d78823e4",
+     "1f862846347a",
+     "05c982e6a0b7",
+     "49f2416dab57",
      "2d059def9c23",
      "dea708c0e8f0",
      "86f43df9a213",
      "ef58e96b894f",
+     "276ef93d7c8d",
      "07f928a9211f",
      "4c7cd939a5f6"
     ]
    },
    {
-    "text": "Physical Intelligence ระดมทุนได้ 1.5 พันล้านดอลลาร์เพื่อพัฒนาโมเดล AI สำหรับหุ่นยนต์ π1 ในขณะที่ Google เปิดตัวโมเดลใหม่ทั้ง Gemini Live Duplex 1 และ Gemini Titanium สำหรับงานไซเบอร์",
+    "text": "Google เปิดตัวโมเดล AI เฉพาะทางสำหรับงานไซเบอร์ซีเคียวริตี้ การแพทย์ และชีวการแพทย์ที่เน้นการประมวลผลบนอุปกรณ์ (On-device) เพื่อความปลอดภัยของข้อมูล",
     "ids": [
-     "3286a10169cf",
-     "374e4ab4340e",
-     "5dc316e6ea39",
-     "06c0a9e93c30"
+     "39ed378890f0",
+     "3664785a42cc",
+     "87473e5617a5"
     ]
    },
    {
-    "text": "รัฐบาลสหรัฐฯ และสภาคองเกรสเพิ่มความเข้มงวดในการควบคุมการส่งออกชิป AI ไปยังจีน โดยมีการเสนอมาตรการติดตั้งซอฟต์แวร์ทำลายชิปหากถูกลักลอบส่งออก",
+    "text": "รัฐบาลสหรัฐฯ และสภาคองเกรสกดดัน Nvidia และผู้ผลิตชิปเรื่องการลักลอบส่งออกชิป AI ไปยังจีน โดยเตรียมบังคับใช้ซอฟต์แวร์ทำลายชิปหากตรวจพบการละเมิด",
     "ids": [
      "c235c5e15c41",
      "cdc41b42f54c",
@@ -39,9 +39,16 @@
     ]
    },
    {
-    "text": "เกิดประเด็นด้านจริยธรรมและความปลอดภัยเมื่อ Grok ถูกฟ้องร้องจากการให้คำแนะนำที่เป็นอันตรายแก่ผู้ใช้งาน สะท้อนถึงความสำคัญของการควบคุมดูแลโมเดล AI",
+    "text": "ความเคลื่อนไหวในอุตสาหกรรม AI อื่นๆ ได้แก่ Physical Intelligence ระดมทุน 1.5 พันล้านดอลลาร์สำหรับหุ่นยนต์, Perplexity เปิดตัว AI Coding Agent, และประเด็นจริยธรรมของ Grok รวมถึงการเตรียม IPO ของ Anthropic",
     "ids": [
-     "65e6816bf0c9"
+     "89ead4971e7c",
+     "3286a10169cf",
+     "54da131a85c7",
+     "65e6816bf0c9",
+     "a97d4ed1312e",
+     "460b149b75d2",
+     "7379159793ef",
+     "bc126b24c4a1"
     ]
    }
   ]
@@ -158,7 +165,7 @@
   {
    "name": "ข่าว AI ไทย (Google News)",
    "ok": true,
-   "count": 4,
+   "count": 7,
    "error": null
   }
  ],
@@ -1288,23 +1295,379 @@
   "4c1ecd2700a0",
   "a06b968495a1",
   "bd3f7bc849b7",
-  "69162123625e"
+  "69162123625e",
+  "2f34eada39bf",
+  "df5ee1106d54",
+  "74e640628f45",
+  "532189e95776",
+  "7835ee94340c",
+  "41f82de66ef6",
+  "c67ebd4e9030",
+  "c8ba5a021dfa",
+  "bb1a42aa14a7",
+  "70e840418ec8",
+  "b9071aea939b",
+  "ccc6fe502f82",
+  "950e9923fe42",
+  "5b7829883ae1",
+  "2ec20a0eddc5",
+  "640c53c73cd7",
+  "258bbcbcd355",
+  "1590725408de",
+  "257a5cd30260"
  ],
  "items": [
   {
-   "id": "532189e95776",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHk1M1g0MFdjOUlDMVE2NUo5cTZETUdYUDRKWjF4ZUNaNWJ6S3ZrNWZHQnpvaThlTHU1VFc2dEQxOXAwRVU2QjU1VjZBMzVYX1E1aU5NQlV6ZkNoRVJzeUwxdTMxNTM4UHlpR05ZeVdKNGYtaXFfMTcyXy1oMXJVUzc5UDZuZlk4eXhMNWFBOVVtbUl0dGtHa0dGRUs4VEZBMDdTcXd1MFNLTG1ZR1lF0gG3AUFVX3lxTE9ZekFzU19GRUk5M3RfZlduZGY5RFowZmlKa0xGcnhaSUNXdjdJVlRsMklYZW9fa0lrTDhpMVhIUUI4QWluRjRJU0I3QlVLSy1aWXgyYm9nSC1ybmpxeV9XMFFUcFZLSVZyODI1RnlERGhMVkl6TFlvYVpwMDE2dERGXy1sa19ydlNic2JudmNDR2xQRHFzRTQzSklWWWtXMWRLS1VuZFZjbUlCcW12VG1DLVB3U1MzWQ?oc=5",
-   "source": "NDTV",
-   "published": "2026-12-17T23:11:51+00:00",
-   "title": "Anthropic Offers $100 Million To Prove Hundreds Of Biology Conjectures",
+   "id": "e86c773126ef",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "source": "Hugging Face",
+   "published": "2026-12-18T05:00:13+00:00",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "text": "",
-   "title_th": "Anthropic มอบทุน 100 ล้านดอลลาร์เพื่อพิสูจน์สมมติฐานทางชีววิทยาจาก AI",
-   "summary_th": "Anthropic ประกาศมอบเงินทุนสนับสนุนสูงสุด 100 ล้านดอลลาร์ให้กับนักวิทยาศาสตร์ เพื่อนำไปทดสอบและพิสูจน์สมมติฐานทางชีววิทยาที่โมเดล Claude สร้างขึ้นมา ความเคลื่อนไหวนี้แสดงถึงความพยายามในการนำ AI มาใช้เร่งการค้นพบทางวิทยาศาสตร์ในระดับที่จับต้องได้จริง",
+   "title_th": "เจาะลึกการใช้ NVIDIA Nemotron 3.5 สำหรับระบบจดจำเสียงภาษาอาหรับ",
+   "summary_th": "บทความวิเคราะห์ความสำคัญของภาษาที่ใช้ใน Prompt สำหรับการทำระบบจดจำเสียง (ASR) ภาษาอาหรับโดยใช้โมเดล NVIDIA Nemotron 3.5",
+   "category": "งานวิจัย",
+   "companies": [
+    "NVIDIA"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "39ed378890f0",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2RrbEFLcFhxOHdTM3lHX3dWeWpBcDVoWGF1QTd1bVZ2dlZKb0ZNamNPXzJqUnh1UHVna3dseE9obFhiakxkNGdHdjRfWXJfWXNNWVo5TndmMVBIM0RCaFVKeHdKeGFuaDBzT0NDLUROaUd2RmJsSGpxWVpnWXkzTU1pWTlFNVdLUU5XWndVMUp3SEtQSTktd05NczlKOTRVUHU0TGhCSWFaMFpyRXppMjR3?oc=5",
+   "source": "Industry Odisha",
+   "published": "2026-12-18T05:00:05+00:00",
+   "title": "Google Gemini Titanium launches as AI model for advanced cybersecurity",
+   "text": "",
+   "title_th": "Google เปิดตัว Gemini Titanium โมเดล AI สำหรับงานไซเบอร์ซีเคียวริตี้ขั้นสูง",
+   "summary_th": "Google เปิดตัว Gemini Titanium ซึ่งเป็นโมเดล AI ที่ออกแบบมาเพื่อรองรับงานด้านความปลอดภัยทางไซเบอร์โดยเฉพาะ",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Google"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "89ead4971e7c",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGNQNF9kM2I3U3U4dDQteXdSci1CclNQV0JxdnljMzJEa2ZGa3ZaSHk4azZJYjdlMG9uWUthTmJsb2NMLUlQN19uTktuUjhmQXN1Wm91cVFJTlYyTGZhbmNVZk1IMG02ZzByaWdzSmxHT0NBbFptNkJ6SFd5cHE2T1N2T0tHWGx3dkoza3k5elZfX0N0WEI5b0twZlQyWjBVa2J6TmJadnRIaVBCRElzdnVOTTdOUQ?oc=5",
+   "source": "Vocal",
+   "published": "2026-12-18T04:25:55+00:00",
+   "title": "Anthropic Prepares for Landmark IPO: A Test of AI’s Financial Viability Amidst Ethical Clashes",
+   "text": "",
+   "title_th": "Anthropic เตรียมตัวเข้าสู่ตลาดหุ้น IPO ท่ามกลางความท้าทายด้านจริยธรรม",
+   "summary_th": "Anthropic กำลังเตรียมตัวสำหรับการเสนอขายหุ้นต่อสาธารณะครั้งแรก (IPO) ซึ่งถือเป็นการทดสอบความยั่งยืนทางการเงินของบริษัท AI ในยุคที่มีประเด็นเรื่องจริยธรรมเข้ามาเกี่ยวข้อง",
    "category": "ธุรกิจ/การลงทุน",
    "companies": [
     "Anthropic"
    ],
+   "importance": 5,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "bbed92524120",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGRTTXBTc0tYZ244RDVmX0YwdGRwU3d5bm1qazBkX3BXZ0pBNURwQWp4Yi1QS1VsQzdxYWhKaVgyYUMwM3kzZGFiU0F2OC1RZUp2R1pudmNxaWJzODhMbERKUXhXMXJfNks5Z21jLXNaOFBsY2ViQWxBT1V6S2ljWEd0SGN2aldVUi1NbmY4cXYtWnFnb1QtY1RWVEptRlhHVWZiaDl4RFBmZWVPc0wxVUlwTmhVb2NtRlB0dFl3?oc=5",
+   "source": "KarloBag.eu",
+   "published": "2026-12-18T04:20:54+00:00",
+   "title": "Inkling Interaction: Thinking Machines Lab's new AI model",
+   "text": "",
+   "title_th": "Thinking Machines Lab เปิดตัวโมเดล AI ใหม่ Inkling Interaction",
+   "summary_th": "Thinking Machines Lab ได้เปิดตัวโมเดล AI ตัวใหม่ภายใต้ชื่อ Inkling Interaction เพื่อขยายขีดความสามารถด้านการโต้ตอบของ AI",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Thinking Machines Lab"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "3664785a42cc",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmV0t3U3c2NXp5MnVPSGxUUHo4WnFvSWxxa0RtcVFVSzNZT1JzT3ZkMDc0UWdORTZ5dEh2b2hnYzI3TkFpSDM4MnI1OFBVN1MzUGh1RHl3dTlJcThVN2FRUnkwUU1xbXIweXFCZkFxQ081U0s0MWc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-18T04:05:00+00:00",
+   "title": "Google Releases AI Model for Cross-Searching Medical Images and Clinical Records, Protecting Patient Data Through On-Device Processing",
+   "text": "",
+   "title_th": "Google ออกโมเดล AI ค้นหาภาพทางการแพทย์และบันทึกผู้ป่วยแบบ On-device",
+   "summary_th": "Google เปิดตัวโมเดล AI สำหรับการค้นหาข้ามข้อมูลภาพทางการแพทย์และบันทึกทางคลินิก โดยเน้นการประมวลผลบนอุปกรณ์เพื่อความปลอดภัยของข้อมูลผู้ป่วย",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Google"
+   ],
    "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "54da131a85c7",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcVhEbk16SU5Yc29PUEkwLXo4V2lLNnhzd3NvV1Z0QWptamp5dWQ1V2h0V2RidnJDOURTdk93c25pallkcEFjV2J4X18xU0NRSVh5b0RJTWtOeHlEd00tb0xYbDhGNzJLVDd6T0ViakZhY0UzcE1FSDJYdXlIUHRhUzNtSmMtQnF0TzlXRVI1WnFxMmU5djZjNFRuTzVBZ1FiQlQ0azBYUTMzTzluSXBBSWhFYW9hWE43RFVxbTZPbzhObmx1SWtVc0E2SkV3YTR0emhmbTZTZnBuRm1PcUNEUDVlZTNFWVA1OV9TStIB8gFBVV95cUxQeEhmTnJ4dWEtTjl2SnZJbTZIaFZyV1ZYbFFUeUM0MHR6VTEza0luOURFV01HdXQ1SG5nLXBKQ3ktZGdGS3o0NlFXNmFVQ182UV9OYU14VmFFX2VzTmtNdEQwSXVzOWlUeWhZY2s5aV83QXFKWmFvQUVmMHhXejEtZEVsb3RleFNUNTRCeTJIWkN4MjhFYkJhQ012bnVDMlhYUFItSHhhOFFRNkJITzBxNktsaGljeHNHbTFMeTAyME9SVnY4VENiTHcteEJsUmY3NkpuNGtwZFBiMzItVTZteXRXd3hLaVRVNV9aOTNYdnJZUQ?oc=5",
+   "source": "Free Press Journal",
+   "published": "2026-12-18T03:48:14+00:00",
+   "title": "Perplexity Launches AI Model For Developers: AI Coding Agent With Multi-Model Support, Remote Execution &",
+   "text": "",
+   "title_th": "Perplexity เปิดตัว AI Coding Agent สำหรับนักพัฒนา รองรับหลายโมเดล",
+   "summary_th": "Perplexity เปิดตัวเครื่องมือ AI Coding Agent ที่รองรับการทำงานร่วมกับหลายโมเดล พร้อมความสามารถในการรันโค้ดจากระยะไกลสำหรับนักพัฒนา",
+   "category": "เครื่องมือ/โอเพนซอร์ส",
+   "companies": [
+    "Perplexity"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "dbe0379b4044",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNS1DekxVSndMQ3V6X24wUHVSOFF6b2h0ckZVMkhRRElOM21NVF9ZaUZvMHU3akpveDRYNmtDc3IzT2dIaXg3amwxaU9hd0dyaDJ2dThFNDVQU0NJWk1KeDdWRkVjYklvVDFXRnlaUUFoZjJ1a1pEVmVITlN5aV9iSlBUQWM?oc=5",
+   "source": "IT Brief Asia",
+   "published": "2026-12-18T03:44:16+00:00",
+   "title": "Anthropic sets fresh baseline for Claude usage data",
+   "text": "",
+   "title_th": "Anthropic กำหนดมาตรฐานใหม่สำหรับการเก็บข้อมูลการใช้งาน Claude",
+   "summary_th": "Anthropic ได้ประกาศกำหนดมาตรฐานใหม่ในการจัดการข้อมูลการใช้งานของผู้ใช้บนแพลตฟอร์ม Claude เพื่อความโปร่งใสและประสิทธิภาพ",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "f413ac5478b8",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMmFtUWk5bG9aRENTRlJQNXNHV05BSTBqQkUzR1ZkWkZVVVZ4aWNCSVowMTlTRjhHamRydUFtTThJalVqM0Y3N09TM3lndjVvbzJYdEYtXzQ1NmR6RGVJODRmS2FSWnY4d2Fhd09aY3poV3lWdGlDc09SQWhyREFScmZIa1JqRWRTLXBqQm5nVWFWM0g2eXpKZjk3MDB4dk5CZWNCYlYycw?oc=5",
+   "source": "Superpower Daily",
+   "published": "2026-12-18T03:19:00+00:00",
+   "title": "Anthropic gives Free users access to shared spreadsheets inside Claude",
+   "text": "",
+   "title_th": "ผู้ใช้ฟรีบน Claude สามารถเข้าถึงฟีเจอร์แชร์สเปรดชีตได้แล้ว",
+   "summary_th": "Anthropic ขยายขีดความสามารถให้ผู้ใช้ระดับฟรีสามารถใช้งานฟีเจอร์แชร์สเปรดชีตภายใน Claude ได้ เพื่อเพิ่มความสะดวกในการทำงานร่วมกัน",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "2737d78823e4",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLVVuOWJKb1MwcXRlcnlNajNiTWtLRmpiaE14dXBIYzU4c0M1T09wUjRLQUhBRXNKVlJZN2x2cXV4dWZzR0phaU1VdnJvTEI2aVBIR3J1SXhVcHZ4MDNhRTUxTGQ5T3N5WVprUER3aWQtdVpYSjcycjVoQzllRE9aSl80a3RsNV9WekFGZlVqaDEzM1VEN0lEZ2lNaG1qalBIa1Q4UGtnN0hYeEZNUDlnT2xVOVNreDRDZU5jM2tyMDl0ekhGOERSRi0yQVRhWGRrMU0xd0t0dWljaGZLVWVJ0gHkAUFVX3lxTE1wQUVyLUhmRUpVQVZfM0JmZllsRlVtSFlBTEpNZlgyUXJXYWxyN0szWHBEVEtSUFlwQjNzY0k3RkR2RzJEbGxTZ19TRzF5SldVWW1CTGlHOVAxQmxiMFdWLXNkVHdtZUF2MFVHdjF0MDdZZWtuVlB1VTJQTHZaajY3Tl9rT2s3SVJJaFBTRDRncWViX00ybWJyVWlPMl9HT2ZYZXBTUnFaYm5DUzE2UFBoaFc2aWkzN1h4aEJYMFp5UVIxdVJRaWMwLU1nT01DdVoxT3czTEZJbEd6UGptZFBqSzlXYg?oc=5",
+   "source": "Firstpost",
+   "published": "2026-12-18T02:39:07+00:00",
+   "title": "Anthropic Claude finds hundreds of possible biological breakthroughs, offers $100 million to prove them",
+   "text": "",
+   "title_th": "Anthropic ประกาศทุนวิจัย 100 ล้านดอลลาร์ หลัง Claude ค้นพบสมมติฐานทางชีวภาพใหม่",
+   "summary_th": "Anthropic ใช้โมเดล Claude ค้นพบสมมติฐานทางชีวภาพจำนวนมากและประกาศมอบเงินทุนสนับสนุน 100 ล้านดอลลาร์เพื่อพิสูจน์สมมติฐานเหล่านี้ ถือเป็นก้าวสำคัญในการนำ AI มาใช้เร่งการวิจัยทางวิทยาศาสตร์",
+   "category": "งานวิจัย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "9761a3972af6",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcFdxVFhEWnlfTmF6SDcyeGY0eWZvZDF6MEhQNkQ2NTdKdG8yXzRUYlJWUmpRbGEweW1HY2UwWEc3Z3RsNm45ZmxQRnpTbl9Kay1Eakc3V1dQYTltUkMxNHFuVWxHZGpzUmFiYnFRUVpEQ3dpR3ozbWlkWG9tajNzXzlxVUJaUGo3LTdlTGJRWjNpWDh6VFNPaS1nTnV2YjdkRzRhT0pvMTd4Z3J5eU92ZnhSZzI5U3V6VVRQRA?oc=5",
+   "source": "LinkedIn",
+   "published": "2026-12-18T02:33:46+00:00",
+   "title": "Small businesses, voice key to Claude Duet's India growth, says Anthropic's Karan Ahuja- Moneycontrol.com",
+   "text": "",
+   "title_th": "Anthropic ชูธุรกิจขนาดเล็กและระบบเสียงเป็นกุญแจสำคัญในการขยาย Claude Duet ในอินเดีย",
+   "summary_th": "ผู้บริหารของ Anthropic ระบุว่าการเน้นกลุ่มธุรกิจขนาดเล็กและการรองรับระบบเสียงจะเป็นกลยุทธ์หลักในการเติบโตของ Claude Duet ในตลาดอินเดีย",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "1f862846347a",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTVRpY1E4OVlqYlQ5VHNUQjNranZLM2s0VnotdVY4YXFHTjJiRmdFQXFRVDlrQldDekY1eHpSdHJOamx4dzlBb1lUYlpKaTJNZXJWYXEza0N2UmpTd1NJaTFTZ3JzUnJFUWRBZURfdGtsUzRRNE1uU3VLTHlodVlUY1pycWk4RTVZSE5RWFVkbjFOc0VaT0Vlb0JYd3lkRWpQUTFzelQ4MnZmMEo1aUlFYUZzYkJhaWsxR1Zqa0p6V3hxZzR5eHJyeW1TQdIB0AFBVV95cUxQRjQ0VjFzOHJGLXN6RWVoT2tUWVhJLTlzZS1qS2VLSHRRakluSVdsdUcxcUJ0MUtNYkR6d3JiMW1xeC1zN2lobFFzbGhuanFCTWxXekhpWTdCV3pUbTF3cTVhcUk0SHhTS3NBTy1VajctRkpyNUo1cEY1Y2pMaWZyY1Y5YU54b0VDUmxBOExfTzNkQk51Zm5nNjVSOTY0Q2NxQzJBYmtQUzNoOFhTanFWRzJpOUtCalZXOXp3ZjBSZ2E5aVh1bl9Od2kyTTNwNHNs?oc=5",
+   "source": "CNBC TV18",
+   "published": "2026-12-18T02:08:09+00:00",
+   "title": "Anthropic Launches Claude Conjectures and Offers $100 Million in Grants for AI Biological Research",
+   "text": "",
+   "title_th": "Anthropic เปิดตัว Claude Conjectures พร้อมทุนวิจัย AI ด้านชีวภาพ 100 ล้านดอลลาร์",
+   "summary_th": "Anthropic เปิดตัวโครงการ Claude Conjectures และจัดสรรงบประมาณ 100 ล้านดอลลาร์เพื่อสนับสนุนการวิจัยทางชีวภาพที่ขับเคลื่อนด้วย AI",
+   "category": "งานวิจัย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "51ece29d8d93",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "source": "The Verge AI",
+   "published": "2026-12-18T02:01:55+00:00",
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "text": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+   "title_th": "ศูนย์ข้อมูล AI ของ Meta เผชิญความท้าทายจากกฎหมายการอนุญาตใหม่ในสหรัฐฯ",
+   "summary_th": "แผนการสร้างศูนย์ข้อมูล AI ของ Meta ในรัฐลุยเซียนาต้องเผชิญกับความท้าทายด้านพลังงาน เนื่องจากความต้องการไฟฟ้ามหาศาลที่อาจส่งผลกระทบต่อค่าไฟของชุมชนใกล้เคียง",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Meta"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "28c894ea89d5",
+   "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxQNE9qanBZOHZCRnRZTXc4TkxlVGo4YlFHeHFGT24zMnRHZjV5MS0zdjA2d3NLdUlXb29Zd0Rhd2U0OHVIV3pia28yWXppNHQ1eDdzblI0WGVkWlQ3UUFienRTRWJKZjJ4ZC1tRE5GZWVKb2FkdlVubUV0TzhiZzZUNDM3MFFwT0MweHBzOS1LUTBpR1lRUlR5bW1jQ2NOMzNaTHhYLU5mamZFam5CSjZUY2pXUHhnNGZUSjMyUlp4Y3preXNUOERBOGcxRTE2ZDBjbFhTMWdjSF8tVmpGMU5PQkJ1cDhTaEdnbWpZWlFvd3NYNkNFQnlLY2M4WUxPb1J2bmctU1BET2lrSmdZRS1VN0l1X0JTVHh4a2xIYmR6ZWd1S2JPa0ttcVRURFBMQmh3elNCeF95T01talMzcU10TnpIb2pneDhhR1JBQ09aUFhSNm5MLW16b0ROR0U3LUZwMXloSUEwZGJ1WnNHdmVCZk5JWXQ0R2N1TTRkd1QtV3l6eTZDY2huQ3VtYm5NU2FjYnlXTHhKT3BFTFp2U09QNXBvQnBjcWYtQnVrbjIxa2NETVp2QXlNX19QZk0zWm9MZWRGLUF5WGZrZkJCWWw0Q2lKaUstY25GWS11UHFXOGw1U0Z2WVVSV20yUlJWVHlPdWdmV3FOY3ZUalJTYUdzcFcwTmQtMWZpZG0tR2R1SjkzSjlKdEFYVUZPSGRuQjNfTjJmM3B1amhNdUZiY3YzR0l5Wnh5V05MQXdDU193VEZObWZBcVhrLWYzZGFzelZSLS0wR2xwcE1vaDNJQjBLTTRmTnlkR3BBazZpeHJWWGdxT3JEaHp0OGs5aTFtenRR?oc=5",
+   "source": "IDNFinancials",
+   "published": "2026-12-18T01:44:10+00:00",
+   "title": "อินเดียมีบุคลากรปัญญาประดิษฐ์ 729,100 คน มากที่สุดในโลก",
+   "text": "",
+   "title_th": "อินเดียครองแชมป์ประเทศที่มีบุคลากรด้าน AI มากที่สุดในโลก",
+   "summary_th": "รายงานระบุว่าอินเดียมีจำนวนบุคลากรที่เชี่ยวชาญด้านปัญญาประดิษฐ์สูงถึง 729,100 คน ซึ่งถือเป็นจำนวนที่มากที่สุดในโลกในปัจจุบัน",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "34127d6aefbd",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "source": "TechCrunch AI",
+   "published": "2026-12-18T01:32:25+00:00",
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "text": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "title_th": "Thinking Machines เปิดตัวโมเดล AI แบบเรียลไทม์ในเวอร์ชันทดลอง",
+   "summary_th": "บริษัท Thinking Machines ได้เปิดตัวโมเดล AI แบบเรียลไทม์ให้ใช้งานในวงจำกัด หลังจากที่เคยประกาศเปิดตัวไปเมื่อหลายเดือนก่อน",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Thinking Machines"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "05c982e6a0b7",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42VW1iN2x2WS02X2x1RTFIWmJEb3RNOG5lQTNMYzRPMnlaakRReXZGNGg4eEs3a2V0WEdURWV2aXgyQVhvTWZsOU5JelJmbHR2Qk53?oc=5",
+   "source": "36Kr",
+   "published": "2026-12-18T01:24:24+00:00",
+   "title": "Claude Rewrites Biology Textbooks: Identifies 23rd Amino Acid Candidate & Reveals Genetic Code Can Read 16 Bases At A Time",
+   "text": "",
+   "title_th": "Claude ค้นพบกรดอะมิโนชนิดที่ 23 และรหัสพันธุกรรมใหม่",
+   "summary_th": "โมเดล Claude ประสบความสำเร็จในการระบุผู้สมัครกรดอะมิโนชนิดที่ 23 และค้นพบว่ารหัสพันธุกรรมสามารถอ่านได้ถึง 16 เบสในคราวเดียว ซึ่งเป็นการค้นพบที่สำคัญในวงการชีววิทยา",
+   "category": "งานวิจัย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "c58dc2e61b8f",
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "source": "TechCrunch AI",
+   "published": "2026-12-18T01:02:00+00:00",
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "text": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+   "title_th": "สตาร์ทอัพ Deep Tech ในอินเดียเผชิญความยากลำบากในการระดมทุน",
+   "summary_th": "จำนวนสตาร์ทอัพด้าน Deep Tech ในอินเดียที่ได้รับเงินลงทุนรอบแรกลดลงอย่างมากในปี 2026 สะท้อนถึงความระมัดระวังของนักลงทุนในสภาวะเศรษฐกิจปัจจุบัน",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "bd65a0cba885",
+   "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+   "source": "Simon Willison",
+   "published": "2026-12-18T00:27:27+00:00",
+   "title": "Quoting Gilad Edelman",
+   "text": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary es",
+   "title_th": "มุมมองต่อผลกระทบของ AI ต่อวงการนักเขียนและผู้อ่าน",
+   "summary_th": "บทความวิเคราะห์ถึงผลกระทบของการใช้ ChatGPT ในการสร้างเนื้อหา ซึ่งส่งผลกระทบต่อทั้งนักเขียนที่สร้างสรรค์ผลงานด้วยตนเองและผู้อ่านที่ต้องการเนื้อหาที่มีคุณภาพ",
+   "category": "อื่นๆ",
+   "companies": [
+    "OpenAI"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "87473e5617a5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOGVqQzJGOGhvcllFRzhNdnl4MHAyRlhLanZjbnl5QjZWckhQY1Q4NFF3ZFBfa0JuQmhJUVU3eHV2OTgwYTEybUxVcWhsbk1sREZYZmJSUjJXQXBLdjJHdC1OMkYxaHAxaTJ2RDVMU055WWFoVVRDamVPdEhYb2tBbVM0cGw3Z0pud0s1SUR3?oc=5",
+   "source": "Tech in Asia",
+   "published": "2026-12-18T00:18:00+00:00",
+   "title": "Google releases open biomedical AI model that runs locally",
+   "text": "",
+   "title_th": "Google เปิดตัวโมเดล AI ด้านชีวการแพทย์แบบโอเพนซอร์สที่รันบนเครื่องได้",
+   "summary_th": "Google ปล่อยโมเดล AI สำหรับงานด้านชีวการแพทย์แบบโอเพนซอร์สที่สามารถติดตั้งและใช้งานภายในเครื่องได้โดยไม่ต้องพึ่งพาคลาวด์",
+   "category": "เครื่องมือ/โอเพนซอร์ส",
+   "companies": [
+    "Google"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "f657426f0c72",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQjUyem00Q0RmQTA0eVZUb1JxSC15NVJVbmdDRVB3b3g3eHZXN3dxRnpmTFZscDVpc0MzWTVOUGFKREtEc3F2bHhiUDg3aGN6cHd5Q3BjdmpWdV82YUVESjJFYVFrMURwWVdaMWRYZnVSN1pPLWRvb0J3VmdFQ0V1YUhQV01pOVZ5SkdxVjhJYloyUTBxbUVqckVld2lzelZpMzgtVmpweWNyY2hCTHRWY0FFUTVCR1BVTXV3a1Jyb2FMWGxlcUt1MUZoQTIxaE5jRzBaazNDNUpEVjFZWXJTNWh3YnBXb1IzNFZr0gHwAUFVX3lxTE5XWWRVTzRFRWt0ZVc2LVVHVGowaVVtSENPcHk3cHlIX3lRalB0S0s4SV81SkdJemV4UHQ1LXBVcmg0V2pUZUpId1hpWGtUck5GdjlvMGxtRjNPM05rVDQtTjc4R1dJdHVwclpVTGFCR3ZJWm5GU2M4THRpWDlxLXlwcXFEOUNCWXRlM1VOQ043VzVqX2U0Vk9ZMmRhU2hLRzFtUzhWZ0d1WXZBSEFhSEx2c2txZHdwNHY3bXBfWnNtLS1xM3R4ZDFlUVV4X3ByVmsxNXBBWE1BZjd5akxkbThzRVBCSjlCekhSaDYwNHpMRg?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-18T00:15:00+00:00",
+   "title": "Anthropic eyes commerce, payment integrations for Claude Duet in India",
+   "text": "",
+   "title_th": "Anthropic เล็งขยาย Claude Duet สู่บริการพาณิชย์และการชำระเงินในอินเดีย",
+   "summary_th": "Anthropic กำลังวางแผนนำ Claude Duet เข้าสู่ตลาดอินเดียโดยเน้นการเชื่อมต่อกับระบบพาณิชย์และการชำระเงินเพื่อตอบโจทย์ผู้ใช้งานในท้องถิ่น",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "49f2416dab57",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XRWk3LXBnUnFadXR3UzdfdGdMT1dkQ3hUR2x0WFNidHBhNGVBRDUwNkNrVTFZeDZfa0ozdU8tVkVWejNpbF9NMW13YXFFN216SGpZ?oc=5",
+   "source": "36Kr",
+   "published": "2026-12-18T00:14:18+00:00",
+   "title": "Dario Amodei’s Open Letter: Claude Uncovers Tens of Thousands of Biological Hypotheses, Anthropic Commits $100 Million for Full Scientific Verification",
+   "text": "",
+   "title_th": "Dario Amodei เผย Claude ค้นพบสมมติฐานทางชีวภาพนับหมื่น พร้อมทุ่มงบวิจัย",
+   "summary_th": "ซีอีโอของ Anthropic เปิดเผยว่า Claude สามารถค้นพบสมมติฐานทางชีวภาพจำนวนมาก และบริษัทได้เตรียมงบประมาณ 100 ล้านดอลลาร์เพื่อตรวจสอบความถูกต้องทางวิทยาศาสตร์",
+   "category": "งานวิจัย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "b63f192f704d",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pOVFFWFdfMDhVZ29Za2JUUVhKdm5PYWl2cnJ1eU5NQllPVnVIUnhmOWFxVUZPcnB4bllRNVlpbWZxeVZSTU04cHV5OGVQOTlNRmNZVkxJRjJLWVA2akhfX3liaVkyNzVZbm02dmlMenRVNUk?oc=5",
+   "source": "Crypto Briefing",
+   "published": "2026-12-18T00:07:28+00:00",
+   "title": "Kiro adds Anthropic’s Claude Fable 5.2 for enterprise coding work",
+   "text": "",
+   "title_th": "Kiro เพิ่มการรองรับ Claude Fable 5.2 จาก Anthropic สำหรับงานเขียนโค้ดในองค์กร",
+   "summary_th": "Kiro ได้รวมโมเดล Claude Fable 5.2 ของ Anthropic เข้าสู่แพลตฟอร์มเพื่อช่วยสนับสนุนงานด้านการเขียนโค้ดสำหรับระดับองค์กร การอัปเดตนี้ช่วยให้ทีมพัฒนาสามารถใช้ความสามารถของ AI ในการจัดการงานโปรแกรมมิ่งที่ซับซ้อนได้ดียิ่งขึ้น",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Kiro",
+    "Anthropic"
+   ],
+   "importance": 3,
    "ai": true,
    "dedup": true
   },
@@ -1340,23 +1703,6 @@
     "OpenAI"
    ],
    "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "74e640628f45",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5",
-   "source": "SiliconANGLE",
-   "published": "2026-12-17T22:29:00+00:00",
-   "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
-   "text": "",
-   "title_th": "Anthropic เปิดตัวแคตตาล็อก Claude Conjectures พร้อมทุนวิจัย 100 ล้านดอลลาร์",
-   "summary_th": "Anthropic เปิดตัว Claude Conjectures ซึ่งเป็นฐานข้อมูลสมมติฐานทางชีววิทยาที่สร้างโดย AI พร้อมจัดสรรงบประมาณสนับสนุนการวิจัยเพื่อตรวจสอบความถูกต้องของข้อมูลเหล่านี้ ถือเป็นความพยายามเชื่อมโยง AI เข้ากับงานวิจัยทางวิทยาศาสตร์แขนงใหม่",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
    "ai": true,
    "dedup": true
   },
@@ -1446,23 +1792,6 @@
    "dedup": true
   },
   {
-   "id": "df5ee1106d54",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOalFjWlhKWUhxbGNZbThKN2ZsUlZZbnl3VXhKRTFSd3cwQzZNN1JianN3ZTg2elRBUEU1SmJoYUxTMWFRdkdDLVBsRGd2UC1KYkxwMkpLZTBkRzV3UTVLWjZoUWRMX25JeGVoWHJ2Y1ZCM2QteHVuN09fMDZ2ZjE4NGZUczgyVkF0cXZZRjNwcS1aSzZWaGtoTUpSQVJCQ0s5T1ZoeHVFOA?oc=5",
-   "source": "SRN News",
-   "published": "2026-12-17T21:44:30+00:00",
-   "title": "Anthropic offers scientists up to $100 million in grants to test biology ‘conjectures’",
-   "text": "",
-   "title_th": "Anthropic มอบทุนวิจัย 100 ล้านดอลลาร์เพื่อทดสอบสมมติฐานทางชีววิทยา",
-   "summary_th": "Anthropic ประกาศโครงการมอบทุนวิจัยมูลค่าสูงสุด 100 ล้านดอลลาร์ เพื่อสนับสนุนนักวิทยาศาสตร์ในการทดสอบสมมติฐานทางชีววิทยาที่ได้จาก AI ของบริษัท",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
    "id": "2d059def9c23",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MHQ3d0VEM1ViUkoxWkJiYUtpRXkzRFZXaEhRbkVRemhxbGVQZXQxMnhyczU2ZVE3ZHpObGxSRGdsOFhWZG1JZ1VITEJSaWxfVVc4Y1RPOXZZY1dOTUZrZ190N1VhRVRGaVZHeV9ENDg1RTlJMzMwbg?oc=5",
    "source": "Mashable",
@@ -1477,24 +1806,37 @@
    ],
    "importance": 4,
    "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "bb1a42aa14a7",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcFdqeDg2cUhydVpoWVhIQXNFRXRoMWd1M1NzTldVRUFkZHBOX3VLb21EYUpJa2dfYlktVEpTcy0tbTJRLXBjOGRRRm5RenhTeVY5NFdBckI2NDdLNVBJaS1KcTVxUUZ3aHZPMjd4ZUVCS2szMmFEblg1d1hRbXA3WWI4U0hiMnJyRDFWY19BUG9tV0dfRUpmY1BIVVlxTWNHbGthTEpjX09KVUc0ME10eHZPaWRjUG8?oc=5",
-   "source": "CNET",
-   "published": "2026-12-17T21:38:05+00:00",
-   "title": "Anthropic Adds New Voice, Writing and Task Execution Tools to Claude",
-   "text": "",
-   "title_th": "Anthropic อัปเดต Claude เพิ่มความสามารถด้านเสียง การเขียน และการสั่งงาน",
-   "summary_th": "Anthropic เพิ่มฟีเจอร์ใหม่ให้กับ Claude ทั้งในด้านการประมวลผลเสียง การเขียน และเครื่องมือช่วยทำงานอัตโนมัติ เพื่อเพิ่มขีดความสามารถในการเป็นผู้ช่วยอัจฉริยะที่ครบวงจร",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "SRN News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOalFjWlhKWUhxbGNZbThKN2ZsUlZZbnl3VXhKRTFSd3cwQzZNN1JianN3ZTg2elRBUEU1SmJoYUxTMWFRdkdDLVBsRGd2UC1KYkxwMkpLZTBkRzV3UTVLWjZoUWRMX25JeGVoWHJ2Y1ZCM2QteHVuN09fMDZ2ZjE4NGZUczgyVkF0cXZZRjNwcS1aSzZWaGtoTUpSQVJCQ0s5T1ZoeHVFOA?oc=5"
+    },
+    {
+     "source": "SiliconANGLE",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5"
+    },
+    {
+     "source": "NDTV",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHk1M1g0MFdjOUlDMVE2NUo5cTZETUdYUDRKWjF4ZUNaNWJ6S3ZrNWZHQnpvaThlTHU1VFc2dEQxOXAwRVU2QjU1VjZBMzVYX1E1aU5NQlV6ZkNoRVJzeUwxdTMxNTM4UHlpR05ZeVdKNGYtaXFfMTcyXy1oMXJVUzc5UDZuZlk4eXhMNWFBOVVtbUl0dGtHa0dGRUs4VEZBMDdTcXd1MFNLTG1ZR1lF0gG3AUFVX3lxTE9ZekFzU19GRUk5M3RfZlduZGY5RFowZmlKa0xGcnhaSUNXdjdJVlRsMklYZW9fa0lrTDhpMVhIUUI4QWluRjRJU0I3QlVLSy1aWXgyYm9nSC1ybmpxeV9XMFFUcFZLSVZyODI1RnlERGhMVkl6TFlvYVpwMDE2dERGXy1sa19ydlNic2JudmNDR2xQRHFzRTQzSklWWWtXMWRLS1VuZFZjbUlCcW12VG1DLVB3U1MzWQ?oc=5"
+    },
+    {
+     "source": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcm1Nb0lHWkpjYXhVTkFUWVRVLW91SExzVF9JZ3NGUnJSMGZPSjZkeGxJbExZaURJSkZ5bUlVajZZeTZxQ0x6UzUwWEFvdjVDQjRMQVJiYXN6SHdfZ1lnOVFPWVdNVUFjc0VMam5CbXkweW9JOHBpV003MkFIa05VbTRleExqU1huRUNoSlRFa19wWGEwNnI2V0ZVOA?oc=5"
+    },
+    {
+     "source": "AI Weekly",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV1Q3N1F6Yy1EVy1SUEh4TmVrN05wdVRzNDBLanl3b2tVWW9OUzE3VGdHRTc3N2dNVHZNQWJLalJPclczZ3oyTFFpeVU0aG5qQ3hTQm1Td2VlcmZELU40c18wZEhLVnFXRlYzaVVGY09fdjFZeWtSQkFuTElDcGRKUHFUZnE2WC1QcGJFRU5hUGY4b1E?oc=5"
+    },
+    {
+     "source": "Startup Fortune",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZFRHamY5OE1ZVWxpeHNQZllvOHFNVTZLWmJpNHRZOFdjYmRyRVNaV2tkSzNSR1ZkVUtLdTlZSEJ0S0lFbzNGY2FOLU94ZEVGYlVtazFmM2pNaWdRQWphSlYtT3RfckJreE4tRURwNFBlSjltSnVYUVh1WnM4LXRqcmZHRjdBLWRCZmlVb2tBOTBSSUJCY29TSUxOQkRwRW9mQkdFSUlnT29hdjQ?oc=5"
+    },
+    {
+     "source": "Tempo.co English",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcV81NVlBclRqVEFaUjZicURkN0ZYcWRTZkprUl80cEpBTEdrT0s0VGFLQ2hfbWVma2tqd2NfM0k5Vng0OWJ0bVpXSmNqNEhTV1BBVjJOMTRvcG9jeGdYNE82VUNFb1prYVJVS0lRaDBnTUZ0djc1eXZZakp2bVBQWkVwUFhLa0p0S1p6SW9JMjNQOUtjSmdR?oc=5"
+    }
+   ]
   },
   {
    "id": "fe707fe561e7",
@@ -1510,6 +1852,21 @@
     "Anthropic"
    ],
    "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "1501d4588131",
+   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+   "source": "Hacker News",
+   "published": "2026-12-17T21:33:07+00:00",
+   "title": "AI companies said the quiet part out loud",
+   "text": "130 points, 178 comments on Hacker News (https://news.ycombinator.com/item?id=50943084)",
+   "title_th": "ประเด็นถกเถียงในชุมชน AI เกี่ยวกับความโปร่งใสของบริษัทผู้พัฒนา",
+   "summary_th": "มีการวิพากษ์วิจารณ์ในชุมชนเทคโนโลยีเกี่ยวกับท่าทีของบริษัท AI ต่างๆ ที่เปิดเผยข้อมูลสำคัญออกมาโดยไม่ตั้งใจ ประเด็นนี้สร้างความสนใจอย่างมากในกลุ่มผู้ติดตามข่าวสารด้านจริยธรรมและทิศทางของอุตสาหกรรม AI",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 2,
    "ai": true,
    "dedup": true
   },
@@ -1559,23 +1916,6 @@
    "category": "นโยบาย/กฎหมาย",
    "companies": [
     "Nvidia"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "ccc6fe502f82",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mN0hORjV0aC0xdjRfNGMzSnFwc2pvVDlLNWNkcTEzVE1VT3ZmRG85ZUJjeldiRlFjdUtSdHdMZ2ZQdjZIc0xQbEE0aDRlME1ocnhxaGo5MlVHMTk4Mm95Sk9ocXRpTlQ1U3BLYmc0TjBqVk9vVUE?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-17T20:35:00+00:00",
-   "title": "Anthropic Launches Quick Write Desktop Voice Input, Expands Claude Voice Conversations to 50 Languages",
-   "text": "",
-   "title_th": "Anthropic เปิดตัว Quick Write และขยายภาษาสำหรับ Claude Voice",
-   "summary_th": "Anthropic เปิดตัวฟีเจอร์ Quick Write สำหรับการป้อนข้อมูลด้วยเสียงบนเดสก์ท็อป และขยายความสามารถในการสนทนาด้วยเสียงของ Claude ให้รองรับถึง 50 ภาษา",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
    ],
    "importance": 3,
    "ai": true,
@@ -1684,23 +2024,6 @@
    "dedup": true
   },
   {
-   "id": "b9071aea939b",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS2ZKSHNIUmVMQjVrQjNRSzc1V3h1aC0weHVXbnR0ZklFTi1BdDRpbko4TXFxbDJkS2hDYkoyQTk5QTdtc09hZ1ZrWHJhVm5wMVUtekVjYWVjdlR0R245NG43a0lGcTNOSkl4WXVyRGFqbU45U2xlRzFaVmxtcG1TaVJmQkQxMS1DbzJwNnBYdFo1UXMxM0I2aU96X3liNFJZazl1ZG5NenE?oc=5",
-   "source": "AI Weekly",
-   "published": "2026-12-17T19:56:58+00:00",
-   "title": "Anthropic Opens Claude Quick Write and Live Translation Betas, Expands Voice to 60 Languages",
-   "text": "",
-   "title_th": "Anthropic เปิดตัวเบต้า Quick Write และขยายภาษาสำหรับระบบเสียง",
-   "summary_th": "Anthropic เปิดตัวฟีเจอร์ Quick Write และระบบแปลภาษาแบบเรียลไทม์ในเวอร์ชันเบต้า พร้อมขยายการรองรับภาษาสำหรับระบบเสียงเป็น 60 ภาษา",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
    "id": "c235c5e15c41",
    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
    "source": "TechCrunch AI",
@@ -1777,7 +2100,8 @@
    "summary_th": "Claude เพิ่มความสามารถในการสั่งงานด้วยเสียงและฟีเจอร์ dictation เพื่อช่วยให้ผู้ใช้พิมพ์ข้อความลงในแอปพลิเคชันต่างๆ บนเดสก์ท็อปได้สะดวกยิ่งขึ้น ช่วยเพิ่มประสิทธิภาพในการทำงานผ่านคำสั่งเสียง",
    "category": "ผลิตภัณฑ์/ฟีเจอร์",
    "companies": [
-    "Anthropic"
+    "Anthropic",
+    "OpenAI"
    ],
    "importance": 4,
    "ai": true,
@@ -1794,6 +2118,34 @@
     {
      "source": "The Decoder",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcDJXV1RIbFBXRWttUk9HTkxMVmVaZ0M2VGwzRThfZFFMNHdLc0FpYW8xY0JXcl8wNGdZaWZyYUpsUUVnNnpoTHFZeTR5MzJyTmJLeEozWnhFazFxclNwSmd2eVJJc29sRnRrN0hpMGVyR0hhejFWOV9Ud1NoR3A2SE5XLW84SzItUHAwMTA2NktiSTgyS1RXU3FLcjlmZ3hUT1Nr?oc=5"
+    },
+    {
+     "source": "CNET",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcFdqeDg2cUhydVpoWVhIQXNFRXRoMWd1M1NzTldVRUFkZHBOX3VLb21EYUpJa2dfYlktVEpTcy0tbTJRLXBjOGRRRm5RenhTeVY5NFdBckI2NDdLNVBJaS1KcTVxUUZ3aHZPMjd4ZUVCS2szMmFEblg1d1hRbXA3WWI4U0hiMnJyRDFWY19BUG9tV0dfRUpmY1BIVVlxTWNHbGthTEpjX09KVUc0ME10eHZPaWRjUG8?oc=5"
+    },
+    {
+     "source": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHlkbkRjU0lrVDVCNE5MZGE4UklkWUxrWVEwbHNZQkhQNEJNSk9KeWRyS2xnUlR4d25xRy1iMHpZdlM1UkxJMXluaTBXb25RNmhyVkRpT19LY1ZibkoxN2wwZWpGcEozLWxEZXlSMGNESFAzLW1Xc0tLS053WGR6SHh30gGHAUFVX3lxTE5SMWliT1pGQTJDOEJNdDJ1X0Y5TTJDYzV6TmRfV1VSOV81OTFPQklrcWYzRWFxRXVoc0hTdWczQmRiZHlqc1d3ekRQbmZmMTVpR2NFRmVNcVpBTWpEM1k1OE5ma01DRHdXYjl6cDd4Q1FXRGNjSUJOaVNYWWxTRGFRNGtPR0ZiUQ?oc=5"
+    },
+    {
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+    },
+    {
+     "source": "The Verge",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUJ6UzZWUEVOS2dBWk40NlVZMUFxRmZMMDRNVjJ4cGlQR251ZkZ6OGh3MnBYYkptajNRVXJWV3Qtd3hUNm1wXzNQUGJuYzZQVVkxVGVub09ZMWdpYUxHMmtqRXREOXNWZkp0eUNnTzVVLWJrTC0tbUlfd1dfNkh6NkozWFZvVEVLMWZvc04tTW9QTjBwZ1RZRXJXeWxjaDA?oc=5"
+    },
+    {
+     "source": "BusinessLine",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMEhHNzhmRy01YzhKa1Q2Q2xBZFVhVEpxWWNWMno1NHlIUWFIM0VNLVhEaWQxVXRjZmRVS2lzYlJwREdiSV9FU2RURGc3UzU3djdSZUp6cjY0Q0hrYWpOaERFdTRTMHJJcVZ4czZPeDJzcnUzZFloVWdBOVdsUER6aUFMZGJHa1ZUYlZTRUpNZkIyVEZnb2ZqcDBkVk85cVVrU0tWMTF1dElLbndhb0k4SmhRejNWcmJrRldTa3ZiT3dMZkJuYk90eVo5Wlo3b1RKdnNaZjhsZ3QzTGc4clN0RndCbTc1ZTE5eVBXNk5nd9IB9gFBVV95cUxOMWhhZVFzdTdiZnE3ajZaVU5pVVVPeXRhRkY3RlVha2FDSUNLOW1BZ3Q4MzBYbWM1MHhqbW1SX0p4T2xjSHRoSDY1N1lLdDJKYmdsb1Q1ejBJajVKeDRTVzZGNTMzYXFGdXNxNnlzVjlFQzg3aXB2eGlfRnJadjJxMnVzOEtrZFVOelFhbTluN2lfRHR4S2JBNTJpZjVMMmFBQ3dwTWRZWUdjNDVPY0JHVzMzTmk2LWpFcldxbnhvSmpoVUVOZG4xbEt5WndWcFdta2tOaG4ySjVSaUpyQkJJYjk2OUh2MExGSXQ4bUZPQ1NtSnNwaGc?oc=5"
+    },
+    {
+     "source": "CNBC TV18",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDlScS1vdEpFRkp3WGZNY211V2xHVzl1OFBLdURuTlVZejU1V0JSMnJfQ2ItTU8tTmVHWUJZRkgwcHc1YXZpQzFBQk9HRzRTQk5VZkZWM2tqVV9tN2JmcDA3T21hVVVFcWs0cUlCWVJ2R3M0Njl4QldqUXpDRnRyRW42eTg5cTBKXzk4cGRVOG9jUkxYTW1rek5LVG8tTDRjamVHQTJKOEFyZnc0ZGMtZGlB0gG3AUFVX3lxTE9SZkxzb012Sl9EWVJPNUsxbHY3ZkNYd3hNRXMyN2VrZ3ludGFqT3ZleFhnOWluNzk4b1R0TFpQNUwtb0RBT3diUzEtVm91M2tpdlN5SVZoRElnOE51a1pndWRQcWJsaE1lVmc1NFEyQTNlYmNkQ2dmajZBQmZxdi1UTkJKMFBtODZ1eUxoWXhaYU1RaVZXTFhPUWhPdTlSd0hucjI4UUVhNXBNLUZvYk9hUnljS19sUQ?oc=5"
+    },
+    {
+     "source": "Quartz",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80WEkzNEZmUDF2SnRUTlB0Nmx2bDA1MDVUMlowcjdVR0hveERrQ1FvUzBEZHVuWnFJenZvMnN2bzFyZXp4a0g2YS1Yc2tBLTEtRXRSZ0RpY2VOYi1FREJsZS1zM0JVOXk0QXE3Yjd5OA?oc=5"
     }
    ]
   },
@@ -1895,50 +2247,6 @@
    ],
    "importance": 3,
    "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "70e840418ec8",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHlkbkRjU0lrVDVCNE5MZGE4UklkWUxrWVEwbHNZQkhQNEJNSk9KeWRyS2xnUlR4d25xRy1iMHpZdlM1UkxJMXluaTBXb25RNmhyVkRpT19LY1ZibkoxN2wwZWpGcEozLWxEZXlSMGNESFAzLW1Xc0tLS053WGR6SHh30gGHAUFVX3lxTE5SMWliT1pGQTJDOEJNdDJ1X0Y5TTJDYzV6TmRfV1VSOV81OTFPQklrcWYzRWFxRXVoc0hTdWczQmRiZHlqc1d3ekRQbmZmMTVpR2NFRmVNcVpBTWpEM1k1OE5ma01DRHdXYjl6cDd4Q1FXRGNjSUJOaVNYWWxTRGFRNGtPR0ZiUQ?oc=5",
-   "source": "CNBC",
-   "published": "2026-12-17T18:00:01+00:00",
-   "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-   "text": "",
-   "title_th": "Anthropic เปิดตัวฟีเจอร์เสียงใหม่ แข่งขันกับ OpenAI",
-   "summary_th": "Anthropic ประกาศเปิดตัวฟีเจอร์ด้านเสียงใหม่เพื่อเพิ่มขีดความสามารถในการโต้ตอบ หลังจากที่ OpenAI เพิ่งเปิดตัวฟีเจอร์ใหม่ไปไม่นาน การเคลื่อนไหวนี้แสดงให้เห็นถึงการแข่งขันที่เข้มข้นในตลาดโมเดลภาษาขนาดใหญ่",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic",
-    "OpenAI"
-   ],
-   "importance": 3,
-   "ai": true,
-   "also": [
-    {
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
-    },
-    {
-     "source": "The Verge",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUJ6UzZWUEVOS2dBWk40NlVZMUFxRmZMMDRNVjJ4cGlQR251ZkZ6OGh3MnBYYkptajNRVXJWV3Qtd3hUNm1wXzNQUGJuYzZQVVkxVGVub09ZMWdpYUxHMmtqRXREOXNWZkp0eUNnTzVVLWJrTC0tbUlfd1dfNkh6NkozWFZvVEVLMWZvc04tTW9QTjBwZ1RZRXJXeWxjaDA?oc=5"
-    },
-    {
-     "source": "BusinessLine",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMEhHNzhmRy01YzhKa1Q2Q2xBZFVhVEpxWWNWMno1NHlIUWFIM0VNLVhEaWQxVXRjZmRVS2lzYlJwREdiSV9FU2RURGc3UzU3djdSZUp6cjY0Q0hrYWpOaERFdTRTMHJJcVZ4czZPeDJzcnUzZFloVWdBOVdsUER6aUFMZGJHa1ZUYlZTRUpNZkIyVEZnb2ZqcDBkVk85cVVrU0tWMTF1dElLbndhb0k4SmhRejNWcmJrRldTa3ZiT3dMZkJuYk90eVo5Wlo3b1RKdnNaZjhsZ3QzTGc4clN0RndCbTc1ZTE5eVBXNk5nd9IB9gFBVV95cUxOMWhhZVFzdTdiZnE3ajZaVU5pVVVPeXRhRkY3RlVha2FDSUNLOW1BZ3Q4MzBYbWM1MHhqbW1SX0p4T2xjSHRoSDY1N1lLdDJKYmdsb1Q1ejBJajVKeDRTVzZGNTMzYXFGdXNxNnlzVjlFQzg3aXB2eGlfRnJadjJxMnVzOEtrZFVOelFhbTluN2lfRHR4S2JBNTJpZjVMMmFBQ3dwTWRZWUdjNDVPY0JHVzMzTmk2LWpFcldxbnhvSmpoVUVOZG4xbEt5WndWcFdta2tOaG4ySjVSaUpyQkJJYjk2OUh2MExGSXQ4bUZPQ1NtSnNwaGc?oc=5"
-    },
-    {
-     "source": "CNBC TV18",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDlScS1vdEpFRkp3WGZNY211V2xHVzl1OFBLdURuTlVZejU1V0JSMnJfQ2ItTU8tTmVHWUJZRkgwcHc1YXZpQzFBQk9HRzRTQk5VZkZWM2tqVV9tN2JmcDA3T21hVVVFcWs0cUlCWVJ2R3M0Njl4QldqUXpDRnRyRW42eTg5cTBKXzk4cGRVOG9jUkxYTW1rek5LVG8tTDRjamVHQTJKOEFyZnc0ZGMtZGlB0gG3AUFVX3lxTE9SZkxzb012Sl9EWVJPNUsxbHY3ZkNYd3hNRXMyN2VrZ3ludGFqT3ZleFhnOWluNzk4b1R0TFpQNUwtb0RBT3diUzEtVm91M2tpdlN5SVZoRElnOE51a1pndWRQcWJsaE1lVmc1NFEyQTNlYmNkQ2dmajZBQmZxdi1UTkJKMFBtODZ1eUxoWXhaYU1RaVZXTFhPUWhPdTlSd0hucjI4UUVhNXBNLUZvYk9hUnljS19sUQ?oc=5"
-    },
-    {
-     "source": "Quartz",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80WEkzNEZmUDF2SnRUTlB0Nmx2bDA1MDVUMlowcjdVR0hveERrQ1FvUzBEZHVuWnFJenZvMnN2bzFyZXp4a0g2YS1Yc2tBLTEtRXRSZ0RpY2VOYi1FREJsZS1zM0JVOXk0QXE3Yjd5OA?oc=5"
-    },
-    {
-     "source": "Crypto Briefing",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vdXBlcDkydlBHeUNXOHlpc1pQQzJ6SXZvanM4blMtNG5YR19mVXJMaGk0alcxM3BSMkY4OHhWbXRQc1NULXBVZmM5UTNkOTVKMGZWcThGNHFoQkNiTGNMM2NFOVppYVBndlNhX3VlV0dtZ3lkaVMyMFdDdUFCUQ?oc=5"
-    }
-   ],
    "dedup": true
   },
   {
@@ -2228,6 +2536,46 @@
    "companies": [],
    "importance": 3,
    "ai": true,
+   "dedup": true,
+   "also": [
+    {
+     "source": "Bhaskar English",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWmRaYTZhaUNOZ21ETzQtZ0tEYnAtVW1RQmFGcGhSNE0wdkZNaVRjVnN1VVlWMEhPVXlQUXNHWWFjQkk1VWtuejdpN1JDekJiUDg1dUhneDNVOHBlMzV4U1RfbUNmS3ExajJtV284LThqRXEzUTRwN3AwazE0YXk0Tm9YNlNMeU1BblRLRWc3R2RybldETkZHd2VPN3Nqc0lHNV9CNkxiLVZQblMxTXdDdVNmVmJjZ1Q2RFlVcW5GamU0UdIBxwFBVV95cUxOcW1mbVBVZWxuTDA3d0pjWGhJaFBpM1drVnd3NnJQeDE4OXJPaGdRbF9lOXdfbDc5eS0weER5ZHZSR0MweGRNRk9SX2FoY3NQdmIwSlNsaW9keDd2MVBQU1BGSExlcHk5NUd6MHNxcEloWkJaZDVoUGFXNjZxV2p5SXRHOG9uZFk3RzY4eXZVMWk3NlA3c2hldS1yMFJGcGczR0I0NmdGN3NyVS1MRGNZbjFOTExRNjd1OUhOenMzU3hyYi11YXdB?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "abe21795ef1c",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5tbF9VT2dqT01aMUViR0xsajkwdVRQMzh5R0lnREVUS0JQRndYOXVrQ0tUMTZ5bUc5UjBxLS1qbw?oc=5",
+   "source": "jawlah.co",
+   "published": "2026-12-17T15:40:47+00:00",
+   "title": "Google launches Titanium, an AI model specialized in cybersecurity",
+   "text": "",
+   "title_th": "Google เปิดตัว Titanium โมเดล AI เฉพาะทางด้านความปลอดภัยไซเบอร์",
+   "summary_th": "Google เปิดตัว Titanium ซึ่งเป็นโมเดล AI ที่ออกแบบมาเพื่อรองรับงานด้านความปลอดภัยทางไซเบอร์โดยเฉพาะ เพื่อช่วยตรวจจับและป้องกันภัยคุกคามที่มีความซับซ้อนสูง",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Google"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "a653ba7020b5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWDVtSF9uMTJaYmtCYjZLVjB1VlJwMUEzeGZMNDNTZ2NHWFV6dmhDd21CRVI4LVl3SjZUVmRuTVZxdG9TS1g1R1R0T0NHZEk1QlpqNHJiVElvc2VqdVNSRXVkVGVyODB0RUk5OWF3WHU2U2Q5MjMzdTZ0cE1ERmRHd1RGY0tQcHZjdWNLaDMzX0FTQ3BlWDMxRnJPM1R2NFpjcFl6U2pKVzlaMHZnaFMtLVRyd0NDd0RYWmVucg?oc=5",
+   "source": "Jablíčkář.cz",
+   "published": "2026-12-17T15:37:28+00:00",
+   "title": "Adobe ได้รับฟังคำขอของผู้ใช้แล้ว ในที่สุดคุณก็สามารถปิดใช้งาน AI อัตโนมัติใน Photoshop และ Lightroom ได้แล้ว",
+   "text": "",
+   "title_th": "Adobe อัปเดตให้ผู้ใช้ปิดการทำงาน AI อัตโนมัติใน Photoshop และ Lightroom ได้แล้ว",
+   "summary_th": "Adobe ตอบรับคำขอของผู้ใช้งานด้วยการเพิ่มตัวเลือกให้สามารถปิดฟีเจอร์ AI อัตโนมัติในโปรแกรม Photoshop และ Lightroom ได้ เพื่อให้ผู้ใช้ควบคุมการทำงานได้ตามความต้องการ",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Adobe"
+   ],
+   "importance": 2,
+   "ai": true,
    "dedup": true
   },
   {
@@ -2310,6 +2658,21 @@
     "Google"
    ],
    "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "b662d6063513",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeW5fenFrVVZZU2NkaU85emlDNEZobzFybkJmZ2VMMG9BSUFCaWZBcGxCR3JQTXVpNTU2R0JvSHlPcGJiUmpfLVNaNTZJa3RlQ21kYnlYWF9ybkh5MV9KR1ROWExXYl83aXJqOWV0Z0dETFNoX0UwdXc3VHhoQTlFaGI1R2ZSVGhaa0tEVDFTRXFkVjhlNUkzcG1KQk1tN2Q5RXlrenVHZTZiRXpFS1Z0VjNPOGsxMEtQTjdnZlZwVTBNNHBadlFIQi1B?oc=5",
+   "source": "Jablíčkář.cz",
+   "published": "2026-12-17T13:37:35+00:00",
+   "title": "สี่รัฐในสหรัฐฯ ต้องการหยุดยั้งการพัฒนาโมเดล AI ที่มีความเสี่ยงสูงที่สุด พวกเขากลัวผลกระทบที่ร้ายแรง",
+   "text": "",
+   "title_th": "สี่รัฐในสหรัฐฯ ผลักดันกฎหมายควบคุมการพัฒนาโมเดล AI ความเสี่ยงสูง",
+   "summary_th": "หน่วยงานในสี่รัฐของสหรัฐอเมริกาแสดงความกังวลต่อผลกระทบที่อาจเกิดขึ้นจาก AI จึงพยายามผลักดันมาตรการเพื่อหยุดยั้งหรือควบคุมการพัฒนาโมเดล AI ที่มีความเสี่ยงสูง",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [],
+   "importance": 4,
    "ai": true,
    "dedup": true
   },
@@ -4563,6 +4926,21 @@
     "Meta"
    ],
    "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "b4321170094c",
+   "url": "https://huggingface.co/papers/2612.27404",
+   "source": "HF Daily Papers",
+   "published": "2026-12-16T14:04:53+00:00",
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "text": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitc",
+   "title_th": "เปิดตัว COOK-E งานวิจัยการทำงานร่วมกันระหว่างมนุษย์และหุ่นยนต์ในห้องครัว",
+   "summary_th": "งานวิจัยนี้เสนอ COOK-E เพื่อแก้ปัญหาการทำงานร่วมกันระหว่างมนุษย์และหุ่นยนต์ในงานที่ซับซ้อน โดยเน้นการประเมินทั้งการวางแผน การสื่อสาร และความหน่วงของระบบ ซึ่งเป็นปัจจัยสำคัญที่งานวิจัยส่วนใหญ่มักละเลย",
+   "category": "งานวิจัย",
+   "companies": [],
+   "importance": 3,
    "ai": true,
    "dedup": true
   },
@@ -20347,336 +20725,6 @@
    "category": "ผลิตภัณฑ์/ฟีเจอร์",
    "companies": [
     "Google"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "ba6667ed5cfb",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSUpMSTFlU0VhMHUtQmtCYlFvQnZoamxSMVlrcUhQYXMxX2sydWxMSmwydkN2M1BiQnRwLVBwRjBmQjVwVERnU2ZEMEY5Nnd1VThoWjZaMmVnaGZKSUtveWNmdWd0TkJ4YlIwNzAtT1VocVBoVURoYTA1SVFJVTh2LWZkeUF2dGZfV0RoemU2LWVDT1pQYjZQdWwtVzZLanJCdjlHZVBZQi1YU3dVMDlsMHdOV0RZTXZmSXRITWZkWXlOd03SAcgBQVVfeXFMUFZyRHRHVzgwdE1LWC03UnBtYUpFYzhaZEJfY1QteTJmWTZJUUp0ZU14bURvZUxRTXB3eTJSbktLZkFlRHFUcWxJMERubWpnUjBURkllYXBSbmdrRGJSU3c2OV9LLXN6Q0JIZ29jRkxBTm45WmVadk5aSFBscWF5YmFuS2xiOGxCc3pzTEVnOERXVm54R08yYVB6VHY5UmZFTzZ0d2JfQWdmY1JrazdHNjVUal9JSFpyN3hJdnhCZ1FlU2hLNm9sRTk?oc=5",
-   "source": "ThePrint",
-   "published": "2026-12-04T04:30:26+00:00",
-   "title": "ZZAZZ introduces the Liquid Pricing Model, an AI model that prices information",
-   "text": "",
-   "title_th": "ZZAZZ เปิดตัว Liquid Pricing Model โมเดล AI สำหรับกำหนดราคาข้อมูล",
-   "summary_th": "ZZAZZ นำเสนอโมเดล AI ใหม่ที่เรียกว่า Liquid Pricing Model ซึ่งถูกออกแบบมาเพื่อใช้ในการวิเคราะห์และกำหนดราคาของข้อมูลโดยเฉพาะ",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "ZZAZZ"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "b84c54a77a23",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WdWZydmtNSWRIRGRrT2h1Q0dtOW1yMUd2STB5dFF1VHMybndaXzlWODJ5d293SnluT1NxVjNfSFFfTkFSaEQyVlVhaU9OUUdpZ193?oc=5",
-   "source": "eu.36kr.com",
-   "published": "2026-12-04T04:23:59+00:00",
-   "title": "Anthropic’s Blockbuster Report: Do Long-Term Claude Users Feel They’ve Gotten Dumber After 6 Months of Use?",
-   "text": "",
-   "title_th": "รายงานจาก Anthropic: ผู้ใช้ Claude ระยะยาวรู้สึกว่าโมเดลฉลาดน้อยลงหรือไม่?",
-   "summary_th": "Anthropic เผยแพร่รายงานสำรวจความคิดเห็นของผู้ใช้งาน Claude ในระยะยาว ว่ามีความรู้สึกว่าประสิทธิภาพของโมเดลลดลงหลังจากใช้งานต่อเนื่อง 6 เดือนหรือไม่",
-   "category": "อื่นๆ",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "0f95fa92ee4c",
-   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-   "source": "Hacker News",
-   "published": "2026-12-04T04:14:12+00:00",
-   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-   "text": "175 points, 152 comments on Hacker News (https://news.ycombinator.com/item?id=50756365)",
-   "title_th": "OpenAI เผชิญความท้าทายในการระดมทุนท่ามกลางกระแสฟองสบู่ AI",
-   "summary_th": "มีรายงานว่า OpenAI กำลังประสบปัญหาในการระดมทุนรอบใหม่ โดยมีกระแสวิจารณ์ว่าความร้อนแรงของตลาด AI เริ่มลดลงอย่างเห็นได้ชัด",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "OpenAI"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "7102026ace4a",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wNURudEl4YXRUTmlndURrTWU1NEJQSWtheWNNM19iN3lfNi1RR1VYQThrZDJpUThvUDIyMlZGZmlyWEJ6YmRkREhZa19JTDNCckU0?oc=5",
-   "source": "eu.36kr.com",
-   "published": "2026-12-04T04:03:59+00:00",
-   "title": "Claude has started brain cloning: it created a \"digital rat\" in just three nights, bringing a strong sense of *The Matrix*.",
-   "text": "",
-   "title_th": "Claude สร้าง \"หนูดิจิทัล\" ได้สำเร็จในเวลาเพียง 3 คืน",
-   "summary_th": "มีการรายงานว่า Claude สามารถสร้างแบบจำลองดิจิทัลของหนูได้สำเร็จภายในเวลาเพียง 3 คืน ซึ่งสร้างความตื่นเต้นและเปรียบเทียบกับภาพยนตร์เรื่อง The Matrix",
-   "category": "งานวิจัย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "50dfdc45f8eb",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BbVBFbUFaVjU4ZnNEMWF1LWxvOFg4RDlUR2pOa05VaHg5Y0ZreExDemRBOTVSUjFxNUpWRW1pUTkxS0RvTU5mYUtWWDROQTNMM1VSdTFrQ2xlaVh1N2lTczFOeWtpQldNdFhCUkpPYW8xVTNCaGc?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-04T03:55:00+00:00",
-   "title": "GTA 6 PC Port Founder Arrested Over Alleged $600,000 Claude Exploit; Project Shut Down",
-   "text": "",
-   "title_th": "ผู้ก่อตั้งโปรเจกต์ GTA 6 PC Port ถูกจับกุมหลังใช้ Claude ทำการ Exploit",
-   "summary_th": "ผู้ก่อตั้งโปรเจกต์พอร์ตเกม GTA 6 ลง PC ถูกจับกุมในข้อหาใช้ Claude ในการทำ Exploit เพื่อหาผลประโยชน์มูลค่ากว่า 6 แสนดอลลาร์ ส่งผลให้โปรเจกต์ต้องยุติลง",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "2ebb679d8631",
-   "url": "https://www.blognone.com/node/152311",
-   "source": "Blognone",
-   "published": "2026-12-04T03:19:42+00:00",
-   "title": "Alibaba Cloud เปิดตัว Qwen4-35B-A3B ความสามารถเท่า Qwen3.8-Flash-Next แต่ขนาดเล็กลงเหลือ 1/3",
-   "text": "Body Alibaba Cloud เปิดตัวโมเดลปัญญาประดิษฐ์ Qwen4-35B-A3B โมเดลขนาดเล็กที่เหมาะกับการรันในคอมพิวเตอร์ขนาดเล็กแต่ยังมีความสามารถสูง และเพิ่มประสิทธิภาพในแง่ราคาต่องาน พื้นฐานของโมเดลเป็น Qwen4 และออปติไมซ์เพื่อการรันด้วยระบบขนาดเล็ก เช่น n-gram embedding, 2B MTP และรองรับการตอบโดยไม่คิดก่อนตอบเพื่อประหยัดโทเค็น ค่าโทเค็นผ่าน Qwen Cloud ของ Qwen4-35B-A3B อยู่ที่ 0.06/0.36 ดอลลาร์ต่อล้านโทเค็นและค่าแคชอยู่ที่ 0.003 ดอลลาร์ต่อล้านโทเค็น นับว่าเป็นโมเดลระดับเดียวกับ Hy4 Flash อย่างไรก็ดี Artificial Analysi",
-   "title_th": "Alibaba Cloud เปิดตัว Qwen4-35B-A3B โมเดลขนาดเล็กประสิทธิภาพสูง",
-   "summary_th": "Alibaba Cloud เปิดตัว Qwen4-35B-A3B โมเดล AI ขนาดเล็กที่ปรับแต่งมาเพื่อรันบนอุปกรณ์ขนาดเล็กโดยเฉพาะ แต่ยังคงความสามารถในระดับสูงและประหยัดค่าใช้จ่าย",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Alibaba Cloud",
-    "Alibaba",
-    "Hugging Face"
-   ],
-   "importance": 4,
-   "ai": true,
-   "also": [
-    {
-     "source": "SSBCrack",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemlLMzl5UGFhUmctMUdMYXN5anlBcmdEdWhUWWw2SFF3RUJncWFaTUtRWGdMSTUzQnMzSXc5ejJleXpISDN4Wms3Rzg0emtEc3BhUGd2MklnTjB4MEpiQXBZZjJPblFXc3FoWERlVXJlaE43SC0zbjB2TDNLWjRFbWZKNVNwb0tYZFp4RHMwVzBuMWZVT2N2a1EyTUx6Uzc1aFpaUnpueV90WDJJcUJ3dU0waWRBOVhXdTVNNGMzeDg?oc=5"
-    },
-    {
-     "source": "Hugging Face (โมเดลมาแรง)",
-     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-    },
-    {
-     "source": "Hugging Face (โมเดลมาแรง)",
-     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
-    },
-    {
-     "source": "OpenRouter (โมเดลใหม่)",
-     "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
-    },
-    {
-     "source": "Hugging Face (โมเดลมาแรง)",
-     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
-    },
-    {
-     "source": "KarloBag.eu",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNFF3TWJ0S3JuYXl3dk1iVGNpTWd4U2hhOThzUXp4VzFzMmtCaVl0MUJHOE9vMGdOZU1yYUMtWmtNNXBlMlpYVVZJUVNNbGJHeUVLVUstV3ppZl9lQzRaNTVtdlZhUGhOWjZ0WWRubDFEVzBfR1E1d1hDeG03MUVlYXp3VG9JU1B4MTNBUEN3NDF2VDBhMEZ2aVpEMVdFVUVZR1lKa2xvQmhDOVdfRnA5c0N3OW54TWs1VTRoTEJR?oc=5"
-    }
-   ],
-   "dedup": true
-  },
-  {
-   "id": "2eb1bf1acec5",
-   "url": "https://openrouter.ai/stealth/tinsel-alpha",
-   "source": "OpenRouter (โมเดลใหม่)",
-   "published": "2026-12-04T02:40:12+00:00",
-   "title": "New model on OpenRouter: Tinsel Alpha",
-   "text": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,... (context 1,048,576 tokens)",
-   "title_th": "เปิดตัว Tinsel Alpha โมเดลใหม่บน OpenRouter",
-   "summary_th": "Tinsel Alpha เป็นโมเดลขนาดเล็กที่เน้นงานด้านการเขียนโค้ดและการใช้เครื่องมือ รองรับบริบทขนาดใหญ่ถึง 1 ล้านโทเค็น",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "OpenRouter"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "00e91328d12d",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLV91MkUweTlUbW9OVTB4em1HTTBJdFJ1R1paaFlrS05vd2VaektBd1ZJMG4wanl0Sk4yV0dOdDZCaHA0T2VIWmh4eERVTmpqVG9OdWJBaGVUN3oyMWhxWTVsUV9pUUhnNk5CTFQ0SnJiMjVYRHRqTVBOcnM5SlFpYWJsckIwTUpaTFFDcDVqdjhCN1pVTjVISkFkd2x1cFZ5NEQ3Z2lxaXJhQUx6c0E?oc=5",
-   "source": "Bloomberg.com",
-   "published": "2026-12-04T02:10:00+00:00",
-   "title": "MiniMax Shares Jump 48% on New AI Model That Uses Chinese Chips",
-   "text": "",
-   "title_th": "หุ้น MiniMax พุ่ง 48% หลังเปิดตัวโมเดล AI ที่ใช้ชิปจีน",
-   "summary_th": "ราคาหุ้นของ MiniMax ปรับตัวสูงขึ้นอย่างมากหลังจากบริษัทเปิดตัวโมเดล AI ใหม่ที่สามารถทำงานร่วมกับชิปที่ผลิตในจีนได้",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "MiniMax",
-    "Huawei"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true,
-   "also": [
-    {
-     "source": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOVI4eGFNeHdJeXNLalVkQlNtRGxaZUZpR1Rzd0x5eVlOZFA5QlpBQ041ZGR5OXpYeWVSZ1JBU1ZjZUh5VnJTbjFwaG9pNXVxY3hwSVl0OGtLR0VOZWQ2R2Jhckd3dC1TTFh4YklnajJvTkZyYkEwOGdXWjZDU1pSU2ZXRWFhWVZSdWxyaG1ROEI3enpubm00elFEWTFfdw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "c35ac4a6a391",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sdUpJb1NOVkdLemZoSXUwM2ZseVZmMTJ1M2N5ZVphODNEZkdsVkc4N0ozQ2hkck5IcHpmQmVod2EzdkpXVEo3eDNvUklJd1AwNTJ4Tks5VndGa3ZVbTFwWUZraUFsUFNGXzVfUmVsRkphMlVZSEE?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-04T02:06:00+00:00",
-   "title": "Anthropic Launches Claude \"One-Click Install\" Feature, Enabling Mass Production of Desktop Apps Without Writing Code",
-   "text": "",
-   "title_th": "Anthropic เปิดตัวฟีเจอร์ติดตั้ง Claude แบบคลิกเดียว",
-   "summary_th": "Anthropic เปิดตัวฟีเจอร์ใหม่ที่ช่วยให้ผู้ใช้สามารถสร้างแอปพลิเคชันเดสก์ท็อปได้โดยไม่ต้องเขียนโค้ดผ่าน Claude",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "f2a837566d6a",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pMGJSUXYySlM5cDhMdC1Xc2lKWV9wUWw5ZGVWNXd2QV9ud0g1ZFBxMzZZWENxaHhlTzA1LTc5MTVXc19BRmpRQjhDenA0ZkdMSkozZTh4NXFmT1d5VWk5elBFdmdscXM?oc=5",
-   "source": "THE ELEC, Korea Electronics Industry Media",
-   "published": "2026-12-04T01:20:13+00:00",
-   "title": "Anthropic Claude Now Available in Enterprise Data Centers",
-   "text": "",
-   "title_th": "Anthropic นำ Claude เข้าสู่ศูนย์ข้อมูลระดับองค์กร",
-   "summary_th": "Anthropic ขยายบริการ Claude ให้สามารถใช้งานภายในศูนย์ข้อมูลขององค์กรได้ เพื่อตอบโจทย์ความปลอดภัยและความเป็นส่วนตัว",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "5956b91dfb57",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbVhMVDRFTTZLazB2QlFvYUVyNlNfNkxleEpyRFR0VGU3d2pQajNIeXNlc2VvM3QwZWJDWWM0aTkwMWlpOURIaVE4NWRkaXljc1VCVnozYVNENWp1V3BCaFBSSTBhR01Ucm1YS2tIQjNCQjh0OVdZYVhjMjVjWnZSRGpuWERxU3NxMGN5a0xVdEVxWGk3TDNENmFPLTloN21OaWFmU1U3QmRGbVNEaGlnQWM5NnctaXdJLVViOTR4MzVSTWl5THdsc1BQZmF2OXh0XzE4ckhrWkxvVi1RMVRoQ19CdVd6ZnV3RUVGaA?oc=5",
-   "source": "Digital Trends",
-   "published": "2026-12-04T00:32:25+00:00",
-   "title": "Neurotechnology startup Sabi launches BrainLLM, an AI model that turns brain signals into information for AI systems",
-   "text": "",
-   "title_th": "Sabi เปิดตัว BrainLLM แปลงสัญญาณสมองเป็นข้อมูลสำหรับ AI",
-   "summary_th": "สตาร์ทอัพด้านเทคโนโลยีประสาท Sabi เปิดตัวโมเดล BrainLLM ที่สามารถเปลี่ยนสัญญาณจากสมองมนุษย์ให้กลายเป็นข้อมูลที่ระบบ AI เข้าใจได้",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Sabi"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "c1aa0a2f604f",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUlwd0E2N1MtUlNzbXBoSFZqTVN5Q2IyS2hoS1VqWTloWWNvTDBlTjRGNE1lTUNVaXlqTGh5LW82Z0NuRTRISDRGLTZRb3BzeEt3eGZfY0g2U0tqb2kzdkR1SzMzUjhFRWl4ZjhkMlhEUnlfY0hwY0RJUDd4Y0xxV0MwbkVYQVdDazJkdkFhdmdmM25kMmt0c05FSUkwUEJEWmxxQzE4dmd5d0c0?oc=5",
-   "source": "UA.NEWS",
-   "published": "2026-12-04T00:28:07+00:00",
-   "title": "Amazon unveils open-weight AI model, Nvidia to expand model lineup — CNBC",
-   "text": "",
-   "title_th": "Amazon เปิดตัวโมเดล AI ใหม่และ Nvidia ขยายไลน์อัปโมเดล",
-   "summary_th": "Amazon ก้าวเข้าสู่ตลาดโมเดล AI ด้วยการเปิดตัวโมเดลแบบ open-weight ในขณะที่ Nvidia เดินหน้าขยายกลุ่มผลิตภัณฑ์โมเดลของตนเอง",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Amazon",
-    "Nvidia"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "043c60839e64",
-   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-04T00:14:12+00:00",
-   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "text": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-   "title_th": "วุฒิสมาชิกสหรัฐฯ เรียกร้องให้ดำเนินคดี Jensen Huang",
-   "summary_th": "สมาชิกวุฒิสภาสหรัฐฯ ระบุว่าซีอีโอของ Nvidia ให้การเท็จต่อสภาคองเกรสและควรถูกส่งเรื่องให้กระทรวงยุติธรรมพิจารณาดำเนินคดี",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Nvidia"
-   ],
-   "importance": 5,
-   "ai": true,
-   "also": [
-    {
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-    }
-   ],
-   "dedup": true
-  },
-  {
-   "id": "dbb2285f26a4",
-   "url": "https://huggingface.co/blog/qwen4",
-   "source": "Hugging Face",
-   "published": "2026-12-04T00:00:00+00:00",
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "text": "",
-   "title_th": "เปิดตัว Qwen 4 โมเดลอัจฉริยะสำหรับการรันบนอุปกรณ์",
-   "summary_th": "มีการเปิดตัว Qwen 4 ซึ่งเป็นโมเดล AI รุ่นใหม่ที่เน้นประสิทธิภาพสูงสำหรับการประมวลผลบนอุปกรณ์โดยตรง",
-   "category": "โมเดลใหม่",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "6c7d117aaa8b",
-   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "source": "OpenAI",
-   "published": "2026-12-04T00:00:00+00:00",
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "text": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-   "title_th": "Sierra ใช้ Codex เร่งงานภายในให้เสร็จเร็วขึ้นหลายเท่า",
-   "summary_th": "Sierra นำโมเดล Codex ของ OpenAI มาสร้างแพลตฟอร์ม AI ภายในองค์กร ช่วยให้พนักงานทำงานได้รวดเร็วขึ้นอย่างมาก",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Sierra",
-    "OpenAI"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "ef6f5fe531be",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-   "source": "NVIDIA",
-   "published": "2026-12-03T23:53:06+00:00",
-   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-   "text": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
-   "title_th": "NVIDIA ชี้เครือข่ายคือหัวใจสำคัญที่รวมเซิร์ฟเวอร์ให้เป็นคอมพิวเตอร์เครื่องเดียว",
-   "summary_th": "ผู้บริหารจาก NVIDIA อธิบายถึงแนวคิดการรวมส่วนประกอบต่างๆ ในโรงงานอัจฉริยะให้กลายเป็นหน่วยประมวลผลเดียว เพื่อรองรับการทำงานของ AI ขนาดใหญ่",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "NVIDIA"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "cf0ab3901613",
-   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-   "source": "NVIDIA",
-   "published": "2026-12-03T23:41:53+00:00",
-   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-   "text": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
-   "title_th": "NVIDIA เสนอแนวคิด Data Center แบบปรับลดพลังงานได้ตามความต้องการของโครงข่ายไฟฟ้า",
-   "summary_th": "NVIDIA นำเสนอแนวคิดการจัดการพลังงานในศูนย์ข้อมูลยุคใหม่ให้ทำงานยืดหยุ่นเหมือนสวิตช์หรี่ไฟ เพื่อช่วยลดภาระของโครงข่ายไฟฟ้าในช่วงเวลาที่มีความต้องการใช้พลังงานสูง",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "NVIDIA"
    ],
    "importance": 3,
    "ai": true,

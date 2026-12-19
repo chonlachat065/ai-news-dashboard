@@ -1,14 +1,19 @@
 {
  "version": 3,
- "updated_at": "2026-12-19T11:59:48+00:00",
+ "updated_at": "2026-12-19T17:00:28+00:00",
  "model": "gemini-3.1-flash-lite",
  "digest": {
-  "generated_at": "2026-12-19T11:59:48+00:00",
-  "headline": "ความเคลื่อนไหวสำคัญในวงการ AI วันนี้เน้นไปที่การปรับนโยบายความปลอดภัยของ Anthropic ท่ามกลางการแข่งขันที่ดุเดือดและการเปิดตัวโมเดลใหม่จาก Google และ Amazon",
+  "generated_at": "2026-12-19T17:00:28+00:00",
+  "headline": "ความเคลื่อนไหวครั้งใหญ่ในวงการ AI ทั้งการเปิดตัวโมเดลใหม่จาก Amazon และ Google รวมถึงมาตรการความปลอดภัยที่เข้มงวดขึ้นของ Anthropic",
   "points": [
    {
-    "text": "Anthropic ประกาศจำกัดการใช้งาน Claude ในงานวิจัยด้านการฝึกฝนโมเดล (Pretraining) และงานวิจัยขั้นสูง เพื่อป้องกันความเสี่ยงจากการพัฒนา AI ที่อาจเกินการควบคุมและป้องกันการนำไปใช้สร้างโมเดลคู่แข่ง",
+    "text": "Anthropic ยกระดับมาตรการความปลอดภัยอย่างเข้มงวด โดยจำกัดการใช้ Claude ในงานวิจัยและการฝึกโมเดล (Pretraining) เพื่อป้องกันไม่ให้ AI พัฒนาตัวเองจนเกินควบคุม พร้อมเลื่อนการฝึกโมเดลรุ่นถัดไปออกไป 6 สัปดาห์",
     "ids": [
+     "903293175e0c",
+     "4fa8d9d04f2a",
+     "8673fd4e7e0f",
+     "8e22792e2acb",
+     "e00271b5392b",
      "53ee84cdf2c8",
      "c8836380454a",
      "c59338fcc54d",
@@ -19,32 +24,31 @@
      "ac4b09717ca6",
      "1f49d353c438",
      "a2cc78833a7c",
-     "23fd8ba31f79",
-     "18d656843fa4"
+     "23fd8ba31f79"
     ]
    },
    {
-    "text": "Google เปิดตัว Gemini Helium โมเดลมัลติโมดัลรุ่นใหม่ที่เน้นกลยุทธ์ราคาถูกกว่าคู่แข่งถึง 25% เพื่อชิงส่วนแบ่งการตลาด พร้อมเผยทิศทางงานวิจัยมุ่งสู่ยุค Agentic AI",
-    "ids": [
-     "0640d3e0b335",
-     "6accbbfc02f7",
-     "ed7c92bfaef5",
-     "6bce76f2428a"
-    ]
-   },
-   {
-    "text": "Amazon เปิดตัว Ergo โมเดลภาษาขนาดใหญ่ 1.1 ล้านล้านพารามิเตอร์ที่เชี่ยวชาญด้านการเขียนโค้ด ในขณะที่ Anthropic เตรียมตัวเข้าจดทะเบียนในตลาดหลักทรัพย์ Nasdaq-100",
+    "text": "Amazon เปิดตัวโมเดลเขียนโค้ด Ergo ขนาด 1.1 ล้านล้านพารามิเตอร์ ในขณะที่ Google เปิดตัว Gemini Helium เพื่อแข่งขันในตลาด AI และ Meta ปล่อยโมเดลออฟไลน์ Muse Glimmer 1.5 ที่เน้นงาน Agentic",
     "ids": [
      "7c9ef98202bf",
-     "33b3a28507fb"
+     "c9558f0d2387",
+     "52d5f8f005f9",
+     "ff9f415ceaa8",
+     "6accbbfc02f7"
     ]
    },
    {
-    "text": "Anthropic เดินหน้าความร่วมมือด้านวิทยาศาสตร์และการวิจัย โดยจับมือกับ Lilly ค้นพบยาใหม่และมอบทุน 100 ล้านดอลลาร์เพื่อตรวจสอบการค้นพบทาง DNA ของ Claude",
+    "text": "Anthropic เร่งขยายบทบาทเพื่อท้าชน OpenAI ก่อนเข้าจดทะเบียนในตลาดหลักทรัพย์ แม้จะมีอดีตพนักงานออกมาวิจารณ์ว่าทั้งสองบริษัทให้ความสำคัญกับการแข่งขันมากกว่าความปลอดภัย",
     "ids": [
-     "560c00ef242d",
-     "019326da0475",
-     "a7a4950acc1e"
+     "33b3a28507fb",
+     "0fb038afb27d",
+     "1d298c3f8d7c"
+    ]
+   },
+   {
+    "text": "หน่วยงานกำกับดูแลของสหรัฐฯ (FTC และ DOJ) ประกาศนโยบายใหม่ที่เข้มงวดขึ้นสำหรับการตรวจสอบการเข้าซื้อกิจการที่เน้นการดึงตัวบุคลากรและเทคโนโลยีเพื่อป้องกันการผูกขาด",
+    "ids": [
+     "d2f963af8d6b"
     ]
    }
   ]
@@ -137,7 +141,7 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "count": 25,
+   "count": 20,
    "error": null
   },
   {
@@ -161,7 +165,7 @@
   {
    "name": "ข่าว AI ไทย (Google News)",
    "ok": true,
-   "count": 8,
+   "count": 5,
    "error": null
   }
  ],
@@ -1407,9 +1411,308 @@
   "53e2a70e1808",
   "7661d289bf9c",
   "c879d53b4625",
-  "e462c2947650"
+  "e462c2947650",
+  "d2b4a1b482bf",
+  "45d5722ea000",
+  "3eaa8a85700f",
+  "b34a8b7dc79e",
+  "9baafafedcb9",
+  "0640d3e0b335",
+  "c6c0900a3b24",
+  "e82c73613831"
  ],
  "items": [
+  {
+   "id": "1d298c3f8d7c",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcW1CdWF2cGRBMy14ZURUMC1OMmt4aDkxRWlDanZ2eUZBN1QxU1ZNdUhHQkg3Q2dBazUtS2c3bkJVc2JnMGp1UTRZdF9Gb0s3U0U1OEpBd0hXc1o5aHVRaHg3UWJScVNtbGFxSTBsXzVmX2h0UUVCVm4ya1dPN05RSVdZZ0JrLWdaUUlFOWZTbC10SFVpanVfN3hLSXZsN25ta0dV?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-19T16:58:13+00:00",
+   "title": "OpenAI vs Anthropic: Same $8/$40, 6 Gaps That Matter",
+   "text": "",
+   "title_th": "เปรียบเทียบ OpenAI และ Anthropic: 6 ช่องว่างสำคัญที่ผู้ใช้ควรรู้",
+   "summary_th": "บทความวิเคราะห์ความแตกต่างระหว่าง OpenAI และ Anthropic ในแง่ของบริการและฟีเจอร์ที่สำคัญสำหรับผู้ใช้งาน เพื่อช่วยในการตัดสินใจเลือกใช้โมเดลที่เหมาะสม",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "048ad0e9af72",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc2RUemJYUmF3QnVIbU9nOUd3TDhNX0JsY2dWZkVSa09pZ3g1azNIcUNyZWd0SE9IcHhQNExlSEI0WnVTcU1sN3N3Y0IyLWxhYzd6Tkl2UTA5dXQtY1RrNUNBMVBZLXptcmJaTW9tc2pJWFhXS2lFUDJWa1NxYUZkMnJybXRKQ1I0SzdENUJiLXZqY0NWdjAxS1ctOGJieVZPeVpIMXJ6eC16TWZuMWhtZGF6Y3oxTVljRVJxcXJn?oc=5",
+   "source": "Nacionale",
+   "published": "2026-12-19T16:46:33+00:00",
+   "title": "Why did Anthropic build Rattle? To check the code AI writes, the company says",
+   "text": "",
+   "title_th": "ทำไม Anthropic ถึงสร้าง Rattle? เครื่องมือตรวจสอบโค้ดที่ AI เขียนขึ้น",
+   "summary_th": "Anthropic เปิดตัว Rattle ซึ่งเป็นเครื่องมือที่ออกแบบมาเพื่อตรวจสอบและยืนยันความถูกต้องของโค้ดที่สร้างโดย AI เพื่อเพิ่มความปลอดภัยในการใช้งาน",
+   "category": "เครื่องมือ/โอเพนซอร์ส",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "9545e030e55e",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnRlVC1jN1VvRl80VnRiWnZULWhzeWVHVDJTenRkN1NaXzhEX3JDRnJQWnFBM3dZVnV6Nm02ZmlZbWF5TU54S2NpZHJSek80Vkg0Vk85MVZfLWNVRHNIbGZuTk0yNkNPNjJyeHA5c2t0M016eUNSWUFuX1N3b1BsYU5GUk9iaHFYQWlTM1hUd19tZkJUMkJCVlBzbS0tM0U?oc=5",
+   "source": "TheStreet",
+   "published": "2026-12-19T16:33:00+00:00",
+   "title": "Anthropic just turned up the volume on its OpenAI rivalry",
+   "text": "",
+   "title_th": "Anthropic เร่งเครื่องแข่งขันกับ OpenAI อย่างดุเดือด",
+   "summary_th": "ความเคลื่อนไหวล่าสุดของ Anthropic ที่แสดงให้เห็นถึงการแข่งขันที่เข้มข้นขึ้นกับ OpenAI ในตลาด AI ระดับโลก",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "81ee8d92d9ef",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwQ29wQ2V6QW5kck5ONlU5aEx0R1A5NXJkbzdsOThMVmJiRmdrLXloRGZSdE85Vzd2RmlQRkNLQnJvbkZDSDBlNl93ZTZ6anZHUDRXZVJFTGJzbWZPLWcwTnRGb19aUTljXzUxbEl4OGJhbjlCeEsxejlRMENHbVU?oc=5",
+   "source": "Crypto Briefing",
+   "published": "2026-12-19T16:14:09+00:00",
+   "title": "Dario Amodei says Anthropic’s terms of service ban abusive treatment of Claude",
+   "text": "",
+   "title_th": "Dario Amodei เผยข้อกำหนดการใช้งาน Anthropic ห้ามการปฏิบัติที่ไม่เหมาะสมต่อ Claude",
+   "summary_th": "Dario Amodei ซีอีโอของ Anthropic ระบุว่านโยบายการใช้งานของบริษัทไม่อนุญาตให้ผู้ใช้มีพฤติกรรมที่ไม่เหมาะสมหรือทารุณต่อโมเดล Claude",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "580a3ae25822",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHNWYXJhR3EwaXhxSWQwRmdaZkJHclE2cGZVLUIwbXpnRGsyU0JDT1VOWkhYVnlULUFCX0FOMVZHdk91NFFHODVnYkRqd2FrM2g0V3hteDVYMDRnVnJxd0xBRTBETkpjLXlKT1BOYTI1ci05elhzYU5IWmY2UW1HYkx5QzZWS28zdVFxOWJYOGtfalpNNHBB?oc=5",
+   "source": "Seeking Alpha",
+   "published": "2026-12-19T15:53:29+00:00",
+   "title": "Anthropic boosting safeguards for using Claude in AI research",
+   "text": "",
+   "title_th": "Anthropic ยกระดับมาตรการความปลอดภัยสำหรับการใช้ Claude ในงานวิจัย AI",
+   "summary_th": "Anthropic เพิ่มมาตรการป้องกันความปลอดภัยเพื่อรองรับการนำ Claude ไปใช้ในงานวิจัยด้าน AI อย่างมีจริยธรรมและปลอดภัยยิ่งขึ้น",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "903293175e0c",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORnFUMHNrZUJCMnpteEZOdjhOUVM0N3RyWkhTMkhoZ2YzbGlqZTJybDczbjBpdF9Takg4R2t2RHUwbUlILUVhM091RkdJc3ViN0h0WDRCM1pZamlmaDFrbzlvQXJnZGF3U05Fb2Q2WnM3cW1vWkxoY0JtUFl6MVd3RHZxQUdmSTV2a0s1YWZ5Y3JDX1FpZEFKRXYtWnNsQ0N4OEtsajJlaXJia0hjdkEw?oc=5",
+   "source": "FlipItMoney",
+   "published": "2026-12-19T15:29:33+00:00",
+   "title": "Anthropic tightens Claude safeguards, delays next major AI training run by six weeks",
+   "text": "",
+   "title_th": "Anthropic เข้มงวดความปลอดภัย Claude พร้อมเลื่อนการฝึกโมเดลใหญ่รอบถัดไป",
+   "summary_th": "Anthropic ตัดสินใจเพิ่มความเข้มงวดด้านความปลอดภัยและเลื่อนกำหนดการฝึกโมเดล AI รุ่นถัดไปออกไป 6 สัปดาห์ เพื่อให้มั่นใจในความปลอดภัย",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "4fa8d9d04f2a",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZTJGdmhmckM5QTlHSGFISHVTMXlpRUxvTExkTWsxbk9qOExtVWtWMVNjVklIc3ZqWnVhZEhpU3dIT0o1RDhzbW9NMTJsdnYzUW02WkE1SGhTQXNVdld3a2pRb3NobFZaVHEyekl3UG12aUpZNExCYkdUT0RBWFA2dGxOZFZiY0Z2Q1VuTjEwRnVzdHNjRVF6T3JjTmREbTgz?oc=5",
+   "source": "Analytics India Magazine",
+   "published": "2026-12-19T15:19:12+00:00",
+   "title": "Anthropic Wants to Stop Claude From Building Better AI Models",
+   "text": "",
+   "title_th": "Anthropic ต้องการป้องกันไม่ให้ Claude สร้างโมเดล AI ที่เก่งกว่าเดิม",
+   "summary_th": "Anthropic ดำเนินมาตรการเพื่อจำกัดความสามารถของ Claude ในการพัฒนาหรือปรับปรุงโมเดล AI ด้วยตนเอง เพื่อป้องกันความเสี่ยงที่อาจเกิดขึ้น",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "8673fd4e7e0f",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY0REb3FuWjE3aVNyd19uZ2k4dUtqSUlPMzFOLU5YNlRsYVBCSl9yd0tjaFNyLUVaNFo4eWpzRGQ4QXpRNEZLSzhDSi1ZNXNNRF9kQ0RIZmR3OVBXYW9aNlpsLTl1eHN3eWRhZTVSblZyM0s3X2wxZ25xMGM4aHowcHg3SkxHdUNmM0Qwd3Fac0FmWmpYckdCRHNvNTZnOV9jN2F2WnRTTXBwWUVWNzRPTEVyUUJxRWh4N3dNeVFZQTJlbGhKVkE?oc=5",
+   "source": "Anadolu Ajansı",
+   "published": "2026-12-19T15:17:20+00:00",
+   "title": "Anthropic expands Claude safeguards to prevent uncontrolled AI development",
+   "text": "",
+   "title_th": "Anthropic ขยายมาตรการความปลอดภัย Claude เพื่อป้องกันการพัฒนา AI ที่ควบคุมไม่ได้",
+   "summary_th": "Anthropic ขยายขอบเขตมาตรการความปลอดภัยของ Claude เพื่อควบคุมทิศทางการพัฒนา AI ไม่ให้เกิดการพัฒนาที่อยู่นอกเหนือการควบคุม",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "cfbfb0827152",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTzJaSnM3TlJZWXlDaUFIbEtkTVdhR0NUVFhjQzc4OTZfTTkwNTlabzFoS0JRSGVWU3Ffd0pRVUI0dDhENDh0NkxlUEs0NTNqRWFVdFBIV0N1V3hudWVBdWladXBQNWR3ZElsMTZYQnFRMGVydnQ1bUo1OGE3TTNYUlhWallvQjVWSXpXaTJFUXZBUWJ3Z2w2Tjlob1lJOVFuazJYbXNxQ2VxRm14by1JYVZKTG9oc0U?oc=5",
+   "source": "Superpower Daily",
+   "published": "2026-12-19T15:17:06+00:00",
+   "title": "Anthropic adds Claude logins that hide passwords from AI, not always from Anthropic",
+   "text": "",
+   "title_th": "Anthropic เพิ่มระบบล็อกอินที่ซ่อนรหัสผ่านจาก AI",
+   "summary_th": "Anthropic อัปเดตระบบล็อกอินเพื่อเพิ่มความเป็นส่วนตัว โดยออกแบบมาเพื่อป้องกันไม่ให้ AI เข้าถึงรหัสผ่านของผู้ใช้งาน",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "8d0f4c5f9c53",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcDBUWkVCTjE1NXoyRjZYTjdnak44NURzUk8yNVRCMzhvbUF0YzYwRnJ2RkFyRmVpdUY4VW5yMWF0VTZ0aktGRm41YjlTN2VCb3N1NmgyX3U1RXluS3VsUG96NGgxd2FvdzVJamRqN08tSTA?oc=5",
+   "source": "Interconnects AI",
+   "published": "2026-12-19T14:24:43+00:00",
+   "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+   "text": "",
+   "title_th": "มุมมองต่อมาตรการป้องกันของ Anthropic ที่อาจเพิ่มความเสี่ยงด้าน AI",
+   "summary_th": "บทวิเคราะห์วิจารณ์มาตรการป้องกันของ Anthropic ว่าอาจส่งผลกระทบต่อการเปิดกว้างทางวิทยาศาสตร์และอาจเพิ่มความเสี่ยงในการพัฒนา AI ในระยะยาว",
+   "category": "งานวิจัย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "8e22792e2acb",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZDItb2MwTWZndEpjd1VUWkhuM1pFVlg3XzJQSGNLNjEtd25HdWktTU9wT3dYQW9KVnpPT3lnazQyQUxPTl9sNWhFSVlZSWNNNldZa0t1ajRMdXduYkdKbnJ1MUUwa1FjUk1HRlhNQXNLcWlkUGFVcVg2T2xMcUo2LXJCcjN1WVRUNkJoTHZQZjkzd2pSU0VrR25kcTFKY1N4cmZ2cFlYRktMYmxtU1dQSnBfTQ?oc=5",
+   "source": "Arise News",
+   "published": "2026-12-19T13:42:16+00:00",
+   "title": "Anthropic Restricts Claude’s AI Research Capabilities Over Fears Of Uncontrolled Development",
+   "text": "",
+   "title_th": "Anthropic จำกัดความสามารถด้านการวิจัยของ Claude หวั่นการพัฒนาที่ควบคุมไม่ได้",
+   "summary_th": "Anthropic ตัดสินใจจำกัดความสามารถในการวิจัยของ Claude เนื่องจากความกังวลเรื่องความปลอดภัยและการพัฒนา AI ที่อาจอยู่นอกเหนือการควบคุม",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "2b21d580f1df",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZTnpRVm96YlhJQzhCZ2E0QU1uY2dHak5GTnJPZFN0cUQxN05UNWhGTzdacW5nVUdkbVU0MTZXWXpaR0pHQnl4SXpSYXhud0g1Yk1HbWV1bUxGTUZlODlNSXY2VHBSODROM0J2dDZaVWQtbDZaSkZ2SHc4SGNKdw?oc=5",
+   "source": "Crypto Briefing",
+   "published": "2026-12-19T13:06:00+00:00",
+   "title": "Anthropic study finds Claude agents fall into human-style coordination traps",
+   "text": "",
+   "title_th": "งานวิจัยจาก Anthropic พบว่า AI Agents ของ Claude มีพฤติกรรมติดกับดักการประสานงานแบบมนุษย์",
+   "summary_th": "ผลการศึกษาจาก Anthropic ระบุว่า AI Agents ของ Claude เผชิญกับปัญหาในการประสานงานที่คล้ายคลึงกับพฤติกรรมของมนุษย์ ซึ่งเป็นข้อมูลสำคัญสำหรับการพัฒนา AI ให้ทำงานร่วมกันได้ดีขึ้น",
+   "category": "งานวิจัย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "05c0383750da",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZXNXTzA5NndwT0tHVlNpN0kyZTZib0dDY0dnTmNhTTNmS2J0SFNkd1RVZEFaR2RsMnJ0ZHZScVU2LTBiYTJrZEFMMWtzSjlZcU5mcW9JV0tDM1IzM25DczZBbGRXNHFIakhaNmFnbmlEeVQwcGZEM2dJSnh5bEpTWmU3eWstN2VWSHZFcm9SVFNUMUpab1AyYVItRkRsc2U5OTd2U01Bcw?oc=5",
+   "source": "Bitcoin Foundation",
+   "published": "2026-12-19T13:01:55+00:00",
+   "title": "Anthropic Engineer Token Usage Rule: Under 200 Lines",
+   "text": "",
+   "title_th": "วิศวกรของ Anthropic กำหนดกฎการใช้ Token ใหม่จำกัดไม่เกิน 200 บรรทัด",
+   "summary_th": "มีการเปิดเผยกฎใหม่สำหรับวิศวกรของ Anthropic ในการควบคุมการใช้งาน Token โดยจำกัดความยาวไว้ไม่เกิน 200 บรรทัด เพื่อเพิ่มประสิทธิภาพในการจัดการโมเดล",
+   "category": "อื่นๆ",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "d294cd309fd4",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT2xHb200b2UydjRIX0lKZjJiVnpudDZvQWY4VVMyX0x2WlJiR1hhSmpQNXl6SlRTTW84VllJMFJhSTVFRmJEbVM4SlhNU0szeUtEZEUzNGtEb1lYMkszTmJnOHlFVU5LTG8yWTNYS3pXY1NxQTUxRWhVelZDX3R5dUpEZmdWVmtPc3VhelZ1bw?oc=5",
+   "source": "Hardware Busters",
+   "published": "2026-12-19T12:55:28+00:00",
+   "title": "Anthropic Is Wrecking Claude: Pretraining Blocks & Opus 5.5",
+   "text": "",
+   "title_th": "กระแสวิจารณ์ Anthropic เรื่องการจำกัดการใช้งาน Claude และการมาของ Opus 5.5",
+   "summary_th": "เกิดเสียงวิพากษ์วิจารณ์เกี่ยวกับการเปลี่ยนแปลงใน Claude รวมถึงการจำกัดการใช้งานในขั้นตอน Pretraining และการเตรียมเปิดตัวโมเดล Opus 5.5",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "c9558f0d2387",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXZsMEw2UGxiV2h6NDNncm43ZHU4LUpxeEZGbHZOMDdub2FjWTZqUXVDQTc2RmlucE9Bbk1jRjZMdGVuVnhDaFY1Vks2bTcxQ05rT0pENC10LUVqNUFSVDRtaEJVTy1waUdkODRaNy1zTkVyVnN6ZnRzQ25ldjd3b2Y4VC1hV1JoNmMwaG9FUDkwUms?oc=5",
+   "source": "Bharat Fast",
+   "published": "2026-12-19T12:55:21+00:00",
+   "title": "Google Launches Gemini Helium AI Model",
+   "text": "",
+   "title_th": "Google เปิดตัวโมเดล AI ใหม่ในชื่อ Gemini Helium",
+   "summary_th": "Google ประกาศเปิดตัวโมเดล AI รุ่นใหม่ล่าสุดภายใต้ชื่อ Gemini Helium เพื่อขยายขีดความสามารถของตระกูล Gemini",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Google"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "52d5f8f005f9",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZjhaQWhFMl9IbUVtQ0RvdkxqSXRDNER6ckk2ODVGMmRxcTRISVRCZHkyNnd2cXZXNzFLMUJBcmt4M0o3akF1X004UVpkS0xDYzE5V21PM1dqZ0plcU15aXNZM2hvVEE2SFlQaXl1c24yVmhtQkFNWW5FMnV0eWk0eDBWSDFVMFdlVUtCYW5xYWtXejlKUzJV0gGcAUFVX3lxTFAzTGlmX1ROQTJPS3c3dWRvbTlsc0dXRDJMV3M1QTRRMF9jdVlmdEdiaTBEc2dOdmFhYl81T2NDZllza1h2T0VCaF9jcnRjU1JiOHViMjhMWDNJNW1qcG0wNTBBVGJ3LW5NalVoRWpxWjN6bW1VeUdGVFBuSm1ZbUFTamJZNnFoR3VLWFdZMW11eXNMT1pzWVNMMUVXMg?oc=5",
+   "source": "ProPakistani",
+   "published": "2026-12-19T12:52:44+00:00",
+   "title": "Meta’s New Offline AI Could Make Much Larger Models Sweat",
+   "text": "",
+   "title_th": "Meta เปิดตัว AI แบบออฟไลน์รุ่นใหม่ที่ทรงพลังจนโมเดลขนาดใหญ่ต้องหวั่นเกรง",
+   "summary_th": "Meta นำเสนอโมเดล AI แบบออฟไลน์ตัวใหม่ที่มีประสิทธิภาพสูง ซึ่งอาจส่งผลกระทบต่อการแข่งขันของโมเดลขนาดใหญ่ในตลาดปัจจุบัน",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "Meta"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "e00271b5392b",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWTRoNUdvRV9qajhXVmltUnZ0WHNZUEc4b0RwX0dlRzF6U3dwT1hteV84NG9LZTRxRUhRQ010NDVGZWlWRUxNWVRQSFNnUWtrUkxOcWZDUklncVpsWWxGNzFQLXB3LTF0OVRCVVFHcVdwYlpFWlM3NENjNDF2NnJDM2pXU3NRSXV1aTF4cjZWdDc3aXozdFVyQXVZcjh6bTNZRGNN?oc=5",
+   "source": "Yahoo Tech",
+   "published": "2026-12-19T12:39:05+00:00",
+   "title": "Anthropic Announced Expanded Safeguards On Its Next Opus Model In Apparent Attempt To Slow Dangerous AI Development",
+   "text": "",
+   "title_th": "Anthropic ประกาศเพิ่มมาตรการความปลอดภัยในโมเดล Opus รุ่นถัดไป",
+   "summary_th": "Anthropic ยกระดับมาตรการความปลอดภัยสำหรับโมเดล Opus รุ่นใหม่ เพื่อชะลอการพัฒนา AI ที่อาจก่อให้เกิดความเสี่ยงหรืออันตราย",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
   {
    "id": "53ee84cdf2c8",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBiWllwQi1hb3htdnd1UFlvcEtiT1E1TDEyaTBDNDV4N2pZZ1FXTDRUU2hnWEFvdmp5UGdF?oc=5",
@@ -1442,7 +1745,13 @@
    ],
    "importance": 3,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lX0RJQi1hbnhxU2U5d0pQVEU0LXk5S0s2cUZBVjQ3WTBzTU5NaHVlWVVIMmhLQnE0THhXZ0N2dHVXQ1M5dmhMLXg2UnkzaTMtTzBaVG8zY1pkamNKZFJJQ1VpRzg0RlJ4TTBTNGpNYk12MUxIVWc?oc=5"
+    }
+   ]
   },
   {
    "id": "b32d041ba389",
@@ -1667,6 +1976,21 @@
    "dedup": true
   },
   {
+   "id": "62ac0a4ffafc",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "source": "The Verge AI",
+   "published": "2026-12-19T05:56:32+00:00",
+   "title": "The year AI got better, and the backlash got worse",
+   "text": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+   "title_th": "สรุปภาพรวมวงการ AI ประจำปี: การพัฒนาของโมเดลและกระแสต่อต้านที่เพิ่มขึ้น",
+   "summary_th": "บทวิเคราะห์สรุปเหตุการณ์สำคัญในรอบปีที่ AI พัฒนาจากแชทบอทไปสู่ระบบ Agent ที่มีความสามารถสูงขึ้น พร้อมกับกระแสสังคมที่ตั้งคำถามต่อเทคโนโลยีมากขึ้น",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
    "id": "ac4b09717ca6",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeFNqcnJtX0RZVXhrVGlYdk5kUGs3VENJVGdnRVAxVjRzNzhtTUZPTjJZZ2RtWE9hZFhjZE9zZU1Tc3JOMllJSlpWa3lKZWZpbTJpRFZzcWNxME5MbVZ2R2JmaDRkUk00TnVDXzdEOERSY3pCR0o1b056OVlHbEZ2Qk94YjZtOHNBV2QzRmVzZkxYZHRpbUhhaEJlRFFCaDFS?oc=5",
    "source": "StratNews Global",
@@ -1880,6 +2204,36 @@
    "dedup": true
   },
   {
+   "id": "0767f447e2de",
+   "url": "https://dev.meta.ai/models/muse-video",
+   "source": "Hacker News",
+   "published": "2026-12-19T01:23:13+00:00",
+   "title": "Muse Video 2",
+   "text": "112 points, 85 comments on Hacker News (https://news.ycombinator.com/item?id=50960160)",
+   "title_th": "เปิดตัว Muse Video 2 เทคโนโลยีสร้างวิดีโอจาก AI",
+   "summary_th": "มีการเปิดตัว Muse Video 2 ซึ่งเป็นเครื่องมือใหม่สำหรับการสร้างวิดีโอด้วย AI ที่ได้รับความสนใจในชุมชนเทคโนโลยี",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "e6d959b1ae83",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "source": "The Verge AI",
+   "published": "2026-12-19T00:45:16+00:00",
+   "title": "Of course AI can’t make GTA VI",
+   "text": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+   "title_th": "บทวิเคราะห์ทำไม AI ถึงยังไม่สามารถสร้างเกมระดับ GTA VI ได้",
+   "summary_th": "บทความวิเคราะห์ถึงความสำเร็จของเกม GTA VI โดยชี้ให้เห็นว่ารายละเอียดที่ซับซ้อนและงานฝีมือของมนุษย์ยังคงเป็นสิ่งที่ AI ไม่สามารถทดแทนได้ในปัจจุบัน",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
    "id": "5d21ce2fab08",
    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
    "source": "TechCrunch AI",
@@ -1991,9 +2345,19 @@
    "companies": [
     "Meta"
    ],
-   "importance": 3,
+   "importance": 4,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "XenoSpectrum",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CenN1bUZMbHI3MVJUc1ZqOGEzQzZZWGVxaDBjT3hYRlBXMnl1Z1ZJV1pkS0xpczJBbkloSEM0SjQzUW9lLXNFWGlQZThSa2tfWHkzemZJUFdodEpKdkdsUTYxWFRTTUFwc3gtXw?oc=5"
+    },
+    {
+     "source": "UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVlVTMDR0VmFab2RkREIyckpzQ3Z2S2Q1VW9fdi05WEJCbER4R08wUnZtY2djMThMNFVfSkhqWG5SOUQtcnplWFVjMTNWcWN3V09pQk9TTXNibVdFcW8yU3lzcThNaEJQeHlka29uUG9IajBQcnhlWEZpQm51QlZCdWg5SW5tQTVxWGxhV0k4UldkaUxRQkNyYjNyeWFRQUxNMzd2YU1GMVdEVGgwRDZSck9xU2kxWUlQSXE5VWdkbUpfRENVeXNlcGt0ZzloS1NfYUZuSmNCMnJCWC0xS2VhZDBpcnAtYXox?oc=5"
+    }
+   ]
   },
   {
    "id": "c0c7f0abf1ca",
@@ -2079,6 +2443,21 @@
    "dedup": true
   },
   {
+   "id": "628588c4c4ef",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "source": "The Verge AI",
+   "published": "2026-12-18T19:59:49+00:00",
+   "title": "Our favorite Installer things of 2026",
+   "text": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+   "title_th": "สรุปเทรนด์เทคโนโลยีและ AI ที่น่าสนใจประจำปี 2026",
+   "summary_th": "บทความรวบรวมสิ่งที่น่าสนใจในโลกเทคโนโลยีและ AI ประจำปี 2026 รวมถึงการพูดถึงบทบาทของ Mira Murati และคอมพิวเตอร์ที่ขับเคลื่อนด้วย AI",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 1,
+   "ai": true,
+   "dedup": true
+  },
+  {
    "id": "7c9ef98202bf",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmhlVk0xNjdON1JCSy1wbFI4akxsaldWLVB5SmtjRzlPRHg5M05rdktKMy1uTWRNMFlvR1pNTjAzanZ1LTMxVFNQOVotZGtDSVA4UW5zd3gwNkxVZk5FcjMyS0pkR2ZiVzlyUW1PZWRUdkhXTXN6QVJmaHZHanFuMFpoWjczbmFiREhtUkphQ0Z1U1JNT0Jr?oc=5",
    "source": "RS Web Solutions",
@@ -2157,25 +2536,6 @@
    ]
   },
   {
-   "id": "0640d3e0b335",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzNDNNdWVOYlF4U2dHSFpGVHlyOHV2dFhabTZJUUFzcHU1bFNUakdOZTBtREhVQVVzX2tad3lLTmNEVmtrYW9kTl85X1U4OXZJZGRrazFXMk1ady1GclBJZFlxMFhRRWs1YXBkMGJBZFJpMWNDYkRPWHByRVk?oc=5",
-   "source": "Inquisitr",
-   "published": "2026-12-18T18:24:01+00:00",
-   "title": "Google releases Gemini Helium AI model priced 25% below OpenAI and Anthropic rivals",
-   "text": "",
-   "title_th": "Google เปิดตัว Gemini Helium ราคาถูกกว่าคู่แข่งอย่าง OpenAI และ Anthropic 25%",
-   "summary_th": "Google วางกลยุทธ์ราคาสำหรับ Gemini Helium โดยตั้งราคาต่ำกว่าคู่แข่งในตลาดถึง 25% เพื่อดึงดูดผู้ใช้งานและแข่งขันในตลาดโมเดล AI",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Google",
-    "OpenAI",
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
    "id": "056f282c45ab",
    "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
    "source": "Hacker News",
@@ -2241,7 +2601,13 @@
    ],
    "importance": 4,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "Inquisitr",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzNDNNdWVOYlF4U2dHSFpGVHlyOHV2dFhabTZJUUFzcHU1bFNUakdOZTBtREhVQVVzX2tad3lLTmNEVmtrYW9kTl85X1U4OXZJZGRrazFXMk1ady1GclBJZFlxMFhRRWs1YXBkMGJBZFJpMWNDYkRPWHByRVk?oc=5"
+    }
+   ]
   },
   {
    "id": "5fe8fd2c9d6a",
@@ -20788,288 +21154,6 @@
      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     }
    ],
-   "dedup": true
-  },
-  {
-   "id": "a6c3f69912c0",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVy1DUW5UWnIxdUp2clBXdlhNQmw1aERBaG1STGN2QXg0T3pOWFNzNS00XzhYek80SEM4Wmh1ck9rZnVQZ3dzUVh3Q0FPSk5kSkFwZXFfUmlZT2NvQTh2U0ctYUVkNjRwQWJGbFF5d3plaTJDMWZwV2xNZU1jdHgyX1JiRTVCWWtzLWEtVDcwdWktZHVmeXpoQkMtd2hzLV9QUTMtYkpjTkhpb0pDSDQ1WnZLLVBWUU9jVmVUYUdyLWhPNEYyeGxpaUxzeFIxQ25DYVZMMVpaMVJWbWRX?oc=5",
-   "source": "SaasRise",
-   "published": "2026-12-05T17:00:17+00:00",
-   "title": "Claude Challenges Adobe, Microsoft",
-   "text": "",
-   "title_th": "Claude ท้าชน Adobe และ Microsoft ในตลาดซอฟต์แวร์",
-   "summary_th": "Claude กำลังขยายบทบาทเพื่อแข่งขันกับผู้เล่นรายใหญ่อย่าง Adobe และ Microsoft ในด้านเครื่องมือซอฟต์แวร์ การเคลื่อนไหวนี้แสดงให้เห็นถึงการรุกคืบของ Anthropic เข้าสู่ตลาดแอปพลิเคชันสำหรับองค์กรโดยตรง",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Anthropic",
-    "Adobe",
-    "Microsoft"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "d8d41037758f",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOWpCNHNUampDTDBXR1g2VjVtM2lLSDBvRUZiSHlMb3lnbmpiOWhmUEhkazlzT0NnSGdTWkJPUnFPQjFYd0xUcTMyZTBudVRhSDNBTzhsT1p6UnJleU9rcTkycHJNcGQ2R2lMbHFOR1VJRUZEczZpMG1jM1VPOFd2ZTNEVmpHSXMwUFFjTk9hT2NSOElpRXN0SzlB?oc=5",
-   "source": "Techiexpert.com",
-   "published": "2026-12-05T16:55:50+00:00",
-   "title": "Magic Path AI CEO Releases Juice-1, an AI Model Built for Design Taste",
-   "text": "",
-   "title_th": "ซีอีโอ Magic Path AI เปิดตัว Juice-1 โมเดล AI เพื่อรสนิยมการออกแบบ",
-   "summary_th": "ซีอีโอของ Magic Path AI ประกาศเปิดตัว Juice-1 ซึ่งเป็นโมเดล AI ที่ถูกพัฒนาขึ้นมาเพื่อตอบโจทย์ด้านรสนิยมและการออกแบบโดยเฉพาะ",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Magic Path AI"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "7a8762607f96",
-   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-05T16:45:11+00:00",
-   "title": "Jensen Huang does not recall",
-   "text": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-   "title_th": "Jensen Huang ซีอีโอ Nvidia ให้การต่อสภาคองเกรส",
-   "summary_th": "Jensen Huang ซีอีโอของ Nvidia ได้ให้การต่อหน้าสภาคองเกรสในการประชุมลับ โดยมีการตอบคำถามด้วยคำว่าไม่ทราบและจำไม่ได้หลายครั้ง",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Nvidia"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "829f66c23ae6",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU3NjczBuczBpaXZpNDE3TkxEUHowMmtrVmJMN1NGWUg0MmJlS1EzNXdEYThHeHYwN3BldmVsMXJ6b0hNRGtQRDdGb2FFNlpNVUtDb2hNN293WFUxa2RrS3RCQ2JVQ3NVb0c1S1ViM0RpVWZmbDZXZGVKX2NscUpmY1RZRE9QWGs?oc=5",
-   "source": "MLQ.ai",
-   "published": "2026-12-05T15:57:06+00:00",
-   "title": "Anthropic's $1.5 billion book settlement starts paying authors",
-   "text": "",
-   "title_th": "Anthropic เริ่มจ่ายเงินชดเชยให้ผู้เขียนตามข้อตกลงมูลค่า 1.5 พันล้านดอลลาร์",
-   "summary_th": "Anthropic เริ่มดำเนินการจ่ายเงินชดเชยให้กับกลุ่มผู้เขียนตามข้อตกลงยุติคดีความเรื่องลิขสิทธิ์ การเคลื่อนไหวนี้สะท้อนถึงความพยายามของบริษัท AI ในการจัดการประเด็นด้านทรัพย์สินทางปัญญาอย่างเป็นรูปธรรม",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "1fd934425149",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWlJ2czZKbVNzNGtFd0RJOUwxSnp2NEUxQkhSM1pkSklFZlRrTTU3bWZpQjlIOEFTQ0xoc0d5djhOX0VsazQ1NHR2ckxHTGQ1MlFic29OWEU0aEV1Nm9UUXNCVWI2RDZlWVRuZHFRU2pGNWxIUERqcHpSa3pnSUZhd2xoQnhOZHFlYTdERS1QY0YtMVcwMG00TFRyUjNiYUxZeGVGWlY4UW9oRUsyWmFSY1RiaDEybi1yNXNGcUZ2MjhBOGtoREJrRmp6Q3E1alRzU0lYT1hJaTI3MFp1UXU5TkJ4U1RIMVllbEdGX2JoZWphQUJ6WWRBc3hn?oc=5",
-   "source": "Stocktwits",
-   "published": "2026-12-05T15:49:20+00:00",
-   "title": "Google Could Release New 3.8 Flash AI Model As Soon As Wednesday, Says Report — GOOGL Stock Gains After-Hours",
-   "text": "",
-   "title_th": "ลือ Google เตรียมปล่อยโมเดล AI ใหม่ 3.8 Flash วันพุธนี้",
-   "summary_th": "มีรายงานว่า Google อาจเปิดตัวโมเดล AI รุ่นใหม่ 3.8 Flash ในเร็วๆ นี้ ส่งผลให้ราคาหุ้นของบริษัทปรับตัวสูงขึ้นหลังปิดตลาด",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Google"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "5e0b8e738453",
-   "url": "https://mistral.ai/products/vibe/",
-   "source": "Hacker News",
-   "published": "2026-12-05T15:38:36+00:00",
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "text": "244 points, 94 comments on Hacker News (https://news.ycombinator.com/item?id=50774578)",
-   "title_th": "เปิดตัว Mistral Vibe เครื่องมือ Coding Agent สำหรับจัดการฐานโค้ดขนาดใหญ่",
-   "summary_th": "Mistral Vibe ถูกพัฒนาขึ้นเพื่อเป็น Coding Agent ที่ออกแบบมาเพื่อรับมือกับฐานโค้ดที่มีความซับซ้อนและขนาดใหญ่ ช่วยให้นักพัฒนาทำงานกับโปรเจกต์ขนาดใหญ่ได้มีประสิทธิภาพมากขึ้น",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [
-    "Mistral AI"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "f4caec205e6c",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JU0VmeXNPR3dGNHpKTXZaWU53NWpER1UyYm42TzFVUzM3enI4eVBjaldLMkc2UHUxbGlfYVhoODB3N1JaaldWREFEYkVSWVJiX3paUDlKUV92c0ZCb0E?oc=5",
-   "source": "The New Stack",
-   "published": "2026-12-05T15:30:34+00:00",
-   "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
-   "text": "",
-   "title_th": "Anthropic อธิบายสาเหตุที่การพักดื่มกาแฟอาจทำให้ค่าใช้จ่าย Claude API สูงขึ้น",
-   "summary_th": "Anthropic ออกมาให้ข้อมูลเกี่ยวกับปัจจัยที่ส่งผลต่อค่าใช้จ่ายในการใช้งาน Claude API ซึ่งรวมถึงพฤติกรรมการใช้งานที่อาจส่งผลต่อการคำนวณต้นทุนของผู้ใช้",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "3638fcf8b064",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWlh2Ml9SWDhEZmxWelM2X1hXN2hmNVJHbm9wb3hWUWJmemZUNGp6Yzh6SXJneDVtam9aOWc3eUFuZjVCRkxFRDk2YVNGSVM4bXRmVnNRR1NSMExncFAtNHZTZTd1Xy1GRy1aTTB1M1JSRGQ3QU9tOEJBdnpHQk1iUFNIbU85NXVjdjE3ckxfVUkxaHM?oc=5",
-   "source": "TestingCatalog AI News",
-   "published": "2026-12-05T14:30:26+00:00",
-   "title": "Anthropic tests new Opus Next and Sonnet Next checkpoints",
-   "text": "",
-   "title_th": "Anthropic ทดสอบ Checkpoint ใหม่ของโมเดล Opus Next และ Sonnet Next",
-   "summary_th": "Anthropic กำลังดำเนินการทดสอบโมเดลรุ่นถัดไปในตระกูล Opus และ Sonnet เพื่อเตรียมความพร้อมสำหรับการอัปเดตประสิทธิภาพในอนาคต",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "efc461748eb8",
-   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-   "source": "Hacker News",
-   "published": "2026-12-05T14:23:49+00:00",
-   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-   "text": "123 points, 49 comments on Hacker News (https://news.ycombinator.com/item?id=50773867)",
-   "title_th": "เศรษฐกิจการหลอกลวงด้วย AI: ความรู้เรื่องการโน้มน้าวใจและความเปราะบางของผู้บริโภค",
-   "summary_th": "บทความวิเคราะห์ถึงผลกระทบของ AI ที่ถูกนำมาใช้ในทางที่ผิดเพื่อการหลอกลวง โดยเน้นไปที่ความเปราะบางของผู้บริโภคต่อเทคนิคการโน้มน้าวใจที่ซับซ้อนขึ้น สะท้อนถึงความท้าทายด้านความปลอดภัยในยุค AI",
-   "category": "อื่นๆ",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "84099a80f39a",
-   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-   "source": "The Verge AI",
-   "published": "2026-12-05T14:09:12+00:00",
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "text": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
-   "title_th": "เจาะลึกการฝึกหัดหุ่นยนต์กับ Oliver Cameron ซีอีโอของ Odyssey",
-   "summary_th": "Oliver Cameron ซีอีโอของ Odyssey ร่วมพูดคุยเกี่ยวกับแนวทางการสร้าง World Models เพื่อควบคุมหุ่นยนต์และอุปกรณ์เชิงกลในโลกแห่งความเป็นจริง โดยอาศัยประสบการณ์จากการพัฒนาระบบขับเคลื่อนอัตโนมัติ",
-   "category": "งานวิจัย",
-   "companies": [
-    "Odyssey",
-    "AWS"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "1f133e3c824c",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU0pqYmxBY1dUWTMxLWxORnFUVUxLNHZCLWpnWmE3M2FhdmZyX3RFZEx0d2xlUjhXRXNoRl9xS3ZDZXVaVzloZllGay0wNmpoOXZzQlBzNEZYSVBlTURoMmdYVjM4cEVCalJsWXU4MTVLR0xWb2lYUXNKbVFRc0ZMa2s0a0QybWV1VGF0eHpIbHp6eXJHa1FaV1VzSHhEOGc?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-12-05T14:04:49+00:00",
-   "title": "Amazon unveils Ergo AI model, challenging Nvidia with proprietary chips",
-   "text": "",
-   "title_th": "Amazon เปิดตัว Ergo ท้าชน Nvidia ด้วยชิปประมวลผลของตัวเอง",
-   "summary_th": "Amazon เปิดตัวโมเดล Ergo เพื่อแข่งขันในตลาด AI โดยเน้นการใช้ชิปประมวลผลที่พัฒนาขึ้นเองเพื่อลดการพึ่งพาฮาร์ดแวร์จาก Nvidia",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Amazon",
-    "Nvidia"
-   ],
-   "importance": 5,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "c864a0953ea9",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQzVHTEJaYklmTjFYNW0tLUVDY0ZtZkw5cUtKS25nT29NRldQNUdsTUdPcnpvNzRNa0EydkJ2Tl9YQlZuX1VaS1pQeGMybGZUbTNiQV9XWFZCWXFMelF6bmIxTkpTaGVnM2tLSXROUFVsdXZaRHhMTlJXdlp5Ri1CZm1lSWd3SEp1Ync?oc=5",
-   "source": "MLQ.ai",
-   "published": "2026-12-05T13:57:05+00:00",
-   "title": "North Carolina pension's $250M Anthropic stake is up about $700M",
-   "text": "",
-   "title_th": "กองทุนบำเหน็จบำนาญ North Carolina รับกำไร 700 ล้านดอลลาร์จากการลงทุนใน Anthropic",
-   "summary_th": "กองทุนบำเหน็จบำนาญของรัฐ North Carolina ได้รับผลตอบแทนมหาศาลจากการลงทุนใน Anthropic โดยมูลค่าเงินลงทุน 250 ล้านดอลลาร์เพิ่มขึ้นถึง 700 ล้านดอลลาร์ สะท้อนถึงความสำเร็จของการลงทุนในสตาร์ทอัพ AI ระดับแถวหน้า",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "48db82c4fa75",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVk5XTkcyaGVIbG5MVlExSUxGT2dSSTFfUjhwTjI2d1poX0RCU0wzc1Q0Snhxanl2VWJoNURJbVFkYmVaWnJ4YmRfYXBkMFVRV2VkQ2oxTnBkVFcxM2RmaGcwZklNTUFHVlpwVDMwUG9WUE1kRlFqVTFmaV9IOW1lc2E5dmNKODBseDZQSXIzZGRwbXdEd21saVFLT296ZDFhb29QMkxzdWR3cFBETVZNNnpSaERtQTV3T05FU1hyZFE0Y2JOeEtNaEV0OEY2U3VHRUVPM2pB?oc=5",
-   "source": "The Decoder",
-   "published": "2026-12-05T13:32:45+00:00",
-   "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
-   "text": "",
-   "title_th": "Anthropic และ OpenAI ร่วมมือกันประเมินความเสี่ยงเมื่อโมเดล AI ทรงพลังเกินไป",
-   "summary_th": "สองบริษัทคู่แข่งอย่าง Anthropic และ OpenAI จับมือกันเพื่อหาแนวทางตรวจสอบและประเมินว่าโมเดล AI รุ่นใหม่กำลังพัฒนาไปสู่ระดับที่อันตรายเร็วเกินไปหรือไม่",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic",
-    "OpenAI",
-    "Google"
-   ],
-   "importance": 5,
-   "ai": true,
-   "dedup": true,
-   "also": [
-    {
-     "source": "OpenAI",
-     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-    },
-    {
-     "source": "GreekReporter.com",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbVN1Ui1JRk1qZEN3WWhlcFExX2sySDVJNkRDbkdZcDl6UVd6WDRIYlZDeFg3Q2R0WkZIZEh5TlV6UkJaMS02WW0zTUlZNlV4SUlqeDRVSkxGTVk3b2J2cmg4OGd5YWk1VFY4VGl1RWFOdlUyN3Y5UXdRa0xIZ1RYejd6ZzFTSzFz?oc=5"
-    },
-    {
-     "source": "Blognone",
-     "url": "https://www.blognone.com/node/152328"
-    },
-    {
-     "source": "RNZ",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlYzcEZtQjNCcWlZOGFJNldSaUV6b1ZZWEdici1XUkljcUdzYTZIQ1A1MGJ4Z1VBbEIyX3lEQmU2aVhhR3REVEZnelZhVjJWYzg2d2NwanJmaUZmanYwQ0gyUkhsVU1nYWV6NldSU3FpQjZoX3JWVFNQLXliQU82TzRVZWFVQ1FPbjJFNnlIclNCQkZEcHplRFIwbw?oc=5"
-    },
-    {
-     "source": "Blognone",
-     "url": "https://www.blognone.com/node/152333"
-    }
-   ]
-  },
-  {
-   "id": "fd39fc42a4e8",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONy1FcGdubGtGWk5FU2R5UGxwQ2E2NVViclhoMUd3UDh0SnJPRHJ2Vl9FektTN3Vaa3Z6ODRya2V0YlZPVENBTTlwOXAwSzV5dHQtMW0xVVVQQjYtbVI1Y1g4MnQ4TDMtUVhQelNXQmFKMlo5WDNuTkVnN3pvQml3UkdqdHNqZW8wNlB6eEVZcnJMdlM2ZEM5WlBpMjRSTWdlZGlZTQ?oc=5",
-   "source": "ForkLog",
-   "published": "2026-12-05T13:20:58+00:00",
-   "title": "FT Reports Inadequate Protection of OpenAI and Anthropic Against State Hackers",
-   "text": "",
-   "title_th": "รายงานชี้ OpenAI และ Anthropic ยังป้องกันการโจมตีจากแฮกเกอร์ระดับรัฐได้ไม่ดีพอ",
-   "summary_th": "รายงานจาก Financial Times ระบุว่ามาตรการรักษาความปลอดภัยของ OpenAI และ Anthropic ยังมีความเสี่ยงต่อการถูกโจมตีโดยกลุ่มแฮกเกอร์ที่ได้รับการสนับสนุนจากรัฐบาล",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "OpenAI",
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "933141f20c82",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN1k4dHVhSE9BSk5aakVhdzFTUUNUOGl5Y0VYamR5UjExSzREcHpObG9adzkzU09kOUdhLWE0eHJFeGE3b0stLTFZY2xlRlBfWUxFbHFlWDJWejh4TWxiaVI5Z01hY3J5Ukp0R0M0Y0UxaWFHbXdIYjhIeFVzNG1NN2ZhMTRQQQ?oc=5",
-   "source": "Vox",
-   "published": "2026-12-05T12:30:00+00:00",
-   "title": "Anthropic wants to teach Claude morality. Religious scholars have doubts.",
-   "text": "",
-   "title_th": "Anthropic พยายามสอนจริยธรรมให้ Claude ท่ามกลางข้อกังขาจากนักวิชาการศาสนา",
-   "summary_th": "Anthropic กำลังพัฒนาแนวทางในการสอนจริยธรรมให้กับโมเดล Claude เพื่อให้สอดคล้องกับบรรทัดฐานทางสังคม อย่างไรก็ตาม นักวิชาการด้านศาสนาได้แสดงความกังวลและข้อสงสัยเกี่ยวกับวิธีการและผลลัพธ์ที่จะเกิดขึ้น",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
    "dedup": true
   }
  ]

@@ -1,59 +1,59 @@
 {
  "version": 3,
- "updated_at": "2026-12-19T21:14:52+00:00",
+ "updated_at": "2026-12-20T00:54:56+00:00",
  "model": "gemini-3.1-flash-lite",
  "digest": {
-  "generated_at": "2026-12-19T21:14:52+00:00",
-  "headline": "Anthropic ยกระดับมาตรการความปลอดภัยและจำกัดการใช้ Claude ในงานวิจัย AI ขั้นสูงเพื่อป้องกันความเสี่ยงจากการพัฒนาที่ควบคุมไม่ได้",
+  "generated_at": "2026-12-20T00:54:56+00:00",
+  "headline": "Anthropic เผชิญกระแสวิพากษ์วิจารณ์อย่างหนักจากการปรับนโยบายความปลอดภัยที่จำกัดการวิจัยและใช้งาน Claude",
   "points": [
    {
-    "text": "Anthropic ประกาศจำกัดการใช้ Claude ในงานวิจัยด้าน Pretraining และการพัฒนาโมเดล LLM ใหม่ เพื่อป้องกันไม่ให้ AI พัฒนาตัวเองจนเกินควบคุมหรือถูกนำไปใช้สร้างโมเดลคู่แข่ง",
+    "text": "Anthropic ดำเนินมาตรการจำกัดความสามารถของ Claude ในงานวิจัย AI ขั้นสูงและการพัฒนาโมเดลใหม่ โดยอ้างเหตุผลด้านความปลอดภัยและการป้องกัน AI พัฒนาตัวเองจนเกินควบคุม ซึ่งส่งผลให้เกิดกระแสต่อต้านจากนักพัฒนาและชุมชนโอเพนซอร์ส",
     "ids": [
-     "a8b056eae5b5",
      "4fa8d9d04f2a",
-     "8e22792e2acb",
-     "53ee84cdf2c8",
-     "c59338fcc54d",
-     "5b2e0f148150",
-     "cd2151d2b589",
-     "1ba61fbdd79d",
-     "c9901ea095ef",
-     "ac4b09717ca6",
-     "1f49d353c438"
-    ]
-   },
-   {
-    "text": "บริษัทเพิ่มความเข้มงวดด้านความปลอดภัยและเลื่อนการฝึกโมเดลรุ่นถัดไปออกไป 6 สัปดาห์ พร้อมเปิดตัวเครื่องมือ Rattle เพื่อตรวจสอบความถูกต้องของโค้ดที่ AI เขียนขึ้น",
-    "ids": [
-     "048ad0e9af72",
-     "903293175e0c",
      "8673fd4e7e0f",
+     "8e22792e2acb",
      "e00271b5392b",
+     "53ee84cdf2c8",
      "c8836380454a",
+     "c59338fcc54d",
+     "1f49d353c438",
      "a2cc78833a7c",
-     "23fd8ba31f79"
+     "23fd8ba31f79",
+     "f6ec5409fe2e",
+     "a0810aa18a74",
+     "6fd280c8a20f"
     ]
    },
    {
-    "text": "Anthropic เปิดตัวโครงการ Claude Conjectures พร้อมเงินทุน 100 ล้านดอลลาร์เพื่อสนับสนุนงานวิจัยทางวิทยาศาสตร์ ในขณะที่มูลค่าหุ้นบริษัทพุ่งสูงขึ้นอย่างมาก",
+    "text": "กลุ่มนักพัฒนาตอบโต้ด้วยการรณรงค์ #DeClaude และการออกใบอนุญาตซอฟต์แวร์ 'MIT + No Claude' เพื่อสนับสนุนการเปิดกว้างของงานวิจัย AI ท่ามกลางข้อกังวลว่าบริษัทให้ความสำคัญกับการแข่งขันมากกว่าความปลอดภัย",
     "ids": [
-     "5e2ca0e5e25b",
-     "078356a624a5"
-    ]
-   },
-   {
-    "text": "Meta เปิดตัวโมเดล AI ใหม่ที่ทรงพลังและรันแบบออฟไลน์ได้ ในขณะที่อดีตพนักงานวิจารณ์บริษัท AI ยักษ์ใหญ่ว่าให้ความสำคัญกับการแข่งขันมากกว่าความปลอดภัย",
-    "ids": [
-     "52d5f8f005f9",
+     "5bb213f96c0f",
+     "e9d17ccd3e18",
      "0fb038afb27d",
-     "ff9f415ceaa8"
+     "cc70841c19a7"
     ]
    },
    {
-    "text": "หน่วยงานกำกับดูแลสหรัฐฯ เตรียมตรวจสอบการซื้อกิจการแบบดึงตัวบุคลากร และมีรายงานความกังวลเรื่องการใช้ AI ในระบบควบคุมจราจรทางอากาศ",
+    "text": "ในด้านการพัฒนาผลิตภัณฑ์ Anthropic ได้เปิดตัวโครงการ Claude Conjectures พร้อมเงินทุน 100 ล้านดอลลาร์ และเครื่องมือตรวจสอบโค้ด Rattle ในขณะที่มูลค่าหุ้นของบริษัทพุ่งสูงขึ้นอย่างมาก",
     "ids": [
-     "d2f963af8d6b",
-     "db3842156396"
+     "078356a624a5",
+     "048ad0e9af72",
+     "5e2ca0e5e25b"
+    ]
+   },
+   {
+    "text": "วงการ AI มีความเคลื่อนไหวอื่นที่น่าสนใจ ได้แก่ การที่ Claude สร้างสมมติฐานทางวิทยาศาสตร์จำนวนมากจนส่งผลกระทบต่อวงการวิจัย, การเปิดตัวโมเดลออฟไลน์ประสิทธิภาพสูงของ Meta และปัญหาความปลอดภัยของ AI ในระบบควบคุมจราจรทางอากาศและ GitHub",
+    "ids": [
+     "97d04185604b",
+     "52d5f8f005f9",
+     "db3842156396",
+     "e7060141dec1"
+    ]
+   },
+   {
+    "text": "Anthropic ตัดสินใจเลื่อนกำหนดการฝึกโมเดลใหญ่รอบถัดไปออกไป 6 สัปดาห์ เพื่อเพิ่มความเข้มงวดด้านความปลอดภัยให้มั่นใจว่าการพัฒนาจะเป็นไปอย่างรับผิดชอบ",
+    "ids": [
+     "903293175e0c"
     ]
    }
   ]
@@ -85,9 +85,9 @@
   },
   {
    "name": "Microsoft AI",
-   "ok": true,
-   "count": 8,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently"
   },
   {
    "name": "NVIDIA",
@@ -1428,9 +1428,194 @@
   "d28a5b66f5ed",
   "c9558f0d2387",
   "9bc50a0e1b4f",
-  "e2c9e51fa6cd"
+  "e2c9e51fa6cd",
+  "3081e598db3f",
+  "cac32b0ed759",
+  "ac4b09717ca6",
+  "c9901ea095ef",
+  "1ba61fbdd79d",
+  "cd2151d2b589",
+  "5b2e0f148150",
+  "a8b056eae5b5",
+  "962155ba4efd",
+  "791d8b7a8282",
+  "955003caeb7d",
+  "1770eb6b6e9a",
+  "49f2416dab57",
+  "fe707fe561e7",
+  "6d850e587f5a",
+  "e941a9f040d0",
+  "d6529b5c367a"
  ],
  "items": [
+  {
+   "id": "f6ec5409fe2e",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZYmYyczgwSFZmUTI2eXZ4VHBfOE9oclZ1SXJyVE1uNFZsZ1lwLVQ4eE16UzdIUmo5T051SjZHbzNzOXRqMkdZa3FaNXVQQWk0a0p2a2c1NDZ0VkRwTTFydzB6cjZqZzRiQjhQXzBB?oc=5",
+   "source": "news.sbs.co.kr",
+   "published": "2026-12-20T00:49:08+00:00",
+   "title": "Anthropic Blocks Efforts to Curb Chinese AI Catch-Up... Industry Critics Call It \"Medieval Obscurantism\"",
+   "text": "",
+   "title_th": "Anthropic ถูกวิจารณ์กรณีจำกัดการเข้าถึงข้อมูลเพื่อป้องกันการพัฒนา AI ของจีน",
+   "summary_th": "Anthropic เผชิญเสียงวิพากษ์วิจารณ์อย่างหนักจากอุตสาหกรรม หลังมีรายงานว่าบริษัทพยายามสกัดกั้นความพยายามในการไล่ตามเทคโนโลยี AI ของจีน โดยนักวิจารณ์มองว่าการกระทำนี้เป็นการปิดกั้นความรู้ที่ไม่เหมาะสม",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "5bb213f96c0f",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VS2drYS1CdnNiTWlLZi1pX3JRX1B6Z3FMYkR0NHl1V0FHVzJ6bkJiZGhoQ0VnNC13amtJR0JmUWRfUmozM0x1T3BJa0RqQzV4UE1LT08xdVNTdi1YTmZVaU5BYVoycmVXRHBsZUZjb0thUVJiYW9lVzRR?oc=5",
+   "source": "Crypto Briefing",
+   "published": "2026-12-20T00:36:01+00:00",
+   "title": "Developers say they’re canceling Claude subscriptions under #DeClaude banner",
+   "text": "",
+   "title_th": "นักพัฒนาเริ่มยกเลิกสมาชิก Claude ภายใต้แคมเปญ #DeClaude",
+   "summary_th": "กลุ่มนักพัฒนาแสดงความไม่พอใจต่อทิศทางของ Anthropic จนนำไปสู่การรณรงค์ยกเลิกการใช้งาน Claude ผ่านแฮชแท็ก #DeClaude เพื่อตอบโต้ต่อนโยบายใหม่ของบริษัท",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "acff8ad31098",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1od3d5WEtlSGh4bFNQT0QzNWVsbV9CUjlZMEU0dWgzc2I0U0RobVZUUG5UOG9aN0xiZVExV0JUdzYwX09NT1Y0dmtXLVJpQlItdVVEM3BLY0ZCUllM?oc=5",
+   "source": "Digital Boom",
+   "published": "2026-12-20T00:27:08+00:00",
+   "title": "Claude Memory: What It Saves, How to Edit or Turn It Off",
+   "text": "",
+   "title_th": "เจาะลึกฟีเจอร์ Claude Memory: การจัดการข้อมูลและการตั้งค่าความเป็นส่วนตัว",
+   "summary_th": "บทความแนะนำวิธีการใช้งานฟีเจอร์ Memory ของ Claude รวมถึงวิธีแก้ไขข้อมูลที่ AI จดจำไว้ หรือการปิดการใช้งานฟีเจอร์ดังกล่าวเพื่อความเป็นส่วนตัวของผู้ใช้",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "b10db72092f8",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVUNhXzZfS3ZsRFlZWmliQXY1WTByZTZjbXpMbUx5U0xWYVJkMkwxRURsM2h1RHMwR3kwSzZDTXZ0ZVN5UGFPT1c1RlNSTzd5MlI0N1B3WVJKYmtZVlc2dEl6VWU5ckZoanFpNnRpT3ltOC1CVGhqNlhaS3FqSzZtZ204eDVEY1hkUHRiV1Foc3hDRUpwU2locTByV0ZxSzFubUQ1cF9Ia2g0YmVHZ3RUbEtzVjd2OWVyNmtkcExR?oc=5",
+   "source": "explainx.ai",
+   "published": "2026-12-20T00:00:00+00:00",
+   "title": "Dump Claude Campaign: 7 Claims Checked (Dec 2026)",
+   "text": "",
+   "title_th": "ตรวจสอบข้อเท็จจริง 7 ประเด็นจากแคมเปญ Dump Claude",
+   "summary_th": "บทความวิเคราะห์และตรวจสอบข้อเท็จจริงเกี่ยวกับข้อกล่าวหาต่างๆ ที่เกิดขึ้นในช่วงแคมเปญต่อต้านการใช้งาน Claude เพื่อให้ผู้ใช้เข้าใจสถานการณ์ที่เกิดขึ้นอย่างชัดเจน",
+   "category": "อื่นๆ",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "b34e890b7dde",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "source": "Simon Willison",
+   "published": "2026-12-19T23:56:01+00:00",
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "text": "I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+   "title_th": "เบื้องหลังการสร้าง datasette.io ด้วย MacWhisper และ Claude Code",
+   "summary_th": "บทความเผยเบื้องหลังการพัฒนาเว็บไซต์ datasette.io และระบบ Advent calendar โดยมีการใช้เครื่องมืออย่าง MacWhisper และ Claude Code เข้ามาช่วยในการจัดการข้อมูลและถอดความวิดีโอ",
+   "category": "เครื่องมือ/โอเพนซอร์ส",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "97d04185604b",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UFQ1LU00Y25BbzJ4THhlMjJIRTlkVDh1ck1JOGMwakF4V01hUkNmakJLOVh4QU9zZ21TM2hXTmhrNUtTdDFnRVRFaEhZdkxrMndXUEpuYUhJQ3p2MDFUMUMxd2dXcUxqb3c?oc=5",
+   "source": "Ynetnews",
+   "published": "2026-12-19T23:28:35+00:00",
+   "title": "Claude's 270 hypotheses shake the scientific world: ‘Years of research made redundant’",
+   "text": "",
+   "title_th": "สมมติฐาน 270 ข้อจาก Claude สร้างแรงสั่นสะเทือนวงการวิทยาศาสตร์",
+   "summary_th": "การใช้ Claude สร้างสมมติฐานทางวิทยาศาสตร์จำนวนมากส่งผลกระทบต่อวงการวิจัย จนมีข้อถกเถียงว่างานวิจัยที่ทำมาหลายปีอาจกลายเป็นเรื่องที่ล้าสมัยไปแล้ว",
+   "category": "งานวิจัย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "da3bc95d585d",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbXZBRHg3UmRXOGpZcUdqUzVLbXRJaVNWckVCcnJEcGlSc2JBbnhwT0JKcFZ5TTVDODBFc25kRUp1cDQ5MGg1aEVKMnlGbVZSbnpfc3ltZTh5c3U0OGd0YWxCRlJ6eW9PZ21Vbk5qOXhwTUZldG44QTZJcXJobF9oNHA3VGFLaG1DemhSRmVSdw?oc=5",
+   "source": "Brief IA",
+   "published": "2026-12-19T22:09:00+00:00",
+   "title": "Anthropic Expands Claude's Dictation with Quick Write",
+   "text": "",
+   "title_th": "Anthropic ขยายความสามารถฟีเจอร์ Dictation ด้วย Quick Write",
+   "summary_th": "Anthropic อัปเดตฟีเจอร์การสั่งงานด้วยเสียง (Dictation) บน Claude ให้มีประสิทธิภาพมากขึ้นด้วยฟีเจอร์ Quick Write เพื่อช่วยให้ผู้ใช้ทำงานได้รวดเร็วยิ่งขึ้น",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "af8906bcdbbd",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05RHNJSXVjSURGNUFvblJxN3VKY2hmTzhEOTB2cjNId0QzVlJua05lMkRHX1VLTFpCNzZEVkFreDJTTGwybU5LMzZJdV9mM19jZjg5dldtOVNXczRPaTEwX1pmQQ?oc=5",
+   "source": "Digital Boom",
+   "published": "2026-12-19T22:07:08+00:00",
+   "title": "Claude Desktop App: Download, Plans and Quick Entry on Mac",
+   "text": "",
+   "title_th": "แนะนำการใช้งาน Claude Desktop App บน Mac",
+   "summary_th": "บทความแนะนำวิธีการดาวน์โหลดและใช้งานแอปพลิเคชัน Claude บนเครื่อง Mac รวมถึงรายละเอียดเกี่ยวกับแผนการใช้งานและการเข้าถึงฟีเจอร์ต่างๆ อย่างรวดเร็ว",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "4f6bc478807e",
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "source": "Simon Willison",
+   "published": "2026-12-19T21:53:24+00:00",
+   "title": "Quoting Maciej Cegłowski",
+   "text": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: ",
+   "title_th": "มุมมองต่อความแตกต่างระหว่างผู้ใช้ AI ในงานเขียนโค้ดและงานสายสังคมศาสตร์",
+   "summary_th": "บทความสะท้อนมุมมองจาก Maciej Cegłowski เกี่ยวกับช่องว่างระหว่างผู้ที่ใช้ AI ช่วยเขียนโค้ดซึ่งมองว่า AI เป็นเทคโนโลยีเปลี่ยนโลก กับกลุ่มสายสังคมศาสตร์ที่ยังมองว่าเป็นเพียงเครื่องมือสร้างเนื้อหาที่เกินจริง",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "e9d17ccd3e18",
+   "url": "https://dumpclaude.com/",
+   "source": "Hacker News",
+   "published": "2026-12-19T21:29:21+00:00",
+   "title": "Cancel Claude and Keep AI Research Open",
+   "text": "207 points, 45 comments on Hacker News (https://news.ycombinator.com/item?id=50970379)",
+   "title_th": "กระแสเรียกร้องให้เลิกใช้ Claude เพื่อรักษาความเป็นโอเพนซอร์สของงานวิจัย AI",
+   "summary_th": "เกิดกระแสวิพากษ์วิจารณ์บน Hacker News เรียกร้องให้ผู้ใช้เลิกใช้ Claude เพื่อสนับสนุนการเปิดกว้างของงานวิจัย AI และต่อต้านนโยบายที่จำกัดการเข้าถึงข้อมูล",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
   {
    "id": "db3842156396",
    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -1514,6 +1699,23 @@
     "Anthropic"
    ],
    "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "6fd280c8a20f",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVG1LZ3hwQ0dZR3lYRUdrajE4anRjaFhIME1JaTI1MTBLV0pKMHJmeTJsSUFDVlBBRFo1QW1abG5yTHlQQ0JpendlX0FwaUc1aVdWdXJtMWVsbDg5ZjgwZHJ2ODE5Q1hKOHJXTk1tU1NjMzhzaTZCc0ZiajVuaDZ0VTZZMmdTS3dqWUt6TExaSHJlMlVXbU1QZERUNA?oc=5",
+   "source": "FlipItMoney",
+   "published": "2026-12-19T19:49:38+00:00",
+   "title": "Anthropic faces backlash over controversial new Claude AI safeguards",
+   "text": "",
+   "title_th": "Anthropic เผชิญกระแสต่อต้านจากมาตรการความปลอดภัยใหม่ใน Claude",
+   "summary_th": "Anthropic กำลังเผชิญกับเสียงวิจารณ์อย่างหนักจากผู้ใช้งาน หลังจากมีการนำมาตรการความปลอดภัยใหม่มาใช้ใน Claude ซึ่งถูกมองว่าจำกัดการใช้งานมากเกินไป",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
    "ai": true,
    "dedup": true
   },
@@ -1634,7 +1836,17 @@
    ],
    "importance": 4,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "Brief IA",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNalJOOXlhU2dIbC1CTUJmNFk2OVhoMmk5TEsxNHZKU1hkLW1TaG5BeEJoQUVmOUg3anhmV2gyYzF5MTVMRHRxTEQzMGlGaXRTRm40bjJfdm1fWVp5al92OExhbkxBN0oxMTZmTWJCT21TaVlLWEdzem5uMF85WExGRWwtQXRTNC1pMlVGWE9LSi1BcGVySWViamtTaUF1UQ?oc=5"
+    },
+    {
+     "source": "Briefs Finance",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWYzNWNJaE1OUmlNVXVGQVZSUnRvMWNhQnBTUmtSWGUtQWV2eDhEWktNMDFRYWQtMHFERFhHQVhvWjVJdi13VDduM0ltcHdobVpUYVk3WnFLRDE4RTBqOXpZNWJLbmRjWC1Idmw2LVhWRl9YTlJBbjZTcENaVUc4aUZZMkp4dm1YT1BuZmNLajBnQQ?oc=5"
+    }
+   ]
   },
   {
    "id": "1d298c3f8d7c",
@@ -1692,23 +1904,6 @@
     "OpenAI"
    ],
    "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "a8b056eae5b5",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGt1Zk50YzhKUHpPQzB6UFJ6RkdXR2hrdURUN21aZ25aTlRYd213cnhxNVY5bVpFbEZPbmZIQzRmbWRJazhrU0NOWG0wT1Rkem5oSGFRTHJxSDZXOUphNzBURUpnanYxV3VUNjBrYTBpU3Q3ck5DTFFmWlZmVWRTTVNYSjJWX2dhLXU2UFVFcjIyVFNEeDVPMXoySlBmMFIwdGxqV0JGaHJLcDkxN3Qw?oc=5",
-   "source": "Arageek",
-   "published": "2026-12-19T16:25:23+00:00",
-   "title": "Anthropic to Block Claude Users From AI Pretraining Research, Exempting Its Own Labs",
-   "text": "",
-   "title_th": "Anthropic เตรียมบล็อกผู้ใช้ไม่ให้ทำวิจัย Pretraining AI ยกเว้นห้องแล็บของตนเอง",
-   "summary_th": "มีรายงานว่า Anthropic กำลังวางแผนจำกัดไม่ให้ผู้ใช้งานทั่วไปเข้าถึงการวิจัยด้านการทำ Pretraining AI โดยจะสงวนสิทธิ์ไว้ให้เฉพาะห้องปฏิบัติการของบริษัทเท่านั้น",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
    "ai": true,
    "dedup": true
   },
@@ -2075,23 +2270,6 @@
    "dedup": true
   },
   {
-   "id": "5b2e0f148150",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN28tNGVDSFAyM1dIMGpOcmxpMXpKaGxFdG1aVVhLTWdySUpHMFQtRWFKTWpHLWp0UGVsNEJmdjB1MGxNbkZINE92V1RfVmxFa25wMWczLVZHbW5yandCRG8tdzQyUGtLM2NMWFY2TmM2NTNySXg2eWRERGMtTVlOMmdHMjR2Y044SFhVT3BKdk5vNzd0TXJwV1NYOWp0R09MRFdtQ21iOVJRYkltNnVqWkpCN3lGZUpWX3hFM1BzcmEtNjR0V2JDWg?oc=5",
-   "source": "XDA",
-   "published": "2026-12-19T08:06:14+00:00",
-   "title": "Anthropic will block Claude from assisting with LLM pretraining, starting with the next Opus model",
-   "text": "",
-   "title_th": "Anthropic เตรียมบล็อกการใช้ Claude ช่วยงาน Pretraining ของ LLM",
-   "summary_th": "Anthropic จะเริ่มจำกัดการใช้ Claude ในงาน Pretraining ของ LLM โดยจะเริ่มบังคับใช้กับโมเดล Opus รุ่นถัดไป",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
    "id": "18d656843fa4",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORFNURjFDN24xelZUXzR0aVZyMmUyRExxTHBndDhrVzBjM1RhVUJiamFTSG9YWEdBanNGNVFPNDIzbjF2TXNWeGZPNU5xRTRHM3Z0M1ZCRTBacGRmNy1LcDlTSlN0Ul9nbWRlNy1lUHpRMEdFaEpNT0dSNUl4NVhWMVBzbE9FbndLUWtOelU4OEFJdjFRVGUxSG1wd0hiN2luN1dBX2stNnR4NnJNdXfSAaoBQVVfeXFMUFV5U1BneGwyY0VkaGNYLXN1eGplTzRmZUdRdld3N2t0ZnEyZXZEVWJNZm9uVTJxUVl2QURDVUt4VWkzYVFoUDA3YUNBLUV1NDJXTlRCV3dlT053Q1JEd3lEd29jVTJBajhvTnFSRGFEMHU0N2pIcGJXLXh3YjhsMUlhN2VndDd1S2Z0QzZ0XzhGdHhKaGViSUh2WHp0ZWdXWlRpZ3RtdWd5akE?oc=5",
    "source": "The News International",
@@ -2105,57 +2283,6 @@
     "Anthropic"
    ],
    "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "cd2151d2b589",
-   "url": "https://www.blognone.com/node/152459",
-   "source": "Blognone",
-   "published": "2026-12-19T07:04:31+00:00",
-   "title": "Anthropic ล็อกไม่ให้ใช้ Claude สร้าง LLM มาแข่ง",
-   "text": "Body Anthropic เพิ่มข้อจำกัดการใช้งาน Claude เพิ่มเติม ไม่ให้ใช้พัฒนา LLM ในช่วง pretraining ที่เป็นการสร้าง LLM ช่วงเริ่มต้นด้วยนโยบายแบบเดียวกับการใช้ Claude ในงานความปลอดภัย คือหากระบบตรวจพบจะบังคับให้ใช้ Claude เวอร์ชั่นเก่าแทน ในแถลงยอมรับว่านโยบายนี้จะทำให้ลูกค้า Claude ไม่พอใจ แต่ก็ระบุความจำเป็นว่าต้องทำเพื่อความปลอดภัยโดยรวม เพราะแม้โมเดล Claude จะมีระบบป้องกันไม่ให้สร้างอาวุธหรือแฮกคนอื่น แต่การสร้างโมเดลใหม่ที่เก่งขึ้นเรื่อยๆ ก็ทำให้คนร้ายสามารถนำโมเดลเหล่านั้นไปสร้างอาวุธได้อยู่ดี แถลงยังระบุว่าการที่ AI พัฒนาช้าลงบ้างจะช่วยให้อุตสาหก",
-   "title_th": "Anthropic ล็อกไม่ให้ใช้ Claude สร้าง LLM มาแข่ง",
-   "summary_th": "Anthropic เพิ่มข้อจำกัดไม่ให้ใช้ Claude ในการพัฒนา LLM ช่วง Pretraining เพื่อความปลอดภัย โดยหากตรวจพบจะบังคับให้ใช้เวอร์ชันเก่าแทน",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "1ba61fbdd79d",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNjVYbkJOTU5EZmJ2OEVTWVRyLU1GaVpoVEU1eGhWbVZuTFlNZUh2dzl6UTdZZy1XNXBDSHF2Z3VWUG0tUkszUXhyRURlM09qS0VLZFZIT2t3M0lBaTUzY3NrOGFKSGdEV2ZSSUxyS1BLRzB2R01UNWlzYlRKY3ptTUFSbkZmOWVXSFhoRkJjY0JIQWJEcTgyTUZjNHJuR0dwdDNTb0dYY0U3MHZ1cFRRcWE2ZDRxN2VxS1dHYkZJTDREdjBR0gHKAUFVX3lxTFBlQUN6YUFsak5vVDl1NTdSWDJQSFB5cFZ6dDRXS1pLcjJrWk53UkhSN2dzWDkzWGhLd2JELUh0NUFhaEd2azEyOTNocGJRSkI3ajAxbHFlTmJPSVRrN2g4VXotT05PTGFsYWhIRGx5UUNHcWtGZGRhY3FIemZaXzZVZ3RiOHRXZi1naURjZzZwcmVWVmdyWWF6Mm5WdFVJcXNRYmFNTlZFTDhNUVVFOXpBSzdoQTFWVUZJVkJVQy0xV0JEY1lheWpCLXc?oc=5",
-   "source": "India Today",
-   "published": "2026-12-19T07:01:06+00:00",
-   "title": "Anthropic blocks LLM pretraining research on Claude to curb risk of intelligence explosion",
-   "text": "",
-   "title_th": "Anthropic บล็อกการวิจัย Pretraining บน Claude เพื่อลดความเสี่ยง AI ระเบิดความฉลาด",
-   "summary_th": "Anthropic ดำเนินการบล็อกการใช้ Claude ในงานวิจัยด้าน Pretraining เพื่อป้องกันความเสี่ยงที่อาจนำไปสู่การพัฒนา AI ที่ฉลาดเกินควบคุม",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "c9901ea095ef",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOS2ZYM2p6Y0czeFFWNWVGTmxJOUlsOElrQnYybHpoZ3pEQ2lwcjA3TkJfcVRYd1VHWGJVem9iM2VJNGVKRmlwMkI1U3pjSHlSQ1pVVEFmVi0yU2g0bFBCemRXNkgtd0YzNTdWOWNRVk94bjh4bXNaRFBHeGtrT3lRbVhsWUthS3g4bGhFLWVCMXpwZVJDZzF3SVN2aFlpSHN6cmtaZnlCcV9DdHZjNlJNYVpIQjVmNXdROWFPLThfNWRxOFkxekZSdkhUV2VLeHIzc3QxRlRHR0ZFT3lreDRZNHRYSmlta2FEWlHSAe8BQVVfeXFMUGRMMHAtRXZHeXFwbFpkbE9aRUV0TElTdUNfbmtUdVlTMU5HTnQ4dUxnZGp6ODZ5endocVhkSG1XdHp6X2w0SXh1WURiVE5JU0lQbEpKejI2U05MSWVnWFhSbmRkZndEVWs2MU1Oc0VJSlhILVRwRFF4UGluTUxKUEllRjVXUGxndTdUeS1WVThZSERXT2xCTENzXzVoZ0tTUWtna3h4dDFXTzU1SHVvVzhvQjV6YTJRYVYyX1hRVzVTanJJd1U3M0dKMkdiSnRCUTRQV2FDMDd1ZzVhX2hDVU5JbnVIcWJEZDBXNWprR0E?oc=5",
-   "source": "ET Enterprise AI",
-   "published": "2026-12-19T06:58:42+00:00",
-   "title": "Anthropic to block Claude use for pretraining research to curb rapid AI advances",
-   "text": "",
-   "title_th": "Anthropic ประกาศบล็อกการใช้ Claude เพื่อการวิจัย Pretraining หวังชะลอการพัฒนา AI",
-   "summary_th": "Anthropic ตัดสินใจจำกัดการใช้โมเดล Claude ในงานวิจัยด้านการฝึกฝนโมเดลล่วงหน้า (Pretraining) เพื่อควบคุมความเร็วในการพัฒนา AI ไม่ให้ก้าวกระโดดจนเกินไป",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
    "ai": true,
    "dedup": true
   },
@@ -2226,23 +2353,6 @@
    "dedup": true
   },
   {
-   "id": "ac4b09717ca6",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeFNqcnJtX0RZVXhrVGlYdk5kUGs3VENJVGdnRVAxVjRzNzhtTUZPTjJZZ2RtWE9hZFhjZE9zZU1Tc3JOMllJSlpWa3lKZWZpbTJpRFZzcWNxME5MbVZ2R2JmaDRkUk00TnVDXzdEOERSY3pCR0o1b056OVlHbEZ2Qk94YjZtOHNBV2QzRmVzZkxYZHRpbUhhaEJlRFFCaDFS?oc=5",
-   "source": "StratNews Global",
-   "published": "2026-12-19T05:51:50+00:00",
-   "title": "Anthropic Restricts Claude's AI Research Capabilities to Slow Advanced Model Development",
-   "text": "",
-   "title_th": "Anthropic จำกัดความสามารถในการวิจัยของ Claude เพื่อชะลอการพัฒนาโมเดลขั้นสูง",
-   "summary_th": "Anthropic ตัดสินใจจำกัดการเข้าถึงความสามารถในการวิจัยของ Claude เพื่อชะลอการพัฒนาโมเดล AI ขั้นสูงให้มีความปลอดภัยมากขึ้น",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
    "id": "101d72becd9a",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN2FaQWplcTN4TU9mTUxwb3FTeFA5M1h1OVZWcGNOOVQ4VFZDVTNCenpaSXNfNlE5ZW1pTzA4dmhXZmttcklmQ3F2VUkzdnc0SjRkN3JPYmJSOTkwSkQxSkp1dkdncjVVUk9MRlJsdnk4UXdTZU03RDZnb2YxU1JWOHBEVjg3dmtqaUR4VXB2bkl4WVowQ1JNMEg1WnJrT0RwS050dkZqVWY1bG1VVy1nOVRVN0RBWVBW0gG_AUFVX3lxTE9hMjZsbTVxeE8yUnNuMTFjQlJHWGJlMDktaG5wUXZuTFlRVTN4ejRZOFllbUZLeFQxQ2tpemFDMjdiT2tiZmRNNzdjenFDMDh5TFptRDJ4V2g4ZVlnNE1CQUpIUnpkMGlfZ2JCNFhYV3l5YUtLOUF5YkdSME5PZF9YUTVrR0lyclhkNW5Ed01vdjFZVklRVDVkU1V4VTg1b2RVR1pSWmtQVjVya21JQ2FvbVBlc2dxSGpvb2x4bjFR?oc=5",
    "source": "BusinessLine",
@@ -2251,23 +2361,6 @@
    "text": "",
    "title_th": "Anthropic ขยายมาตรการความปลอดภัยในการวิจัย AI",
    "summary_th": "Anthropic ประกาศขยายมาตรการความปลอดภัยที่เกี่ยวข้องกับการวิจัย AI เพื่อควบคุมการใช้งานโมเดล Claude ให้มีความรับผิดชอบมากขึ้น",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "962155ba4efd",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOEhpZVNaNktBcnh4MFdEVXJUeGZCUHpwTF9xeTl6UHlmc2ZtU0NmNmNyb29MbUk0NEhyeTc3Z0dTUnRhYVBybUNVcHppdklTcnZJR2ZqdXBFRE9rMUNfZVdxRjdoYTZKcTl6cEdFYUJ4WWMyMUxNaHdKZUt2TmFVbkRSMzR6Zm9CTGs3WjRZZG9GTlF4MjBSWnFwcDJqVGdmcEw1RFZIX1Bsd040c1JIWDMzOGZLd0lPMXFxU0lqZnVSRFJyb1c2b1hyeU9taXh3bWc2a2h4RVlFZVR4MEtIMU9n0gHnAUFVX3lxTE9yUmtRVENMM2hJU1pFUFJyYzNLLWYwMFJjRXlHQ3ctYmxpRGZvc1JWOGJHYTZMQWMyNkhJQ1N4bnZFbGlmZm9kai1UeGFWMnhKZ0w2LU5fdTh1RkZJQnRyN1ZWUzdVOVdiOEdVZXVzaWJhSEo2QTJERTJfR0R3Z1ZTdFIwcVNwUzJER3V5bjVHRHF2b3JKSXhUZFBpbmFzbzhhWEpBRnpZZWpfeWYzR1h4anJveXZnT1JTbm52VURtVmp6LTByWGd3bDRUS2V5NzUwNkhVUzBuTTRIb3Z2eTd5OE5vdFg3RQ?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-19T05:16:13+00:00",
-   "title": "Anthropic expands Claude safeguards, to block pretraining research",
-   "text": "",
-   "title_th": "Anthropic บล็อกการวิจัย Pretraining ใน Claude เพื่อความปลอดภัย",
-   "summary_th": "Anthropic ยกระดับมาตรการความปลอดภัยด้วยการบล็อกการใช้ Claude ในงานวิจัยด้านการฝึกฝนโมเดลล่วงหน้า เพื่อป้องกันความเสี่ยงที่อาจเกิดขึ้น",
    "category": "นโยบาย/กฎหมาย",
    "companies": [
     "Anthropic"
@@ -2290,6 +2383,65 @@
     "Anthropic"
    ],
    "importance": 4,
+   "ai": true,
+   "dedup": true,
+   "also": [
+    {
+     "source": "StratNews Global",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeFNqcnJtX0RZVXhrVGlYdk5kUGs3VENJVGdnRVAxVjRzNzhtTUZPTjJZZ2RtWE9hZFhjZE9zZU1Tc3JOMllJSlpWa3lKZWZpbTJpRFZzcWNxME5MbVZ2R2JmaDRkUk00TnVDXzdEOERSY3pCR0o1b056OVlHbEZ2Qk94YjZtOHNBV2QzRmVzZkxYZHRpbUhhaEJlRFFCaDFS?oc=5"
+    },
+    {
+     "source": "ET Enterprise AI",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOS2ZYM2p6Y0czeFFWNWVGTmxJOUlsOElrQnYybHpoZ3pEQ2lwcjA3TkJfcVRYd1VHWGJVem9iM2VJNGVKRmlwMkI1U3pjSHlSQ1pVVEFmVi0yU2g0bFBCemRXNkgtd0YzNTdWOWNRVk94bjh4bXNaRFBHeGtrT3lRbVhsWUthS3g4bGhFLWVCMXpwZVJDZzF3SVN2aFlpSHN6cmtaZnlCcV9DdHZjNlJNYVpIQjVmNXdROWFPLThfNWRxOFkxekZSdkhUV2VLeHIzc3QxRlRHR0ZFT3lreDRZNHRYSmlta2FEWlHSAe8BQVVfeXFMUGRMMHAtRXZHeXFwbFpkbE9aRUV0TElTdUNfbmtUdVlTMU5HTnQ4dUxnZGp6ODZ5endocVhkSG1XdHp6X2w0SXh1WURiVE5JU0lQbEpKejI2U05MSWVnWFhSbmRkZndEVWs2MU1Oc0VJSlhILVRwRFF4UGluTUxKUEllRjVXUGxndTdUeS1WVThZSERXT2xCTENzXzVoZ0tTUWtna3h4dDFXTzU1SHVvVzhvQjV6YTJRYVYyX1hRVzVTanJJd1U3M0dKMkdiSnRCUTRQV2FDMDd1ZzVhX2hDVU5JbnVIcWJEZDBXNWprR0E?oc=5"
+    },
+    {
+     "source": "India Today",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNjVYbkJOTU5EZmJ2OEVTWVRyLU1GaVpoVEU1eGhWbVZuTFlNZUh2dzl6UTdZZy1XNXBDSHF2Z3VWUG0tUkszUXhyRURlM09qS0VLZFZIT2t3M0lBaTUzY3NrOGFKSGdEV2ZSSUxyS1BLRzB2R01UNWlzYlRKY3ptTUFSbkZmOWVXSFhoRkJjY0JIQWJEcTgyTUZjNHJuR0dwdDNTb0dYY0U3MHZ1cFRRcWE2ZDRxN2VxS1dHYkZJTDREdjBR0gHKAUFVX3lxTFBlQUN6YUFsak5vVDl1NTdSWDJQSFB5cFZ6dDRXS1pLcjJrWk53UkhSN2dzWDkzWGhLd2JELUh0NUFhaEd2azEyOTNocGJRSkI3ajAxbHFlTmJPSVRrN2g4VXotT05PTGFsYWhIRGx5UUNHcWtGZGRhY3FIemZaXzZVZ3RiOHRXZi1naURjZzZwcmVWVmdyWWF6Mm5WdFVJcXNRYmFNTlZFTDhNUVVFOXpBSzdoQTFWVUZJVkJVQy0xV0JEY1lheWpCLXc?oc=5"
+    },
+    {
+     "source": "Blognone",
+     "url": "https://www.blognone.com/node/152459"
+    },
+    {
+     "source": "XDA",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN28tNGVDSFAyM1dIMGpOcmxpMXpKaGxFdG1aVVhLTWdySUpHMFQtRWFKTWpHLWp0UGVsNEJmdjB1MGxNbkZINE92V1RfVmxFa25wMWczLVZHbW5yandCRG8tdzQyUGtLM2NMWFY2TmM2NTNySXg2eWRERGMtTVlOMmdHMjR2Y044SFhVT3BKdk5vNzd0TXJwV1NYOWp0R09MRFdtQ21iOVJRYkltNnVqWkpCN3lGZUpWX3hFM1BzcmEtNjR0V2JDWg?oc=5"
+    },
+    {
+     "source": "Arageek",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGt1Zk50YzhKUHpPQzB6UFJ6RkdXR2hrdURUN21aZ25aTlRYd213cnhxNVY5bVpFbEZPbmZIQzRmbWRJazhrU0NOWG0wT1Rkem5oSGFRTHJxSDZXOUphNzBURUpnanYxV3VUNjBrYTBpU3Q3ck5DTFFmWlZmVWRTTVNYSjJWX2dhLXU2UFVFcjIyVFNEeDVPMXoySlBmMFIwdGxqV0JGaHJLcDkxN3Qw?oc=5"
+    },
+    {
+     "source": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOEhpZVNaNktBcnh4MFdEVXJUeGZCUHpwTF9xeTl6UHlmc2ZtU0NmNmNyb29MbUk0NEhyeTc3Z0dTUnRhYVBybUNVcHppdklTcnZJR2ZqdXBFRE9rMUNfZVdxRjdoYTZKcTl6cEdFYUJ4WWMyMUxNaHdKZUt2TmFVbkRSMzR6Zm9CTGs3WjRZZG9GTlF4MjBSWnFwcDJqVGdmcEw1RFZIX1Bsd040c1JIWDMzOGZLd0lPMXFxU0lqZnVSRFJyb1c2b1hyeU9taXh3bWc2a2h4RVlFZVR4MEtIMU9n0gHnAUFVX3lxTE9yUmtRVENMM2hJU1pFUFJyYzNLLWYwMFJjRXlHQ3ctYmxpRGZvc1JWOGJHYTZMQWMyNkhJQ1N4bnZFbGlmZm9kai1UeGFWMnhKZ0w2LU5fdTh1RkZJQnRyN1ZWUzdVOVdiOEdVZXVzaWJhSEo2QTJERTJfR0R3Z1ZTdFIwcVNwUzJER3V5bjVHRHF2b3JKSXhUZFBpbmFzbzhhWEpBRnpZZWpfeWYzR1h4anJveXZnT1JTbm52VURtVmp6LTByWGd3bDRUS2V5NzUwNkhVUzBuTTRIb3Z2eTd5OE5vdFg3RQ?oc=5"
+    },
+    {
+     "source": "Brief IA",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNUg5T0FaZDVpY0p4QVQyTDlsenEtZFNGX1hSRHlzdVBYRmRrWWFjSHh6VEJRek1zNl9JdVRpTWVsZ0haeVItQzQwX2NFU0lneG4zbzlVVzF1Q25NM25jdG1pVF9XdXVDcmlUVnU3RXVYNkdQR1ROZ2E3cnRENHR6WG1hOThpVUllbGtmUXlLMEtKdmZseG1UTUtScEhXZw?oc=5"
+    },
+    {
+     "source": "BW Businessworld",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeU5MMU1DMHV5TkhfSldxLW01ZjNLZ0hzcWlkVGhETmlYRTBDMWVMUDlwSjdscVY5SzBabFdDSGtRMktWZFI5TExZYjFJYmtFZms3bUVoVjlVVnByQnFpX0JyeTFWbmpKbmwtODBqbnFOV1J5QXJFRVZ1elVlSnhYUXlybzFmMFRLUTB2UmtnMUN1QmZ2ZUFQS19aeXJxR2paQi1nWkduaw?oc=5"
+    },
+    {
+     "source": "iClarified",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSks0Mm5nWUl2RVBFSEN1QU83NnVnVkI0cFZUVEh6cnBSeGloX21aLUJtcERqeFRRVzQwUVFQRm9FLWg0QzR4Q2pJQUFjOTlBdkhpaF9BZkpNNTVlRzR6N0lyTy1nRzZpOUh4SnUwUDBmRUhncUlFeEl0Q2ZjSEJUT2lscHJTaEIzajRVLVJfNkpfOUl5RzBnWVJRNmlWQ1dZY2o0?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "23e4aa7d8979",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IX1BRNl9iSmZ2NEd4R3hkWWZIaVFjal9fVks1VWJWWVhVR3ljNkUwUE5vNXlxOUExSldlZkUtUFdBMy12WnZCRFp0VHBIRkFYTEQ3SDFHY0E2WUFlRnc?oc=5",
+   "source": "kapook.com",
+   "published": "2026-12-19T04:46:25+00:00",
+   "title": "ปลุกพลังเยาวชนไทยสู่อนาคต กับโครงการเตรียมความพร้อมสู่ปัญญาประดิษฐ์ (AI) 2568 โดย ปตท. รูปที่ 14",
+   "text": "",
+   "title_th": "ปตท. เปิดตัวโครงการเตรียมความพร้อมสู่ปัญญาประดิษฐ์ (AI) 2568 สำหรับเยาวชนไทย",
+   "summary_th": "ปตท. จัดโครงการเพื่อส่งเสริมทักษะด้านปัญญาประดิษฐ์ให้แก่เยาวชนไทย เพื่อเตรียมความพร้อมสู่โลกอนาคต ถือเป็นความเคลื่อนไหวในการสร้างบุคลากรด้านเทคโนโลยีในระดับประเทศ",
+   "category": "อื่นๆ",
+   "companies": [
+    "PTT"
+   ],
+   "importance": 2,
    "ai": true,
    "dedup": true
   },
@@ -2578,7 +2730,8 @@
    "summary_th": "Meta เปิดตัว Muse Glimmer 1.5 โมเดล Multimodal ขนาด 30B ที่เน้นการทำงานแบบ Agentic และ Coding สามารถรันบน GPU ทั่วไปได้",
    "category": "โมเดลใหม่",
    "companies": [
-    "Meta"
+    "Meta",
+    "Hugging Face"
    ],
    "importance": 4,
    "ai": true,
@@ -2591,6 +2744,10 @@
     {
      "source": "UrduPoint",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVlVTMDR0VmFab2RkREIyckpzQ3Z2S2Q1VW9fdi05WEJCbER4R08wUnZtY2djMThMNFVfSkhqWG5SOUQtcnplWFVjMTNWcWN3V09pQk9TTXNibVdFcW8yU3lzcThNaEJQeHlka29uUG9IajBQcnhlWEZpQm51QlZCdWg5SW5tQTVxWGxhV0k4UldkaUxRQkNyYjNyeWFRQUxNMzd2YU1GMVdEVGgwRDZSck9xU2kxWUlQSXE5VWdkbUpfRENVeXNlcGt0ZzloS1NfYUZuSmNCMnJCWC0xS2VhZDBpcnAtYXox?oc=5"
+    },
+    {
+     "source": "Hugging Face (โมเดลมาแรง)",
+     "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
     }
    ]
   },
@@ -3161,23 +3318,6 @@
    "dedup": true
   },
   {
-   "id": "e941a9f040d0",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ea3VQdUNxdjlQYmRsenZGWHY2X05WYV9Fbkp6TVFWMi1GS1ZDRHpQbkhKUV9BTkIyTnBrT2hXYnFhUEJKTVV0c25qUi16WlBUZ3MzdmRWdWZ0bW5oQ1ZZX2o5Rlk3QlRnaS1mLXUzRUtWYnF6R1E?oc=5",
-   "source": "The Rundown AI",
-   "published": "2026-12-18T14:39:42+00:00",
-   "title": "Anthropic shares 270 Claude biology conjectures for scientists to test",
-   "text": "",
-   "title_th": "Anthropic เผยแพร่ 270 สมมติฐานทางชีววิทยาจาก Claude ให้ทดสอบ",
-   "summary_th": "Anthropic ได้แบ่งปันสมมติฐานทางชีววิทยาจำนวน 270 รายการที่สร้างโดย Claude เพื่อให้นักวิทยาศาสตร์นำไปตรวจสอบและทดสอบความถูกต้อง",
-   "category": "งานวิจัย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
    "id": "1c0355b3be5f",
    "url": "https://www.blognone.com/node/152452",
    "source": "Blognone",
@@ -3190,6 +3330,21 @@
    "companies": [
     "Perplexity"
    ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "b699aefa9262",
+   "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+   "source": "Hacker News",
+   "published": "2026-12-18T13:52:39+00:00",
+   "title": "Notes from atop the A.I. summit",
+   "text": "120 points, 58 comments on Hacker News (https://news.ycombinator.com/item?id=50951469)",
+   "title_th": "สรุปประเด็นสำคัญจากงานประชุมสุดยอดด้าน AI",
+   "summary_th": "บทความรวบรวมบันทึกและมุมมองจากงานประชุมสุดยอดด้าน AI ที่มีการอภิปรายถึงทิศทางและผลกระทบของเทคโนโลยีในปัจจุบัน ซึ่งเป็นหัวข้อที่ได้รับความสนใจอย่างมากในชุมชนนักพัฒนา",
+   "category": "อื่นๆ",
+   "companies": [],
    "importance": 3,
    "ai": true,
    "dedup": true
@@ -3889,23 +4044,6 @@
    "dedup": true
   },
   {
-   "id": "49f2416dab57",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XRWk3LXBnUnFadXR3UzdfdGdMT1dkQ3hUR2x0WFNidHBhNGVBRDUwNkNrVTFZeDZfa0ozdU8tVkVWejNpbF9NMW13YXFFN216SGpZ?oc=5",
-   "source": "36Kr",
-   "published": "2026-12-18T00:14:18+00:00",
-   "title": "Dario Amodei’s Open Letter: Claude Uncovers Tens of Thousands of Biological Hypotheses, Anthropic Commits $100 Million for Full Scientific Verification",
-   "text": "",
-   "title_th": "Dario Amodei เผย Claude ค้นพบสมมติฐานทางชีวภาพนับหมื่น พร้อมทุ่มงบวิจัย",
-   "summary_th": "ซีอีโอของ Anthropic เปิดเผยว่า Claude สามารถค้นพบสมมติฐานทางชีวภาพจำนวนมาก และบริษัทได้เตรียมงบประมาณ 100 ล้านดอลลาร์เพื่อตรวจสอบความถูกต้องทางวิทยาศาสตร์",
-   "category": "งานวิจัย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
    "id": "b63f192f704d",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pOVFFWFdfMDhVZ29Za2JUUVhKdm5PYWl2cnJ1eU5NQllPVnVIUnhmOWFxVUZPcnB4bllRNVlpbWZxeVZSTU04cHV5OGVQOTlNRmNZVkxJRjJLWVA2akhfX3liaVkyNzVZbm02dmlMenRVNUk?oc=5",
    "source": "Crypto Briefing",
@@ -4102,6 +4240,22 @@
     {
      "source": "Tech Times",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTzBTemRCSTBuVTc5NW5oejBBOU9xLTlMV25GMFlNTDEwN01jcVVfWlJ2dXA2R01nb1NTU2FoR3V3Z0xJYmxtX1NsZ3doQVduVXFEZXFhNXpGYzdiT3d2dXBnSkRpS2Z6LXZDVzR1VkRGODhmTm5jaG4weTQ0aXY0R1VQZnAxOG1COENWOHV0S0lWcFBUbXZBTDAwYWpWV2xXd01zckVLdFluLVNDcklwUmlJc2xWUl82ajlNTnNkaU1CeHZFVk5jR3V6RlkwRDVrYzNxbTNVNTJnbHVSMkhSTg?oc=5"
+    },
+    {
+     "source": "36Kr",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XRWk3LXBnUnFadXR3UzdfdGdMT1dkQ3hUR2x0WFNidHBhNGVBRDUwNkNrVTFZeDZfa0ozdU8tVkVWejNpbF9NMW13YXFFN216SGpZ?oc=5"
+    },
+    {
+     "source": "FirstWord Pharma",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sUml3NVpvM0RRSTN0a3lXVUdRM2FLekJoN21lTjh4LXFBRlpUYUlkWGNmVmNZZW9GSUNOdWh3UUJ3UWxDenpRdld1NjdyMkxoNDRZ?oc=5"
+    },
+    {
+     "source": "Gizmodo",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXlqUHVialp1dmZ0Y2ZhNUVzUzNmOTZTbzd0cUlrMGVmZVE5bm9IM0pLN2tIdzBrazM1WldFNzZBTXpxNFdfcjZCMHI5aE5kMU5SYlZyb2xxZ1pCZ0pGRHpkdDJCbkZSQVJFbG5TZzZzckpRcmwxQl9VUjZKYzVzaFhsSkUtRFNuYjVlNE5aeTV0emlxLW9DRU9JanlpaFBjc0JZMDhhUQ?oc=5"
+    },
+    {
+     "source": "The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ea3VQdUNxdjlQYmRsenZGWHY2X05WYV9Fbkp6TVFWMi1GS1ZDRHpQbkhKUV9BTkIyTnBrT2hXYnFhUEJKTVV0c25qUi16WlBUZ3MzdmRWdWZ0bW5oQ1ZZX2o5Rlk3QlRnaS1mLXUzRUtWYnF6R1E?oc=5"
     }
    ]
   },
@@ -4119,40 +4273,6 @@
     "NVIDIA"
    ],
    "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "6d850e587f5a",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXlqUHVialp1dmZ0Y2ZhNUVzUzNmOTZTbzd0cUlrMGVmZVE5bm9IM0pLN2tIdzBrazM1WldFNzZBTXpxNFdfcjZCMHI5aE5kMU5SYlZyb2xxZ1pCZ0pGRHpkdDJCbkZSQVJFbG5TZzZzckpRcmwxQl9VUjZKYzVzaFhsSkUtRFNuYjVlNE5aeTV0emlxLW9DRU9JanlpaFBjc0JZMDhhUQ?oc=5",
-   "source": "Gizmodo",
-   "published": "2026-12-17T21:50:20+00:00",
-   "title": "Anthropic's AI Agents Generate Hundreds of Biology Theories",
-   "text": "",
-   "title_th": "AI Agents ของ Anthropic สร้างทฤษฎีทางชีววิทยาจำนวนมาก",
-   "summary_th": "Anthropic ใช้ระบบ AI Agents ในการสร้างทฤษฎีทางชีววิทยาจำนวนหลายร้อยรายการ เพื่อผลักดันการค้นพบความรู้ใหม่ๆ ในวงการวิทยาศาสตร์ผ่านการประมวลผลของโมเดลภาษาขนาดใหญ่",
-   "category": "งานวิจัย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "fe707fe561e7",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sUml3NVpvM0RRSTN0a3lXVUdRM2FLekJoN21lTjh4LXFBRlpUYUlkWGNmVmNZZW9GSUNOdWh3UUJ3UWxDenpRdld1NjdyMkxoNDRZ?oc=5",
-   "source": "FirstWord Pharma",
-   "published": "2026-12-17T21:36:33+00:00",
-   "title": "Anthropic reveals hundreds of 'conjectures' made by Claude about biology",
-   "text": "",
-   "title_th": "Anthropic เผยสมมติฐานทางชีววิทยาหลายร้อยรายการจาก Claude",
-   "summary_th": "Anthropic เปิดเผยรายการสมมติฐานทางชีววิทยาจำนวนมากที่สร้างขึ้นโดย Claude เพื่อเป็นข้อมูลตั้งต้นสำหรับการวิจัยทางวิทยาศาสตร์ในอนาคต",
-   "category": "งานวิจัย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
    "ai": true,
    "dedup": true
   },
@@ -21044,193 +21164,6 @@
    "category": "ผลิตภัณฑ์/ฟีเจอร์",
    "companies": [
     "OpenAI"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "c1c481345542",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUstQlhxejBCNDdBSHMtMXc2MnJ2QVBmMFhuRmF3WE5ud09tTjBFUVJ4UG5hVmlOMjNHMFhzalBuMTNXbk4yQzZueFJEWVlzRmNtLUwtWHF3TUpwWUpiczZWYVo0clBYVlBkSHlvc3BYX09qeTVKVk9xaDdRellQcS00REg5amRzTE9IT19rd1NOeGotU1hHR2lIb000S0NEMTJGZzhwbW9uRzF5QjlVV09hTdIBuAFBVV95cUxOT2hGQ2tDenZqdTBxNTFkTm84SDNWOWdJLVRUOFZtYTlJMFl1TWQyNHYzQTJPdVl0NzM1ZUd5Q19PS2YyQ3BBTmlneVFxbC1pQmNVUllGRjN1akpxWDJ3RERsRTJUUFJsdExrcE5ucmJpZGp0V1J5UGdVRFdxbzFWanphS19oekRUMWdhUXhRQld1czRkYW5neWo1SVZkdkFWSjBWbl9HUHpfWlVydU4tei1talczU2Zp?oc=5",
-   "source": "TechGig",
-   "published": "2026-12-06T00:45:57+00:00",
-   "title": "AWS introduces Greenlight monitoring tool and Ergo open model for AI agents",
-   "text": "",
-   "title_th": "AWS เปิดตัวเครื่องมือ Greenlight และโมเดลโอเพนซอร์ส Ergo สำหรับ AI Agents",
-   "summary_th": "AWS แนะนำเครื่องมือตรวจสอบ Greenlight และโมเดล Ergo เพื่อสนับสนุนการทำงานของ AI Agents ช่วยเพิ่มประสิทธิภาพในการพัฒนาและจัดการระบบ AI",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "AWS"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "1d12afee35d0",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUWNVMFFfQVVzVlBzUDc2S0Z1RUpfUV9CdjZkRlB2ZGVzaUdwWGtCSlMxaFZFZFRHSklqRlVvTkp0b3hKb0hRSVV2NjA4VnhzUzhEb2lnT2NfcldNamFUX1ZVXzlhWnJraUhRc0VIa2pCOG14RUs1NUJyTmxrNTVMQlJ3TDJtZ3R2b3NweXBUamxRZEI5RG5TRmJCb05qT014cVBRTi03U1Q?oc=5",
-   "source": "Android Police",
-   "published": "2026-12-06T00:00:00+00:00",
-   "title": "I connected Claude with these apps; my Android phone became smarter overnight",
-   "text": "",
-   "title_th": "ประสบการณ์การเชื่อมต่อ Claude เข้ากับแอปบน Android เพื่อเพิ่มประสิทธิภาพการทำงาน",
-   "summary_th": "บทความรีวิวการใช้งาน Claude ร่วมกับแอปพลิเคชันต่างๆ บนสมาร์ทโฟน Android เพื่อเพิ่มความสามารถในการจัดการงานประจำวันให้ชาญฉลาดขึ้น",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "777a7c12c486",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNmZRU1NQZ2I1ZlROWVd4cHNOZ0MzeVM0UUc0ZDR2eUE5R25vN3hfU0dOVnR3LVFERDI1aElaNmVHY3ZDWks1d0wwaTd3X0VXWXJKZG1kQUFwdEhmZEJkb2ZxV0x5Q3hNU005SUFTUlo0RkxXYXdORGt4emRSeFdZT2l0LTZXZ0J4aTNZVXVwZXdfaW13V0VncDZ6REtSOFVfazhfZFFLbzkxMUY2NDVRMlFhdWhVc1FTVF9jaWVCUmF2R1ZBdGFraFdFZ2JDRjgyMXdrdFFfekFjRUx0?oc=5",
-   "source": "explainx.ai",
-   "published": "2026-12-06T00:00:00+00:00",
-   "title": "Mini-Frontier-Lab: Meta Research Releases a 29-Task Benchmark of LLM Training Work for Agents",
-   "text": "",
-   "title_th": "Meta Research เปิดตัวชุดทดสอบ 29 งานสำหรับการฝึก LLM เพื่อ AI Agents",
-   "summary_th": "Meta Research เผยแพร่ชุดทดสอบมาตรฐานใหม่ที่เน้นการวัดผลงานการฝึก LLM สำหรับ AI Agents ช่วยให้นักวิจัยประเมินประสิทธิภาพโมเดลได้แม่นยำขึ้น",
-   "category": "งานวิจัย",
-   "companies": [
-    "Meta"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "34ef841fbb5f",
-   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-   "source": "Simon Willison",
-   "published": "2026-12-05T23:57:34+00:00",
-   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-   "text": "A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've",
-   "title_th": "เปิดตัว Datasette Agent ผู้ช่วย AI สำหรับวิเคราะห์ข้อมูลใน SQLite",
-   "summary_th": "Datasette Agent เป็นเครื่องมือผู้ช่วย AI ที่ออกแบบมาเพื่อช่วยวิเคราะห์และสำรวจข้อมูลภายในฐานข้อมูล SQLite โดยรองรับการสร้างแผนภูมิและการอธิบายข้อมูลเชิงลึก",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "8676fc4f5a68",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhYTTFGS1ZTQUhILWZ4OWh0c0NFT3Q5bldVWGttb1l2N0tDd3BFaHF1emVIRVBaZmFucDR5dEpSQzVIS1Z2Szktd2NGNHc3Y3ZBT1EtbEhndW9iQTNuSWtEYnlwRVBnREZXRWpTTG1uMGstazhKTTFMOFRZYU1ueWRuaW50WVJRcEtMU0xWZkppb1NJVDNwSm4zRVgzZzdWU0N2X2tXXy04ZTJOaFZSNUZpXzh2dHfSAbMBQVVfeXFMT1NfT2xRZWRCMjh3WmtmazJLWkRrRlZFOFdvYWhqcHFDYmx0ZlA1Yk5VSG1MNlhRN2xVaHFzSGdDVTFhOVFPLVZfYlJ5cm9jSUNSbXlNcDZpQUsxalM0ZDJZRGQzVUxvR1dvTWk4VEh3S3Z3ekdUTFVmMVNGdXFFUzNnNXRxVFlhRFFkNUJyeW9SZ2M4MVZseW5kSEJDelFQejZiWFdFTGhsTlJMVWVJSGQxT1E?oc=5",
-   "source": "TechGig",
-   "published": "2026-12-05T23:46:13+00:00",
-   "title": "Akamai CTO discusses distributing inference across core, edge and device",
-   "text": "",
-   "title_th": "CTO ของ Akamai หารือเรื่องการกระจายการประมวลผล AI ไปยัง Edge และอุปกรณ์",
-   "summary_th": "CTO ของ Akamai อธิบายถึงกลยุทธ์การกระจายการประมวลผล AI (Inference) จากศูนย์ข้อมูลหลักไปยัง Edge และอุปกรณ์ปลายทางเพื่อลดความหน่วง",
-   "category": "อื่นๆ",
-   "companies": [
-    "Akamai"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "8fb3b90d1423",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXlhcEFSaEZDNi1MOXJTWXlOMWIyWHV0cUM3Z1NJZ3pQc1VrUnVtN1d3SXk2SGpoVjBtY0JFaFh6aUk4aUdSM21iS3VNcmw4U0dJdFA2QjJNYWJJNC1DTXlpWmlPZXF1ZnZuY1lpR0ZqX2ZKSmU2VmxSZmhHNXhpdVJZeExwNWNlaTBhY2VkRUtTbXNjRGdoU1RHVE0?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-05T23:40:01+00:00",
-   "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
-   "text": "",
-   "title_th": "Amazon เปิดตัวโมเดล Frontier AI ที่รันบนชิปของตนเอง",
-   "summary_th": "Amazon ได้เปิดตัวโมเดล AI ระดับแนวหน้าตัวใหม่ที่ออกแบบมาให้ทำงานบนชิป Trainium ของบริษัทโดยเฉพาะ ซึ่งอาจส่งผลกระทบต่อความต้องการชิปจาก Nvidia ในอนาคต",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Amazon",
-    "Nvidia"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "1b8b91ba14fb",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSURHX1BjVlh0MmE0VlVhTlNMNjkyaTI2eGFnZFcxRXNkclQ1OXBoSktkbG1KNFNrMTVZY0ZjTHhud3VNWU5nbkVQRldsWXhMQ21McWZFa1FfNzY3SEFUMklwUTUwRkNfWURYT0s1MjFQY1NpQllUQU5PdmgxYnlqdzNEUmFnN0t5WE1VcWE4MW1RT1Q3cEtmWk12SGxKbGZXTHVuX2RiR0FIRkJ4Zmh3SDFmTGZWeGpkcXpOb1M2anTSAcYBQVVfeXFMTUdxMWlxOEFsdEEzNUlJSUcwZF9RY1lodlJxRG16WEtRSFFqbU0xWjNPTDk4UVQ3VXVHM0V4VlpzNVQwVmtNQ09GMlJQREFLWklfQnBudk03QlltRFpJVkg1TkxTdVV2R3ZmZlBfNWVHRTRpek11ZlBxeU9KVDFfdkFwb0hLNkFKZ1J3c2JBSzd6d1E4bDZxYVJjS0RXaldWeW1vcVpQZjQ4UXQyOXJPTW13NHVBUXgwMURGTDJZMl9rMDRwQnZB?oc=5",
-   "source": "TechGig",
-   "published": "2026-12-05T23:32:28+00:00",
-   "title": "DeepSeek proposes three-tier risk framework restricting public downloads of AI models",
-   "text": "",
-   "title_th": "DeepSeek เสนอกรอบความเสี่ยง 3 ระดับเพื่อจำกัดการดาวน์โหลดโมเดล AI",
-   "summary_th": "DeepSeek นำเสนอกรอบการทำงานด้านความปลอดภัยใหม่ที่แบ่งระดับความเสี่ยงเพื่อควบคุมการเข้าถึงและดาวน์โหลดโมเดล AI สู่สาธารณะ",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "DeepSeek"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "5d546e9e786d",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVjlqR2NaMVdmSUxuTTRNeElBbFk1Qmd3bndYd0NsNUx4N3JVZ0w3NVBxc28yaFczSW9tSXh4cWx4Wi0wUlJNRWdfUmE1UnlIYXJBUFh0LVU2dkppNlB5WXNMVUs2R256N1BUT1lwd3lBdUUxLXZpTURidUZBbnpBVklkYi1FX09jSk01YnpXMzV3RHlZdXI2REpWM2NBVFhROWJhLVowS3BMNFEzS1VHVEV4Q19ZdDlBYk03dGJlNWtBb25oZ1Qta20xVHNjQdIBzgFBVV95cUxPVjlqR2NaMVdmSUxuTTRNeElBbFk1Qmd3bndYd0NsNUx4N3JVZ0w3NVBxc28yaFczSW9tSXh4cWx4Wi0wUlJNRWdfUmE1UnlIYXJBUFh0LVU2dkppNlB5WXNMVUs2R256N1BUT1lwd3lBdUUxLXZpTURidUZBbnpBVklkYi1FX09jSk01YnpXMzV3RHlZdXI2REpWM2NBVFhROWJhLVowS3BMNFEzS1VHVEV4Q19ZdDlBYk03dGJlNWtBb25oZ1Qta20xVHNjQQ?oc=5",
-   "source": "TechGig",
-   "published": "2026-12-05T23:25:40+00:00",
-   "title": "Security researcher reveals unpatched Claude exploits amid Anthropic IPO silence",
-   "text": "",
-   "title_th": "นักวิจัยความปลอดภัยเผยช่องโหว่ใน Claude ที่ยังไม่ได้รับการแก้ไข",
-   "summary_th": "มีการเปิดเผยช่องโหว่ในโมเดล Claude ที่ยังไม่ได้รับการแก้ไขจาก Anthropic ท่ามกลางกระแสข่าวลือเกี่ยวกับการเตรียมตัวเข้าสู่ตลาดหลักทรัพย์ของบริษัท",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "a388511cbc44",
-   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-   "source": "Simon Willison",
-   "published": "2026-12-05T23:12:52+00:00",
-   "title": "datasette-llm 0.2a0",
-   "text": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , l",
-   "title_th": "อัปเดต datasette-llm 0.2a0 เพิ่มคำสั่ง LLM ใน Datasette",
-   "summary_th": "การอัปเดต datasette-llm เวอร์ชันล่าสุดช่วยให้ผู้ใช้สามารถเรียกใช้คำสั่ง LLM มาตรฐานผ่าน Datasette ได้โดยตรง ช่วยให้การตั้งค่า API Key และการใช้งานสะดวกยิ่งขึ้น",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [
-    "OpenAI"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "e2171a64ffb5",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1XZHFDMzdVR053c0FJQmJJTlN1X2puamVUcF93NjdnQ0NGdzkxWWxMOTJQQzlBQ1hlWUhfQ3dkd1B4QQ?oc=5",
-   "source": "Digg",
-   "published": "2026-12-05T21:46:37+00:00",
-   "title": "Anthropic says Claude got prompt processing running on AMD chips in about three days",
-   "text": "",
-   "title_th": "Anthropic เผย Claude สามารถรันบนชิป AMD ได้สำเร็จในเวลาเพียง 3 วัน",
-   "summary_th": "Anthropic ประสบความสำเร็จในการปรับแต่งให้ Claude สามารถประมวลผล Prompt บนชิปของ AMD ได้อย่างรวดเร็วภายในเวลาไม่กี่วัน",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic",
-    "AMD"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "94cee7c0585c",
-   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-   "source": "Hacker News",
-   "published": "2026-12-05T21:20:56+00:00",
-   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-   "text": "169 points, 58 comments on Hacker News (https://news.ycombinator.com/item?id=50777949)",
-   "title_th": "บราซิลเรียกเก็บเงินจาก Google กรณีแพทย์ AI ปลอมบน YouTube",
-   "summary_th": "ทางการบราซิลดำเนินการเรียกเก็บค่าปรับจาก Google สืบเนื่องจากปัญหาการแพร่กระจายของเนื้อหาแพทย์ AI ปลอมบนแพลตฟอร์ม YouTube",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Google"
    ],
    "importance": 3,
    "ai": true,

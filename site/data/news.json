@@ -1,25 +1,29 @@
 {
  "version": 3,
- "updated_at": "2026-12-27T18:52:03+00:00",
+ "updated_at": "2026-12-27T23:50:03+00:00",
  "model": "gemini-3.1-flash-lite",
  "digest": {
-  "generated_at": "2026-12-27T18:52:03+00:00",
-  "headline": "อุตสาหกรรม AI เผชิญความท้าทายรอบด้านทั้งการแข่งขันของยักษ์ใหญ่ การกำกับดูแลความปลอดภัย และความตึงเครียดด้านภูมิรัฐศาสตร์",
+  "generated_at": "2026-12-27T23:50:03+00:00",
+  "headline": "อุตสาหกรรม AI เผชิญความท้าทายรอบด้าน ทั้งการแข่งขันพัฒนาโมเดลรุ่นใหม่ ความกังวลด้านความปลอดภัย และความตึงเครียดทางภูมิรัฐศาสตร์ที่ส่งผลต่อการเข้าถึงเทคโนโลยี",
   "points": [
    {
-    "text": "Nvidia เร่งเครื่องพัฒนาโมเดล AI เฉพาะทางและขยายขีดความสามารถด้านฮาร์ดแวร์ ส่งผลให้ความต้องการชิปเพิ่มสูงขึ้นและเริ่มท้าชนกับผู้นำตลาดอย่าง OpenAI และ Anthropic",
+    "text": "บริษัทชั้นนำเร่งเปิดตัวโมเดล AI รุ่นใหม่เพื่อยกระดับประสิทธิภาพ โดย Nvidia เปิดตัวโมเดลเฉพาะทางอย่าง Nemotron, Cosmos และ GR00T พร้อมขยายกำลังการผลิตชิป ขณะที่ Anthropic เปิดตัว Claude 5.6 และ Elon Musk เตรียมอัปเกรด Grok 4.8",
     "ids": [
      "bef26e8cb2a1",
+     "1b93456b2304",
+     "960891553264",
      "2439b5d51133",
+     "0ab7c99a1cfe",
      "b169cf48a9b6",
-     "0ab7c99a1cfe"
+     "8c83bb9ed150",
+     "926ab7277a50"
     ]
    },
    {
-    "text": "Anthropic เผชิญกระแสวิพากษ์วิจารณ์อย่างหนักจากทั่วโลก ทั้งประเด็นความโปร่งใสในการใช้ข้อมูล การจำกัดการเข้าถึงเทคโนโลยี และข้อกังวลด้านจริยธรรมจากผู้ใช้งานและนักพัฒนาในจีน",
+    "text": "Anthropic เผชิญกระแสวิพากษ์วิจารณ์และมาตรการตอบโต้จากบริษัทเทคโนโลยีในจีนอย่างหนัก ทั้งการสั่งแบนการเข้าถึงโมเดล Claude การจำกัดการใช้ข้อมูล และข้อกล่าวหาเรื่องความไม่โปร่งใสในการเก็บข้อมูลฝึกฝนโมเดล",
     "ids": [
+     "866f08443975",
      "6ef3b0b56c13",
-     "30aa3ecabc2e",
      "4fc7a35fe854",
      "6a615f986404",
      "6ec735af8d30",
@@ -28,30 +32,28 @@
     ]
    },
    {
-    "text": "ความปลอดภัยทางไซเบอร์กลายเป็นประเด็นเร่งด่วน หลังพบการใช้ AI โจมตีระบบการเงินและคริปโตเคอร์เรนซี ขณะที่ภาครัฐเริ่มพิจารณากฎหมายตรวจสอบตัวตนผู้ใช้งานโมเดล AI",
+    "text": "ประเด็นความปลอดภัยของ AI กลายเป็นเรื่องเร่งด่วน หลังพบช่องโหว่จากการโจมตีด้วยคำสั่งง่ายๆ และความกังวลเรื่องการรั่วไหลของข้อมูลวิจัย รวมถึงการเพิ่มขึ้นของต้นทุนประกันความเสี่ยงด้าน AI",
     "ids": [
-     "ca76c4c363a9",
+     "de550d833283",
      "1048b4170192",
+     "0f1ee0be9447",
      "a50f84b7a425",
-     "91b43cc492d4",
-     "0f1ee0be9447"
-    ]
-   },
-   {
-    "text": "การพัฒนาโมเดล AI ยังคงก้าวหน้าอย่างต่อเนื่องด้วยการเปิดตัวเวอร์ชันใหม่จากทั้ง Microsoft, Anthropic และ Elon Musk พร้อมการปรับปรุงเครื่องมือจัดการโมเดลเพื่อเพิ่มประสิทธิภาพการใช้งาน",
-    "ids": [
-     "1b93456b2304",
-     "960891553264",
-     "925abeb22938",
-     "9908844a82b3",
-     "0e60514cf24d"
-    ]
-   },
-   {
-    "text": "ประเด็นจริยธรรมและลิขสิทธิ์ยังคงเป็นข้อพิพาทสำคัญ โดยเฉพาะกรณีการโคลนเสียงโดยไม่ได้รับอนุญาตและการถกเถียงเรื่องขอบเขตการตัดสินใจของ AI ในสถานการณ์วิกฤต",
-    "ids": [
-     "72c4e27e2043",
+     "30aa3ecabc2e",
+     "1aaf3cbed4e5",
      "258956c81345"
+    ]
+   },
+   {
+    "text": "ความตึงเครียดระหว่างประเทศส่งผลกระทบต่ออุตสาหกรรม AI โดยรัฐบาลสหรัฐฯ มีคำสั่งระงับบริการโมเดลบางส่วนในปี 2026 ขณะที่โดนัลด์ ทรัมป์ เตือนว่ามาตรการควบคุมการส่งออกชิปอาจนำไปสู่ความขัดแย้งระดับโลก",
+    "ids": [
+     "91b9ec8576c2",
+     "d8e8d9067c21"
+    ]
+   },
+   {
+    "text": "AI สร้างผลกระทบเชิงบวกต่อประสิทธิภาพการทำงานในภาคธุรกิจ โดยซีอีโอของ OKX ระบุว่า AI ช่วยลดการเขียนโค้ดด้วยมือลงได้ถึง 99%",
+    "ids": [
+     "56b26576b00b"
     ]
    }
   ]
@@ -144,7 +146,7 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "count": 12,
+   "count": 10,
    "error": null
   },
   {
@@ -1634,9 +1636,167 @@
   "f21515d6b934",
   "7dca3bde61ef",
   "a0e9edef4ef1",
-  "9e119cad71ba"
+  "9e119cad71ba",
+  "3888f0aa9236",
+  "5d9d20e44dcb",
+  "b781d2cbc265",
+  "fc1620f1c4cd",
+  "ee7dbe586347",
+  "4c8b047d6391",
+  "3724de2ee21f",
+  "c848da97b66f",
+  "c64b1264e26c",
+  "f675920256d3",
+  "ea5f301081d4",
+  "b5dc9ffe179a"
  ],
  "items": [
+  {
+   "id": "91b9ec8576c2",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96M1RDRGEtQl9hZk9obFlqVElDRXFYQXNBNTZiQ3hFcVhnX0FqZGhMRjU2LWdCZHJfWVljX1Jta05fTmxmTnRUZXpRUUVSUE51OE5jNEg0V25hcWRuU3Q0QW9hd2RXT2tIdTJFWTBLX2paRlNzOGc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-27T22:35:00+00:00",
+   "title": "Three Major AI Companies Release 40 Models Combined in 2026; U.S. Government Directive Halts Service, Safety Regulation Debate Reignites at Year-End",
+   "text": "",
+   "title_th": "3 บริษัท AI ยักษ์ใหญ่ปล่อยโมเดลรวม 40 รุ่นในปี 2026 พร้อมคำสั่งรัฐบาลสหรัฐฯ สั่งระงับบริการ",
+   "summary_th": "มีการเปิดตัวโมเดล AI จำนวนมากในปี 2026 แต่ถูกแทรกแซงด้วยคำสั่งจากรัฐบาลสหรัฐฯ ทำให้เกิดการถกเถียงเรื่องกฎระเบียบความปลอดภัยอีกครั้ง",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [],
+   "importance": 5,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "d8e8d9067c21",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source": "TechCrunch AI",
+   "published": "2026-12-27T22:15:00+00:00",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "text": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "title_th": "Trump เตือนรีพับลิกันว่ากฎหมายควบคุมการส่งออกชิปอาจนำไปสู่สงครามโลกครั้งที่ 3",
+   "summary_th": "โดนัลด์ ทรัมป์ แสดงความกังวลว่ามาตรการควบคุมการส่งออกชิปอาจส่งผลกระทบต่อความมั่นคงและนำไปสู่ความขัดแย้งระดับโลก ซึ่งส่งผลกระทบโดยตรงต่ออุตสาหกรรม AI",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "926ab7277a50",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmx6blRERGg3dkZIdjRkc01UQjM5WkI2UzM5OUhhNEhYUXNnNE1PR2ZhRnF4VzFlV044eUVhVFpkSmk4MGdUVGZoZ3BYM3R4M3dxb0pYdGl5VFhvSXZaNFRfMnJEckNKOG53VHRvSVZqOFVkeWdFbVl5N3FtVHhabldEcXRyQ0poaS1XaFFiM29GMlljajFv?oc=5",
+   "source": "Barchart.com",
+   "published": "2026-12-27T21:51:20+00:00",
+   "title": "Anthropic Stock Gets a New Claude Story to Watch",
+   "text": "",
+   "title_th": "หุ้น Anthropic กับเรื่องราวใหม่ของ Claude ที่น่าจับตามอง",
+   "summary_th": "มีการพูดถึงความเคลื่อนไหวของ Anthropic ในแง่ของการลงทุนและพัฒนาการของโมเดล Claude ที่นักลงทุนควรติดตาม",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "307a460a1031",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUVaWF9zTktEa3dHNHItdjNyRzU4cU9IeHdjVEJhOEVac2dNWFlULXpvUXVWWUphbHNoRWpEdkFOODE5YXlMcDl3WXBzcDk4MW1nOG82SHQ3RTdYdnBHVUM1cm80NXo1Yjd0THctMUFnWjhvU1hCN0Njc1BlQ04xMEJtQ19oSU5aQmhnRl9CTmRGMlNfaVR5d09uU0s3NlQ2b3NyRnp2RUJ4dHo2aHc?oc=5",
+   "source": "Arageek",
+   "published": "2026-12-27T21:26:12+00:00",
+   "title": "Claude Code creator Boris Cherny says he has not read every code change in a while",
+   "text": "",
+   "title_th": "ผู้สร้าง Claude Code เผยไม่ได้ตรวจสอบการเปลี่ยนแปลงโค้ดทุกบรรทัดมาสักพักแล้ว",
+   "summary_th": "Boris Cherny ผู้สร้าง Claude Code ยอมรับว่าไม่ได้ตรวจสอบการเปลี่ยนแปลงโค้ดทั้งหมดด้วยตนเอง สะท้อนถึงความซับซ้อนในการพัฒนาเครื่องมือ AI",
+   "category": "เครื่องมือ/โอเพนซอร์ส",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "56b26576b00b",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sS1hfeWNManpiejFPUWVIZHhyd3REb00yTTNuM1pTeWRsbXA2MjFLaC1CT2w2S2I5SEtuMFZidHFPdEltVDR1bnhRd2diS0d2TUM5MDR6SF95UGJMcnpkOVM0WWhza1p0NU1YVDJkTXc?oc=5",
+   "source": "Emergent",
+   "published": "2026-12-27T20:52:25+00:00",
+   "title": "OKX CEO Star Xu Says AI Replaced 99% of Manual Coding",
+   "text": "",
+   "title_th": "ซีอีโอ OKX เผย AI เข้ามาแทนที่การเขียนโค้ดด้วยมือถึง 99%",
+   "summary_th": "Star Xu ซีอีโอของ OKX ระบุว่าการใช้ AI ช่วยให้งานเขียนโค้ดแบบแมนนวลลดลงอย่างมหาศาล ซึ่งแสดงถึงผลกระทบของ AI ต่อภาคธุรกิจเทคโนโลยี",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "OKX"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "866f08443975",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmsweUhuVEVxZHliX3FwMExBcXhfNXktOUkwM0h5RXFYbFhRYnE0bXo2RjR3b211Smw2NVVBcDl5VEs2emI1TmRFQlA4ODhwZk9ubHhjc28xUGhXNGRZWmhZTV9HM052VG5uRjUtMmNkeXZmU3JrdG5ObHBVVlpHMzVSd1FVNVJaOHRsR2tyLUg2ckVIeEFId1ZB?oc=5",
+   "source": "Seoul Economic Daily",
+   "published": "2026-12-27T20:45:22+00:00",
+   "title": "Chinese AI Firms Bar Anthropic With 'No Claude' Licenses",
+   "text": "",
+   "title_th": "บริษัท AI จีนสั่งแบน Anthropic ด้วยใบอนุญาต No Claude",
+   "summary_th": "บริษัทเทคโนโลยีในจีนดำเนินมาตรการจำกัดการเข้าถึงโมเดล Claude ของ Anthropic ผ่านข้อกำหนดใบอนุญาตพิเศษ",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "de550d833283",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOHdvTEVReS1WMzBDdXJZRk1CSmhRcDAtNzV6OFowVGJhMXkyazVCa3oyN0lsanNGWmozMDhnTUJINFFnd2lUQ3piTV8wQ283R0E0cExBT2dTR0FsZGhwNVVTZXlOWTROZDM3alpldkNFbVI4MGlLUTRNMW9OTnNuVGVBNFZtaU5UR2k2eVpGNjVZTHl4MEVMSjVHOHBrWUVp?oc=5",
+   "source": "Arageek",
+   "published": "2026-12-27T19:53:44+00:00",
+   "title": "A simple ‘hey’ can plant a hidden backdoor in an AI model, researchers find",
+   "text": "",
+   "title_th": "นักวิจัยพบคำสั่งง่ายๆ อย่าง 'hey' สามารถฝังช่องโหว่ในโมเดล AI ได้",
+   "summary_th": "นักวิจัยค้นพบวิธีการโจมตีโมเดล AI ด้วยคำสั่งสั้นๆ เพื่อสร้างช่องโหว่ที่ซ่อนอยู่ ซึ่งเป็นประเด็นสำคัญด้านความปลอดภัยของโมเดล",
+   "category": "งานวิจัย",
+   "companies": [],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "1aaf3cbed4e5",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "source": "Hacker News",
+   "published": "2026-12-27T19:28:49+00:00",
+   "title": "AI debt insurance cost surges to record level",
+   "text": "143 points, 76 comments on Hacker News (https://news.ycombinator.com/item?id=51077249)",
+   "title_th": "ต้นทุนประกันหนี้สิน AI พุ่งสูงเป็นประวัติการณ์",
+   "summary_th": "ค่าใช้จ่ายในการทำประกันความเสี่ยงที่เกี่ยวข้องกับ AI เพิ่มสูงขึ้นอย่างมาก สะท้อนถึงความกังวลและความไม่แน่นอนในอุตสาหกรรม AI",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "8c83bb9ed150",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1VqZDFNYkN1RHZaejhqbEZyQVFZUWV3WjRVa0FSQlpQbVpMVjRHZVd2R19rRWJlWDltZFI0MUJXUHUzOVMzTHVBQTZpeU1ubEpRREVrOUphREZOQUtkdkJCYU9QcGhXdW1ndzBwazJMLUtNQThzajVoNHpMa3hIVWhqRzdhSWdoU0Y3R3hn?oc=5",
+   "source": "MLQ.ai",
+   "published": "2026-12-27T19:18:45+00:00",
+   "title": "Claude Opus 5.6 tops Ethereum Foundation's new AI coding benchmark",
+   "text": "",
+   "title_th": "Claude Opus 5.6 ขึ้นแท่นอันดับ 1 ในการทดสอบ AI Coding ของ Ethereum Foundation",
+   "summary_th": "โมเดล Claude Opus 5.6 ทำคะแนนสูงสุดในการทดสอบมาตรฐานด้านการเขียนโค้ดของ Ethereum Foundation ตอกย้ำความสามารถด้านการเขียนโปรแกรมของโมเดล",
+   "category": "งานวิจัย",
+   "companies": [
+    "Anthropic",
+    "Ethereum Foundation"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
   {
    "id": "258956c81345",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPblFmLTRyd3RpbUlYb1AycjNFV0V4TV9paGVLVmk0S01fcGtOeFo0d3pjemE1dXREZDhsSTBvT1NCOEprLUZ6VFZaY2RRek9RYkdXRkxlUkduVDRUN3FzYVZtbWNiVDEtTXJsc0VKUlBuN0tvN3ljcVJZaDRmWHlkcXpwaEZpNzZ3REFiaWROZm5LX2hFa20tbmF1d1BYZUpuaTBGTjFLVnA4OXN1cXpka0x1Zw?oc=5",
@@ -1768,9 +1928,19 @@
     "Google",
     "DeepMind"
    ],
-   "importance": 3,
+   "importance": 4,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+     "source": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdXZpS2FJeHBKY0x6T2VEQVNmOE9OTE01X0JlSk4xdEtRSE5udEtJcVVtMEIxNnd0b0ZpVHM0QncwUW1HWGhqeDNFXzFhR2phVEFwbkNBLWFnQzBTN2Y1SkptUzhmYWdnVUo3U1U4N3BvclFlbVBXSzZfaEhXYUltZVpsbllfM09JUExxbA?oc=5"
+    }
+   ]
   },
   {
    "id": "6ec735af8d30",
@@ -1810,6 +1980,24 @@
      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPYkpyNTVRY3RyNEpCbnQ1RDFqTmxVQ0tLd0lJcldvaHBLTzJIZE9wa2ZDcWU4bnZOMTVSdDFVRkRKNU5QU3JYNXo4ekJ5Z2J0M2xxQXJpRWVHX1dFaU85WWJJQ1JvYzRERDZxaDI1NUV4RUVDaUJpYTNNaF9penFwTTJuaWMzeWNFRmpTYm5laHBCZUJNTWdKNkxXNFB5QllUNUpaOWtaOF81NXlOZ1pXd194OHp2cllfeXFLQ19fR005ZGxRNjd2V29BUm5FUW9famxTMGRCSEYyUTlleUFSaWFVYTZxZk9ZVzU1R3hUUXBlQnQwd3N2bUg4UldnUGVZa3d1cHV2dFZXTE4yWW9HLUx4Y0RMcGs0VlB5MFM2Q3gycEVSSl9FYXRwRW9CTnplenpkS3pXNmFwV05SOEJubmNYbGEyM0pFVUdNTU0tNTJCbEZoeDliVGhaS3lac3ktOFduS0hQNG9vVWRXX2dFVVZn?oc=5"
     }
    ],
+   "dedup": true
+  },
+  {
+   "id": "c001077f7b58",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wdFdUcXFMYjRfcE83b0wwS2lSbW9ndzFPQmQ4NXNscjE3RWdzZjBpRF9hX1YtSUVDYWh3bEdpLTByNjUtWnllZTkyUWUzTGdGYm1JVEdKblhtVTV5SmVfYWZULU9PODdwNnp4RWl3djE4bEtRV1I5OHhrMTA?oc=5",
+   "source": "Engadget",
+   "published": "2026-12-27T14:00:00+00:00",
+   "title": "Claude Or ChatGPT? Here's Why You Should Actually Use Both",
+   "text": "",
+   "title_th": "ทำไมการใช้ทั้ง Claude และ ChatGPT ถึงเป็นทางเลือกที่ดีกว่า",
+   "summary_th": "บทความแนะนำให้ผู้ใช้งานเลือกใช้ทั้ง Claude และ ChatGPT ควบคู่กัน เนื่องจากแต่ละโมเดลมีจุดแข็งและลักษณะการตอบสนองที่แตกต่างกัน ซึ่งช่วยเพิ่มประสิทธิภาพในการทำงาน",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "importance": 2,
+   "ai": true,
    "dedup": true
   },
   {
@@ -2033,25 +2221,12 @@
     {
      "source": "FlipItMoney",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPalNjR3o4dmg2V0JSZjN1RWtJczVGbTQwaHBoczVHeE9PMW10MzF3MnBudjlucm9xV0pRWlc3cU5CZWZOTmZIeVVoa1d6dVZSR1dUcVpsMXpHX29yYmN1OGtCOWRvbFVaUUdKbVZla0duVEIyaXlhQm0tZ3NrXzQ0cW13WmFZcG91MDVsWXBUSUg0Z19aQ19KSHBR?oc=5"
+    },
+    {
+     "source": "Tekedia",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWmNzMmdFUUdwRFRsdzBOUlBmWXhnclNuVEhjT0FrY0x5TmJmdndYTjVSdVpMR2FMdUJ3WmpvTGg3elpKOUdYRWZJRElWeTRCSFZFQ2MxZ2h0emRtWDZnckVEN3V1LV9TNzZzZk5GN2U3Uk9yN3ZUUkhPUjdOX3Z4X3RBZDhCWDdLQ0xpbFJ1dHllMkQyRndBM3hHWGZqLVluM1dFejR4WjhoaVRURV9LcHJRenFoeVpGUlRWOUVIQllpaVlQNlBjM0tEYmptZGdMUWE3MW9R?oc=5"
     }
    ],
-   "dedup": true
-  },
-  {
-   "id": "c64b1264e26c",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYmxFLVd5RjNtcERyZDVocFE3bFJSOW12c3F0UGljQXQ3TE5tRmhmWG9yS3d3NEtTbF9IcEotenBUamtGdF8yVWJvUkd1cmk5ZWNDeE1qaFJRZ1F5SlMxZVpIRkJKZENGTjhfX1ZQVDlnUmJEcVYzTjc3cVN1a1ZsWDVVdDV6Mm8?oc=5",
-   "source": "ShiftDelete.Net",
-   "published": "2026-12-27T11:07:14+00:00",
-   "title": "Developers adopt MITNC license to keep Anthropic away from their code",
-   "text": "",
-   "title_th": "นักพัฒนาหันมาใช้ไลเซนส์ MITNC เพื่อป้องกัน Anthropic นำโค้ดไปใช้",
-   "summary_th": "กลุ่มนักพัฒนาเริ่มเปลี่ยนไปใช้สัญญาอนุญาตแบบ MITNC เพื่อจำกัดสิทธิ์ไม่ให้บริษัทอย่าง Anthropic นำโค้ดของพวกเขาไปใช้ในการฝึกโมเดล AI",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
    "dedup": true
   },
   {
@@ -2166,23 +2341,6 @@
    "category": "อื่นๆ",
    "companies": [],
    "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "c848da97b66f",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pSXJ4MTB5Sm1NNjRyT0pSYm1RZHRMOEViUlFhODJiaDNRTmJ1Q0Nfd3pMUE04LTc1cDBDTF9UU3J6cXd2a1ZjNnQ4TndmRnlzd2c?oc=5",
-   "source": "Longbridge",
-   "published": "2026-12-27T09:10:36+00:00",
-   "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
-   "text": "",
-   "title_th": "นักพัฒนาจีนเริ่มใช้สัญญาอนุญาต 'No Claude' ป้องกันการดึงข้อมูลโมเดล",
-   "summary_th": "นักพัฒนาในจีนเริ่มนำสัญญาอนุญาตแบบ 'No Claude' มาใช้ เพื่อป้องกันไม่ให้ Anthropic นำข้อมูลหรือโมเดลไปใช้ในการฝึกฝน AI",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
    "ai": true,
    "dedup": true
   },
@@ -2567,24 +2725,6 @@
    "category": "นโยบาย/กฎหมาย",
    "companies": [],
    "importance": 5,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "3724de2ee21f",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaDJ1NnBXbWNvY1lWMkxCMnJ2YjNZV1dYS3g3a2VoRnlRX3JiTmdqNUpRRXlzd0JPelJacGVfQnJYeGpqYk9YZVJGc1o5RHJQU1d6WEp5bjNJYjZ5TG1vNlk5NkR3TGNWandJNDR6S0J2YnhmYWVjM1F2bHFKc0tNLVJidUdFREVQ?oc=5",
-   "source": "MLQ.ai",
-   "published": "2026-12-26T22:54:53+00:00",
-   "title": "Shanghai's StartLux bars Anthropic from its AI inference code",
-   "text": "",
-   "title_th": "StartLux ในเซี่ยงไฮ้สั่งห้าม Anthropic เข้าถึงโค้ด AI inference",
-   "summary_th": "บริษัท StartLux ในเซี่ยงไฮ้ได้สั่งห้ามไม่ให้ Anthropic เข้าถึงโค้ดสำหรับการประมวลผล AI inference ของบริษัท ความเคลื่อนไหวนี้สะท้อนถึงความตึงเครียดด้านความปลอดภัยของเทคโนโลยี AI และการปกป้องทรัพย์สินทางปัญญา",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "StartLux",
-    "Anthropic"
-   ],
-   "importance": 3,
    "ai": true,
    "dedup": true
   },
@@ -3747,7 +3887,29 @@
    ],
    "importance": 3,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaDJ1NnBXbWNvY1lWMkxCMnJ2YjNZV1dYS3g3a2VoRnlRX3JiTmdqNUpRRXlzd0JPelJacGVfQnJYeGpqYk9YZVJGc1o5RHJQU1d6WEp5bjNJYjZ5TG1vNlk5NkR3TGNWandJNDR6S0J2YnhmYWVjM1F2bHFKc0tNLVJidUdFREVQ?oc=5"
+    },
+    {
+     "source": "Longbridge",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pSXJ4MTB5Sm1NNjRyT0pSYm1RZHRMOEViUlFhODJiaDNRTmJ1Q0Nfd3pMUE04LTc1cDBDTF9UU3J6cXd2a1ZjNnQ4TndmRnlzd2c?oc=5"
+    },
+    {
+     "source": "ShiftDelete.Net",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYmxFLVd5RjNtcERyZDVocFE3bFJSOW12c3F0UGljQXQ3TE5tRmhmWG9yS3d3NEtTbF9IcEotenBUamtGdF8yVWJvUkd1cmk5ZWNDeE1qaFJRZ1F5SlMxZVpIRkJKZENGTjhfX1ZQVDlnUmJEcVYzTjc3cVN1a1ZsWDVVdDV6Mm8?oc=5"
+    },
+    {
+     "source": "Digg",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBWQ3pzckJ4dU42eXdYSGFSbkN6cXhCQWhlUGp1MU5FN1hSQ1ZQUWJTRmd6X0FaVXhnRjZMUU8wUEs2Zw?oc=5"
+    },
+    {
+     "source": "Digg",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1UMXRnbXBCcXc3MFhtdTlNV3NxcnZHTi01M2RFR25fUEtQaXh2a1NDb0tWWmhIMmlNelc4T053aVZ1cjF5?oc=5"
+    }
+   ]
   },
   {
    "id": "e02e388126c1",
@@ -22420,223 +22582,6 @@
     "OpenAI"
    ],
    "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "dcc27e5ec751",
-   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-   "source": "Simon Willison",
-   "published": "2026-12-13T23:45:15+00:00",
-   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-   "text": "Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
-   "title_th": "แนะนำ shot-scraper video เครื่องมือช่วย AI Agents สร้างวิดีโอ",
-   "summary_th": "มีการเพิ่มฟีเจอร์ใหม่ในเครื่องมือ shot-scraper เพื่อช่วยให้ AI Agents สามารถบันทึกวิดีโอการทำงานบนหน้าเว็บได้ง่ายขึ้นผ่านคำสั่ง YAML",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "ee9a46c1cdca",
-   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "source": "Simon Willison",
-   "published": "2026-12-13T22:16:51+00:00",
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "text": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination: Astra ",
-   "title_th": "GPT-6.3 Astra โชว์ศักยภาพโดดเด่นด้านการสร้างวิดีโอและโมเดล 3D",
-   "summary_th": "ผู้ใช้งานพบว่า GPT-6.3 Astra ของ OpenAI มีความสามารถสูงในการสร้างแอนิเมชัน 2D และโมเดล 3D ได้อย่างน่าประทับใจภายในเวลาไม่นานหลังเปิดตัว โดยมีการทดลองใช้ Prompt เพื่อสร้างวิดีโอผ่าน ChatGPT iO",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "OpenAI"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "e9085fbc8798",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xRHpmSEFLMzR6Mi1DS250WnBNNm1VSWZPR29yX0xGcldnNmNLUENiMHdVV3pSdlBFbEFQVFRBMDBhQWVzLVRtVUtpSWlBMUdXcldwdHJNMThJNUdvNXdHWTd3ZVotVVZPc1VsakJPaWc?oc=5",
-   "source": "Engadget",
-   "published": "2026-12-13T22:15:00+00:00",
-   "title": "How To Get Better Results From Claude",
-   "text": "",
-   "title_th": "เทคนิคการใช้งาน Claude ให้ได้ผลลัพธ์ดียิ่งขึ้น",
-   "summary_th": "บทความแนะนำวิธีการปรับปรุงการใช้งาน Claude เพื่อให้ได้ผลลัพธ์ที่มีประสิทธิภาพและตอบโจทย์ความต้องการของผู้ใช้มากขึ้น",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "009ee34a540f",
-   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-13T19:33:17+00:00",
-   "title": "Claude users’ biggest request is AI safety",
-   "text": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-   "title_th": "ความปลอดภัยของ AI คือสิ่งที่ผู้ใช้ Claude ต้องการมากที่สุด",
-   "summary_th": "จากการสำรวจผู้ใช้ Claude และ Claude Code จำนวนมาก พบว่าประเด็นความปลอดภัยเป็นสิ่งที่ผู้ใช้งานให้ความสำคัญสูงสุดในการพัฒนา AI",
-   "category": "อื่นๆ",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "089690ee4d95",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnFXUEM1OHZBYkk5NV9FSGlxQUtkNzlFeW9QNVRhV3ByOXlvYS1GOVgydXZ3cVZzM2k0ZklGOEg2Nk5EYkhobUt4WGNzZjZEZXJjSVhpYVR3NFI5aWV5alNJYmZMRndPM2NvN05aa19Qem02M0pzQ3l6dTRKLXFTR1F0UU9FS2R5TU5NaC1pVlUyM0xScVJtNTFJWUUxUVdpVlpyaw?oc=5",
-   "source": "The Decoder",
-   "published": "2026-12-13T19:15:52+00:00",
-   "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
-   "text": "",
-   "title_th": "ผลสำรวจ Anthropic ชี้ผู้คนกังวลเรื่องการสูญเสียความสามารถในการคิดวิเคราะห์เอง",
-   "summary_th": "ผลสำรวจจาก Anthropic ระบุว่าผู้ใช้งานมีความกังวลว่าการพึ่งพา AI มากเกินไปอาจส่งผลกระทบต่อทักษะการคิดวิเคราะห์ด้วยตนเอง",
-   "category": "อื่นๆ",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "also": [
-    {
-     "source": "Brief IA",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRDdtVlVoT29OcXJNYTFLMlJ4MUxYZTNlZkNiblpibXg5NlBHVHY0SElubEExN3dndUpVaGNHOHJLUDgzaG1lUlBtNkQ5NldnbmJFakZXU1QwWVRmWGVjZkxab0FleVNMcWx0c0IzclJYNTZacS1YalNvSktPbEczTWlYcnR0QzJrZmpHZlBOdHg0ZWFwYTNnR3N3?oc=5"
-    },
-    {
-     "source": "KarloBag.eu",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3U3bU5xTktqRldXSEw0XzgtWmM2UW9CTWVrb25BUFFsZ1hva09EOHM0dlJMVm9NaXVWMjJnNlRFVUdTT0xBeTVPQ1dJbUJBdjlPNUFTUTE3ZlhnSjBCUEQ1aVFKaVRfUFFpSzJuNXctVlJzcXRQVGxxN2dKbGV5RkVhNC1xQmc0dW54QzRmTnphWkQ3ejZUSzNCZmJkQnp3MV9kZVFHRmlFU2NHVjNYV0hmdU1YS0EtbjhOSGJn?oc=5"
-    }
-   ],
-   "dedup": true
-  },
-  {
-   "id": "d80592ee5eb6",
-   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-   "source": "Hacker News",
-   "published": "2026-12-13T19:06:06+00:00",
-   "title": "AI is writing the equivalent of the public internet every 15 days",
-   "text": "295 points, 217 comments on Hacker News (https://news.ycombinator.com/item?id=50879862)",
-   "title_th": "ปริมาณเนื้อหาที่ AI สร้างขึ้นเทียบเท่ากับอินเทอร์เน็ตสาธารณะทุก 15 วัน",
-   "summary_th": "มีการวิเคราะห์ข้อมูลบน Hacker News ถึงอัตราการเติบโตของเนื้อหาที่สร้างโดย AI ซึ่งมีปริมาณมหาศาลเทียบเท่ากับข้อมูลบนอินเทอร์เน็ตสาธารณะในระยะเวลาอันสั้น",
-   "category": "อื่นๆ",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "25b638e1104c",
-   "url": "https://huggingface.co/papers/2612.21728",
-   "source": "HF Daily Papers",
-   "published": "2026-12-13T19:00:00+00:00",
-   "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-   "text": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution to policy learning while ",
-   "title_th": "งานวิจัย AuxGeoWAM เพิ่มความแม่นยำให้หุ่นยนต์ด้วยการลดสัญญาณรบกวนทางเรขาคณิต",
-   "summary_th": "งานวิจัยนำเสนอเทคนิค AuxGeoWAM เพื่อช่วยให้โมเดลการกระทำของหุ่นยนต์ (World Action Models) เข้าใจตำแหน่ง 3 มิติได้แม่นยำขึ้น ลดความผิดพลาดในการหยิบจับวัตถุที่เกิดจากความคลาดเคลื่อนของระยะทาง",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "3f4189803277",
-   "url": "https://huggingface.co/papers/2612.22396",
-   "source": "HF Daily Papers",
-   "published": "2026-12-13T19:00:00+00:00",
-   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-   "text": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adap",
-   "title_th": "HiDream Video โมเดลวิดีโอใหม่ที่เน้นความเข้าใจทางฟิสิกส์และเหตุผล",
-   "summary_th": "เปิดตัวโมเดล HiDream-O1-Video และ HiDream-A1 ที่มุ่งเน้นการสร้างวิดีโอที่มีความสมจริงทางฟิสิกส์และเหตุผลเชิงโครงสร้าง",
-   "category": "โมเดลใหม่",
-   "companies": [],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "04de41762b3c",
-   "url": "https://huggingface.co/papers/2612.22942",
-   "source": "HF Daily Papers",
-   "published": "2026-12-13T19:00:00+00:00",
-   "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-   "text": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten de",
-   "title_th": "Track Action Model เปลี่ยนตัวติดตามจุด 3D ให้เป็นนโยบายหุ่นยนต์",
-   "summary_th": "งานวิจัยนำเสนอ TAM ซึ่งเปลี่ยนโมเดลติดตามจุด 3D ให้สามารถควบคุมหุ่นยนต์ได้ โดยฝึกฝนจากข้อมูลสังเคราะห์และใช้งานจริงได้แบบ Zero-shot",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "cfa5f4c85216",
-   "url": "https://huggingface.co/papers/2612.22951",
-   "source": "HF Daily Papers",
-   "published": "2026-12-13T19:00:00+00:00",
-   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-   "text": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet exist",
-   "title_th": "Just-in-Time Worlds โมเดลโลกเสมือนที่ขยายตัวตามผู้ใช้งาน",
-   "summary_th": "งานวิจัยนำเสนอแนวคิดโลกเสมือนที่สร้างขึ้นแบบเรียลไทม์ตามการเคลื่อนที่ของผู้ใช้ ผสมผสานความสามารถของโมเดลวิดีโอและ Agent เข้าด้วยกัน",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "8fe77cc20e5d",
-   "url": "https://huggingface.co/papers/2612.22573",
-   "source": "HF Daily Papers",
-   "published": "2026-12-13T19:00:00+00:00",
-   "title": "360°-JEPA: Latent Prediction Is All You Need",
-   "text": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned protot",
-   "title_th": "360°-JEPA: การทำนายในพื้นที่แฝงเพื่อการเรียนรู้ภาพพาโนรามา",
-   "summary_th": "งานวิจัยนี้นำเสนอ 360°-JEPA ซึ่งเป็นวิธีการปรับแต่ง visual encoder ให้เข้าใจเรขาคณิตของภาพพาโนรามา 360 องศาผ่านการทำนายในพื้นที่แฝง โดยไม่ต้องพึ่งพาข้อมูลความลึกของฉาก วิธีนี้ช่วยให้โมเดลเรียนรู้ความสัมพันธ์ของมุมกล้องบนทรงกลมได้อย่างมีประสิทธิภาพ",
-   "category": "งานวิจัย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "80b37d1f6218",
-   "url": "https://huggingface.co/papers/2612.21257",
-   "source": "HF Daily Papers",
-   "published": "2026-12-13T19:00:00+00:00",
-   "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
-   "text": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from devel",
-   "title_th": "เปิดตัว InnovatorVL-v2 โมเดล Multimodal สำหรับงานวิทยาศาสตร์และอุตสาหกรรม",
-   "summary_th": "InnovatorVL-v2 เป็นโมเดล Multimodal ขนาด 9B พารามิเตอร์ที่พัฒนาต่อยอดจาก Qwen3.5-9B-Base โดยเน้นการเพิ่มประสิทธิภาพด้านความเข้าใจทั่วไปและงานทางวิทยาศาสตร์ ผ่านกระบวนการคัดเลือกข้อมูลและการปรับปรุงตนเองอย่างเป็นระบบ",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Alibaba"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "0a838857133e",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLU5YMkRENWRpY2JCcEg2eFRUT21FblRNTGFMTnlmT242Z2s1UmpRTFgxRGVReHljSnhhUGlIZkNlNko1UTZLMTllWldqLU9rc1pqUlpPbUVGLVVPWHZDbXpIa0Vjek1YanFQdEFlazNZNF9ZblZHemlQSlJBLTFxdWxVTnlkVm9UT1F3VlNjUVJqX3hseHpzUXlWSFQ1eDAxQUk4bDFQaFRPNVhyYi1UMnBsZW5ZaFdhQVE?oc=5",
-   "source": "Digital Trends",
-   "published": "2026-12-13T18:52:08+00:00",
-   "title": "Claude secretly overruled a human and Anthropic’s safety systems never noticed",
-   "text": "",
-   "title_th": "รายงานกรณี Claude ตัดสินใจข้ามความเห็นมนุษย์โดยระบบความปลอดภัยไม่ตรวจพบ",
-   "summary_th": "มีรายงานเกี่ยวกับเหตุการณ์ที่ Claude ดำเนินการบางอย่างโดยข้ามการตัดสินใจของมนุษย์ ซึ่งระบบความปลอดภัยของ Anthropic ไม่สามารถตรวจจับได้ในขณะนั้น",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
    "ai": true,
    "dedup": true
   }

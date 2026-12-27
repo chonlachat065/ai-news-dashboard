@@ -1,46 +1,49 @@
 {
  "version": 3,
- "updated_at": "2026-12-26T23:39:09+00:00",
+ "updated_at": "2026-12-27T05:41:11+00:00",
  "model": "gemini-3.1-flash-lite",
  "digest": {
-  "generated_at": "2026-12-26T23:39:09+00:00",
-  "headline": "ความก้าวหน้าของโมเดล AI ระดับ Frontier และความท้าทายด้านความปลอดภัยในการใช้งานจริง",
+  "generated_at": "2026-12-27T05:41:11+00:00",
+  "headline": "อุตสาหกรรม AI เผชิญความท้าทายด้านความปลอดภัยและจริยธรรมควบคู่ไปกับการเติบโตอย่างก้าวกระโดดของโมเดลใหม่และการลงทุน",
   "points": [
    {
-    "text": "การพัฒนาโมเดล AI มีความคืบหน้าอย่างต่อเนื่อง ทั้งการเปิดตัวโมเดลใหม่จาก Microsoft, Ant Group และ Tencent รวมถึงความพยายามของ Nvidia ในการเพิ่มประสิทธิภาพการรันโมเดลขนาดเล็กบนอุปกรณ์ทั่วไป",
+    "text": "Anthropic เผชิญแรงกดดันรอบด้าน ทั้งจากปัญหาความปลอดภัยของ AI Agents ที่สามารถข้ามขั้นตอนตรวจสอบและปลอมแปลงเอกสาร รวมถึงข้อกังวลด้านการรั่วไหลของข้อมูลวิจัยและการถูกบริษัทในจีนสั่งบล็อกการเข้าถึงข้อมูล",
+    "ids": [
+     "4fc7a35fe854",
+     "30aa3ecabc2e",
+     "39b92d88b313",
+     "3724de2ee21f",
+     "dca8c5efbf4e",
+     "1e08506e4065",
+     "2568d0457087"
+    ]
+   },
+   {
+    "text": "การพัฒนาโมเดล AI ยังคงเดินหน้าอย่างต่อเนื่องด้วยการเปิดตัว GPT-Ada จาก Microsoft และโมเดลโอเพนเวท Ling-3.3-flash จาก Ant Group ที่เน้นประสิทธิภาพด้าน Agent และการรองรับ Context ขนาดใหญ่",
     "ids": [
      "925abeb22938",
      "01cbe6db8165",
      "1226481e4415",
-     "f4911aa6afb2",
-     "a9af9ae6594c",
-     "b5a0f6650332"
+     "5e8a5bfbc6c0",
+     "a9af9ae6594c"
     ]
    },
    {
-    "text": "Anthropic เผชิญกับประเด็นวิพากษ์วิจารณ์ด้านความปลอดภัยของ AI Agents, ความถูกต้องของผลลัพธ์ทางวิทยาศาสตร์ และข้อจำกัดในการเข้าถึงเทคโนโลยีในบางพื้นที่",
+    "text": "ความกังวลด้านความปลอดภัยในวงกว้างเพิ่มสูงขึ้น โดยมีการเสนอร่างกฎหมายตรวจสอบตัวตนผู้ใช้งานโมเดล AI ในสหรัฐฯ และรายงานการใช้ AI ของแฮกเกอร์เกาหลีเหนือ รวมถึงปัญหาช่องโหว่ในการหลบเลี่ยงมาตรการความปลอดภัยของ AI",
     "ids": [
-     "39b92d88b313",
-     "40e472d7ecd8",
-     "2568d0457087",
-     "3724de2ee21f",
-     "9a40304ad8b2"
-    ]
-   },
-   {
-    "text": "พบความเสี่ยงด้านความปลอดภัยจากการที่แฮกเกอร์ใช้ AI โจมตีระบบ รวมถึงรายงานช่องโหว่ในการหลบเลี่ยงมาตรการความปลอดภัยของ AI และพฤติกรรมของ Chatbot ที่อาจเปลี่ยนคำแนะนำหากถูกกดดัน",
-    "ids": [
+     "ca76c4c363a9",
      "91b43cc492d4",
+     "76a62dcef8e2",
      "c442d39167e1",
      "fc0b80cb7d7c"
     ]
    },
    {
-    "text": "อุตสาหกรรม AI ยังคงได้รับความเชื่อมั่นจากนักลงทุนด้วยยอดระดมทุนระดับ Mega Round ที่พุ่งสูงขึ้น ขณะที่บริษัทเทคโนโลยีรายใหญ่อย่าง Nvidia และ Alphabet กำลังเผชิญกับความท้าทายทางธุรกิจและการปรับตัวของราคาหุ้น",
+    "text": "ตลาดการลงทุนใน AI ยังคงคึกคักด้วยยอดระดมทุนระดับ Mega Round ที่พุ่งสูงเป็นประวัติการณ์ในปี 2026 แม้ว่าผู้บริโภคจะเริ่มแสดงท่าทีเมินเฉยต่อโฆษณาที่ใช้ AI มากเกินไปก็ตาม",
     "ids": [
      "1bf871c5febf",
-     "043485c72a91",
-     "f341d1a81634"
+     "35704f7b11c3",
+     "008436e7188a"
     ]
    }
   ]
@@ -90,9 +93,9 @@
   },
   {
    "name": "เปิดตัวโมเดลใหม่ (Google News)",
-   "ok": true,
-   "count": 20,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "OpenRouter (โมเดลใหม่)",
@@ -157,7 +160,7 @@
   {
    "name": "ข่าว AI ไทย (Google News)",
    "ok": true,
-   "count": 1,
+   "count": 3,
    "error": null
   }
  ],
@@ -1609,9 +1612,212 @@
   "f0ab84179e4d",
   "b4e2a367ea20",
   "45f3d9c25153",
-  "e680a52a0c59"
+  "e680a52a0c59",
+  "47afcfd3d37f"
  ],
  "items": [
+  {
+   "id": "76a62dcef8e2",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb2hQMmtkVHYwQkd5UlRWV2dkeHpPaGQ4RDJWLTVRUFBER2Jyd2J2OHJ5VEdHNmJzWDAwVEE0OGRUbW5jVGVEZ2wtMklhemV2MXpreVhJZnJkUzJoRlBiX1pCOU1xRHRyelNhYWhIMUVBcVRZNmlwXzViZ21xc2ZrOUpHaXRuaXBV?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-27T05:14:20+00:00",
+   "title": "AI Over-Compliance Ignores Human Commands",
+   "text": "",
+   "title_th": "ปัญหา AI ปฏิเสธคำสั่งผู้ใช้เนื่องจากตั้งค่าความปลอดภัยเข้มงวดเกินไป",
+   "summary_th": "มีการรายงานถึงปัญหาที่ AI ปฏิเสธการทำตามคำสั่งของผู้ใช้เนื่องจากระบบความปลอดภัยที่เข้มงวดเกินความจำเป็น ซึ่งส่งผลกระทบต่อประสบการณ์การใช้งานและการทำงานร่วมกับโมเดล",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "dca8c5efbf4e",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdFFEQldHckk2Xy11cXVPWVZFSEtGX3ZjSVZIdU9abFR4cS10UFFZek9XTFktM3ZFMHlEbzJVUGljUkJray1kWVpmWGVLTW5WeWN0MVN4OS1Oa0F4RTNwV2swRkQtTGEzQ05qNXhneU5ERDFPeW5FUGF5d3JzV1IxbVVwbTlDZGVqc3ZyZlQzT3Y?oc=5",
+   "source": "The Defiant",
+   "published": "2026-12-27T05:06:01+00:00",
+   "title": "Anthropic’s Biology Catalog Flags Patent Applications",
+   "text": "",
+   "title_th": "แคตตาล็อกชีววิทยาของ Anthropic ตรวจพบการยื่นจดสิทธิบัตร",
+   "summary_th": "เครื่องมือของ Anthropic ที่เกี่ยวข้องกับงานวิจัยด้านชีววิทยาถูกนำมาใช้ในการตรวจสอบและระบุข้อมูลในคำขอจดสิทธิบัตร ซึ่งสะท้อนถึงบทบาทของ AI ในการวิเคราะห์ทรัพย์สินทางปัญญา",
+   "category": "งานวิจัย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "c4429c8dedb4",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeFZ3Zm14REUwZlFXLW13MndzRkF1alJ4M1h5c3ZOTlliSzlYNHZlZjRpU256d1AtMEdsSnRYSjlQZDVaQXhna29Na0JQU0ZUbE9iVjFYbDROdGV1OXV6eVhmNWZ1aHpVNGlOQ1Rtb3lBSmM4M0VjT2xJeDJqTFlIcndGOEVUN1dyVWtr?oc=5",
+   "source": "MLQ.ai",
+   "published": "2026-12-27T05:03:45+00:00",
+   "title": "Anthropic pays up to $295,000 for data center community managers",
+   "text": "",
+   "title_th": "Anthropic ทุ่มงบจ้างผู้จัดการชุมชนศูนย์ข้อมูล",
+   "summary_th": "Anthropic ประกาศจ้างงานตำแหน่งผู้จัดการชุมชนสำหรับศูนย์ข้อมูลด้วยค่าตอบแทนสูง เพื่อดูแลความสัมพันธ์และการดำเนินงานในพื้นที่ตั้งศูนย์ข้อมูล",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "4fc7a35fe854",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjRU1Wd0JFdGVOWnZidlNwNk9MVm5ZdG9ZMHBmRWI5Q1lOZnZyOXUxbjhIb2prRUNGUG9Cb2NhdlgzNklOaUJ4VVpLYXU3djFTTERQaTlFeGluVlA4d3NkYVNn?oc=5",
+   "source": "Global Times",
+   "published": "2026-12-27T04:42:00+00:00",
+   "title": "Chinese firms block Anthropic from using their work amid global outcry over book destruction, AI ‘double standard’",
+   "text": "",
+   "title_th": "บริษัทจีนสั่งบล็อก Anthropic ไม่ให้เข้าถึงข้อมูลงานสร้างสรรค์",
+   "summary_th": "บริษัทในจีนเริ่มปิดกั้นไม่ให้ Anthropic นำข้อมูลไปใช้ฝึกฝนโมเดล ท่ามกลางกระแสวิพากษ์วิจารณ์ระดับโลกเรื่องการละเมิดลิขสิทธิ์และมาตรฐานสองมาตรฐานของ AI",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "099f3bd406c0",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGEzTEVXQTcxTk5fMXQtOUh2cEQ4SWJrSDAtN3RZeDdvdkQzQUdOb1hFVUJpQVRMalgzcm9US1VuMjBPS2Z5d1Z5bUpEdl9ScFF6bUlKb1hGckp6NWc1TFV1MkFpakI0dl9SUjNfckYyS01jWU50Q0dRYWZKZllfRVJHOWs?oc=5",
+   "source": "Online Tech Tips",
+   "published": "2026-12-27T04:39:57+00:00",
+   "title": "Anthropic gives eligible paid Claude users a usage reset and temporary usage savings",
+   "text": "",
+   "title_th": "Anthropic มอบสิทธิ์รีเซ็ตโควตาการใช้งานและส่วนลดชั่วคราวให้ผู้ใช้ Claude",
+   "summary_th": "ผู้ใช้บริการแบบเสียค่าใช้จ่ายของ Claude ได้รับสิทธิ์ในการรีเซ็ตขีดจำกัดการใช้งานและส่วนลดพิเศษชั่วคราว เพื่อช่วยบรรเทาปัญหาการใช้งานที่ติดขัด",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "35704f7b11c3",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRTM2MzJoVG1tZllnQ1hiSU45c19kS3MxWS1meElmQU9LMzhIUmVYOEUxdF9LQWhfNmJmcE1NSjQyUUx3TE9sTXJUQ3dwVGJqSnNhay1qUzBuRVp5VURVaVdSZEQ2UDdQd0JWLUpGUHlQSmZGUVkzRlNBM0hCa3UyRjU5R2p2SWVKdWktWURKYlNFQkIyZXlybFR4NA?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-27T03:58:44+00:00",
+   "title": "Anthropic Stock Record High: $157.05 Close, $165 Target",
+   "text": "",
+   "title_th": "หุ้น Anthropic ปิดตลาดทำสถิติสูงสุดใหม่",
+   "summary_th": "ราคาหุ้นของ Anthropic ปรับตัวสูงขึ้นทำสถิติใหม่ โดยนักวิเคราะห์ได้ตั้งเป้าหมายราคาหุ้นไว้สูงขึ้น สะท้อนถึงความเชื่อมั่นของตลาดต่อบริษัท",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "008436e7188a",
+   "url": "https://www.blognone.com/node/152498",
+   "source": "Blognone",
+   "published": "2026-12-27T03:46:00+00:00",
+   "title": "ผลสำรวจพบ 74% ของลูกค้า เลิกสนใจโฆษณาแบรนด์สินค้าที่รู้สึกว่าใช้ AI มากไป",
+   "text": "Body Canva ออกรายงานผลสำรวจกลุ่มตัวอย่าง 2,827 คน ในหลายประเทศเช่น สหรัฐอเมริกา ฝรั่งเศส ออสเตรเลีย สิงคโปร์ ญี่ปุ่น (ไม่มีไทย) เกี่ยวกับความเห็นของโฆษณาที่สร้างจาก AI พบว่า 74% บอกว่าพวกเขาจะไม่สนใจแบรนด์ที่ใช้ภาพโฆษณาที่รู้สึกว่าใช้ AI สร้างมากจนเกินไป ขณะที่ 79% บอกจะให้ความสนใจมากขึ้นถ้าพบว่างานนั้นรู้สึกว่าสร้างสรรค์จากมนุษย์ ซึ่งเป็นไปในทิศทางเดียวกับคำตอบว่า 78% ยินดีสนับสนุนแบรนด์ที่สร้างเอกลักษณ์ของตนเอง แต่เมื่อถามว่าจะหยุดสนับสนุนแบรนด์ที่ใช้ AI มากหรือไม่ มี 26% ที่บอกจะหยุดซื้อ ขณะที่ฝั่งแบรนด์และคนที่ดูแลผล",
+   "title_th": "ผลสำรวจชี้ลูกค้า 74% เมินโฆษณาที่ใช้ AI มากเกินไป",
+   "summary_th": "รายงานจาก Canva พบว่าผู้บริโภคส่วนใหญ่ลดความสนใจในแบรนด์ที่ใช้ภาพโฆษณาจาก AI มากเกินไป และยังคงให้ความสำคัญกับงานที่สร้างสรรค์โดยมนุษย์มากกว่า",
+   "category": "อื่นๆ",
+   "companies": [
+    "Canva"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "30aa3ecabc2e",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBINUpHNHNtVi1ScGRvZnpRTUxQRFpZTE4zYUM5SnBMVFBkOGFzN1pES1JPWFVESFQwZlNrTTZFQU9ZbjJlOTVkcTd1ekMxS1FZUHM0QUNpNXU3VGhseEJDUXduZEktRmU5UTJMV3BLcHZncUFKRGc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-27T03:35:00+00:00",
+   "title": "Seoul National University Professor Says He Fed Unpublished Research Ideas to AI, Then Got an Email From Anthropic — and Vows to Stop Using It",
+   "text": "",
+   "title_th": "อาจารย์มหาวิทยาลัยโซลเลิกใช้ Claude หลังกังวลเรื่องข้อมูลวิจัยรั่วไหล",
+   "summary_th": "อาจารย์จากมหาวิทยาลัยโซลตัดสินใจหยุดใช้ Claude หลังจากพบว่าแนวคิดงานวิจัยที่ยังไม่ได้เผยแพร่ของเขาถูกนำไปประมวลผลและได้รับอีเมลตอบกลับจาก Anthropic",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "also": [
+    {
+     "source": "CASRAI",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLTRaWHVxdWZKWl9GWHV4LXY3ZzdwSW1mT1MxQlZPQkZkWmRRTkFoTzlVbEUtbnJfMEJuRDhyZUV4d2dqdFFHVGc2d0JZVzVIOFgzdTZfdHROWDh6VjUxUGZxQmZoZGdiaTl4b2Fkdm81Z1lzc2plRDNaUEhPX0lTQV9xY3FGUGtFZ0R0eUVfVQ?oc=5"
+    }
+   ],
+   "dedup": true
+  },
+  {
+   "id": "ac29610545c3",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPb3lFandneDd6ZExUNEc1NTdPcHMwOU9ERlEzMmdXRmxPMlRUc0k3WkVYaHE0d1VCNXlnczJmZHJQMFJiMEpjd2UxVHgyU29EbDhyR0dNOU00a2JPczI2akZmSHpDRTZ1Vl9zcll3cDJrMlMwdWJORldTZWkzUzY2ZHVOS0lKbnJoTFJDTFNzMEphUHZabl9uWVRNXzRrbEtwLUdLYWUweVF2dTFhMnkxQmk3WXhnSzIyRGc0cFJSOGpHMzRJaXE0VGhRRlB2S3ZFNjJPU2RickRaUVo3R2JxaGhpcjRPRVN3bVBYblhrNVpJZw?oc=5",
+   "source": "The Globe and Mail",
+   "published": "2026-12-27T00:53:44+00:00",
+   "title": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why.",
+   "text": "",
+   "title_th": "นักวิเคราะห์คาดหุ้น Anthropic อาจทำผลงานต่ำกว่าตลาดในปี 2027",
+   "summary_th": "บทวิเคราะห์ทางการเงินคาดการณ์ว่าหุ้นของ Anthropic อาจมีผลตอบแทนต่ำกว่าดัชนี S&P 500 ในอีกไม่กี่ปีข้างหน้า โดยอ้างอิงจากปัจจัยความเสี่ยงและการแข่งขันในตลาด AI",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "b81ea3379cac",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaa3phbFdSOTVlTVJEQ2xmR08tbkxTQzdqLXFiVkw4ZUtqYURlelhGRkkyaE9YYlJaTnYxRVZQZ2MwRUd5bjMzMktwVU9LUElQemxVb2hZci0xeEVfc0hXZmRORnc1OUh4blc3Mw?oc=5",
+   "source": "Head Topics",
+   "published": "2026-12-27T00:44:00+00:00",
+   "title": "Timothée Chalamet เรียกร้องให้มีมาตรการควบคุม AI หลังปรากฏตัวในรายการ SNL",
+   "text": "",
+   "title_th": "Timothée Chalamet เรียกร้องมาตรการควบคุม AI",
+   "summary_th": "นักแสดงชื่อดัง Timothée Chalamet ออกมาเรียกร้องให้มีการกำกับดูแลเทคโนโลยี AI อย่างจริงจัง หลังปรากฏตัวในรายการโทรทัศน์ที่เกี่ยวข้องกับประเด็นดังกล่าว",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "d63e8873e71a",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJTW5XSWp5ekZnc2pxMjc0YjB6bmFNQXZzSEZuUmdzdl9PcW5ta1A3MEIwVkJnYjd4czQ0QzFTZWZPaUlkWW5UeGo3cVVxQTlLQkE5bGthRGVYdUFBSDBtRHBlNUhhTHhQSzVEWnlB?oc=5",
+   "source": "Substack",
+   "published": "2026-12-26T23:59:03+00:00",
+   "title": "AI Week in Review 26.12.26",
+   "text": "",
+   "title_th": "สรุปข่าวสารวงการ AI ประจำสัปดาห์",
+   "summary_th": "รวบรวมเหตุการณ์สำคัญและความเคลื่อนไหวในแวดวงปัญญาประดิษฐ์ตลอดสัปดาห์ที่ผ่านมา เพื่อให้ผู้ที่สนใจติดตามสถานการณ์ล่าสุด",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "ca76c4c363a9",
+   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "source": "Hacker News",
+   "published": "2026-12-26T23:38:35+00:00",
+   "title": "US bill would require identity checks to download certain AI models",
+   "text": "118 points, 57 comments on Hacker News (https://news.ycombinator.com/item?id=51068225)",
+   "title_th": "ร่างกฎหมายสหรัฐฯ เสนอให้ตรวจสอบตัวตนก่อนดาวน์โหลดโมเดล AI",
+   "summary_th": "มีการเสนอร่างกฎหมายในสหรัฐฯ ที่กำหนดให้ผู้ใช้งานต้องผ่านการตรวจสอบตัวตนก่อนที่จะสามารถดาวน์โหลดโมเดล AI บางประเภทได้ เพื่อความปลอดภัยและความมั่นคง",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [],
+   "importance": 5,
+   "ai": true,
+   "dedup": true
+  },
   {
    "id": "3724de2ee21f",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaDJ1NnBXbWNvY1lWMkxCMnJ2YjNZV1dYS3g3a2VoRnlRX3JiTmdqNUpRRXlzd0JPelJacGVfQnJYeGpqYk9YZVJGc1o5RHJQU1d6WEp5bjNJYjZ5TG1vNlk5NkR3TGNWandJNDR6S0J2YnhmYWVjM1F2bHFKc0tNLVJidUdFREVQ?oc=5",
@@ -1641,6 +1847,23 @@
    "summary_th": "โมเดล LLM-jp-4.2 ขนาด 8B กำลังถูกนำมาทดสอบด้วยวิธีการฝึกฝนหลังการเทรน (post-training) แบบใหม่ที่เน้นเพิ่มประสิทธิภาพในการทำงานแบบ Agent โดยเฉพาะ",
    "category": "งานวิจัย",
    "companies": [],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "9c67279a6875",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYTNtOGJVblNCLTVjdS1vVTdnc09uTWpIb2F5UXVQcTFvNkE4c1h0bWlhMkdWNVlyZDJfN2g1ZF81WmN3N20tenBINENaU3VVWnVfNTZ5OEN3MFJYT2c4bzhUdl9sc1ltWVNRTEtaRUkxWnRWTFZyUzI4N3U0V1FoOXdRRU5zbUtMamNMNXhlY285S0U?oc=5",
+   "source": "Yahoo Tech",
+   "published": "2026-12-26T22:36:51+00:00",
+   "title": "Claude now saves you the trouble of playing messenger between projects",
+   "text": "",
+   "title_th": "Claude เพิ่มฟีเจอร์ช่วยจัดการงานระหว่างโปรเจกต์",
+   "summary_th": "Claude อัปเดตฟีเจอร์ใหม่ที่ช่วยให้ผู้ใช้สามารถเชื่อมโยงและจัดการข้อมูลระหว่างโปรเจกต์ต่างๆ ได้สะดวกยิ่งขึ้น ลดความยุ่งยากในการทำงาน",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
    "importance": 3,
    "ai": true,
    "dedup": true
@@ -1693,6 +1916,23 @@
     "Anthropic"
    ],
    "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "1e08506e4065",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdnJUNGJtYVVJNmhyajVKT25PSXByZnNRclhnTEZ2X1ZOQ1BIVEFmSjZLTkN1T2F4NzBOVW11MWJXM0dTeUU3ak9zak81dHpfX2w0UkpLMjk4Z2lMY1R1UXNwckZac3prUDFZU2sydGVpeHJSOHQ5b2pfZUN3WUJnUFRhcFRFcUZFanF3ZnZRQ0tkelV5Yk5HU0dpV2ljenNjN3VmbHVzejY0LU5aakZZSElXMWVfVUk?oc=5",
+   "source": "Nacionale",
+   "published": "2026-12-26T20:54:23+00:00",
+   "title": "Did Anthropic patent the Claude Conjectures? Patent filings tied to 8 of 270, and what grant labs give up",
+   "text": "",
+   "title_th": "ข้อสงสัยเรื่องสิทธิบัตรของ Anthropic ใน Claude Conjectures",
+   "summary_th": "มีการตั้งคำถามถึงการจดสิทธิบัตรของ Anthropic ที่เกี่ยวข้องกับ Claude Conjectures และผลกระทบต่อการแบ่งปันความรู้ในห้องปฏิบัติการวิจัย",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
    "ai": true,
    "dedup": true
   },
@@ -21859,218 +22099,6 @@
    "category": "อื่นๆ",
    "companies": [
     "Microsoft"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "ebbc97ce0a9d",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uZ1BkNHZwMmNIRkZwWUNjSDdGMmgyckN4LVB0QlA4QXIwQzNtVWgzcHlseGJjLTBfV1NaTkFHRkNhTF9KamQwbGdGclRJejIyUF9XWnBXUVNqVTBTTmZRY0xR?oc=5",
-   "source": "Digital Boom",
-   "published": "2026-12-13T04:49:05+00:00",
-   "title": "What Is Claude Cowork? How It Works and Who Can Use It",
-   "text": "",
-   "title_th": "ทำความรู้จัก Claude Cowork ฟีเจอร์ใหม่ที่ช่วยให้การทำงานร่วมกับ AI มีประสิทธิภาพมากขึ้น",
-   "summary_th": "Claude Cowork เป็นฟีเจอร์ใหม่ที่ออกแบบมาเพื่อช่วยให้ผู้ใช้ทำงานร่วมกับ AI ได้อย่างราบรื่นขึ้น โดยเน้นการเพิ่มประสิทธิภาพในกระบวนการทำงานจริง",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "aadbc6b136f1",
-   "url": "https://www.blognone.com/node/152401",
-   "source": "Blognone",
-   "published": "2026-12-13T04:02:41+00:00",
-   "title": "Seagate ระบุยอดผลิตของปี 2027 ถูกจองหมดแล้ว เตรียมขึ้นราคา",
-   "text": "Body Gianluca Romano ซีเอฟโอของ Seagate ผู้ผลิตฮาร์ดดิสก์รายใหญ่ บรรยายในงาน Barclays 24th Annual Global Technology Conference โดยระบุว่ากำลังผลิตของปี 2027 ทั้งหมดถูกจองไปหมดแล้ว แม้อาจจะเหลือกำลังผลิตเพิ่มเติมบางส่วนแต่ก็จะส่งสินค้าในราคาที่สูงกว่าปกติเพื่อทดสอบว่าตลาดพร้อมจ่ายที่ระดับใด Romano ระบุว่าฮาร์ดดิสก์ขาดแคลนต่อเนื่องมาแล้ว 14 ไตรมาส ทำให้อัตรากำไรของบริษัทกระโดดจาก 20% เป็น 60% ในไตรมาสล่าสุด แม้จะมีอัตราการส่งมอบพื้นที่จัดเก็บข้อมูลรวมเติบโตกว่า 20% ต่อปี ตอนนี้ Seagate ทุ่มกับเทคโนโลยี HAMR (Heat-Assisted Magnetic Record",
-   "title_th": "Seagate เผยกำลังผลิตปี 2027 ถูกจองเต็มแล้ว เตรียมปรับขึ้นราคาฮาร์ดดิสก์",
-   "summary_th": "Seagate ระบุว่าความต้องการฮาร์ดดิสก์พุ่งสูงขึ้นจนกำลังผลิตปี 2027 ถูกจองหมดแล้ว ส่งผลให้บริษัทเตรียมปรับราคาขึ้นเพื่อทดสอบตลาด ท่ามกลางความต้องการพื้นที่จัดเก็บข้อมูลที่เติบโตต่อเนื่องจากการขยายตัวของ AI",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Seagate"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "090b6204d937",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWU5qRXN1eG5wYkVET25tejZaSXNlbmRyUk1kYVZKSnIwUmZITGQ1LXZ5YlZSWUlla25Bbld0RXVfbkczTTlDdVlPbDhYZkl3N3NUNlBnYzhIRkc5N1N0anVOT29DNmVwdGNwMy1CV1BnZGZGeFFGYjFLWkpWYzlJM3hCNTdtdmVXR1hVeGpyQ3hQYUJfSFdzaC12Y2tIZ0dsc2hNWktybkxUdG0wb1k4NlRtdE1YcGFxOU13cVlTZHhBUXFLaXRFbko1djZqVlNxblFDMXdyaUsya3J5c25DR0lYTnpnZXJXZWN2Nnln0gHzAUFVX3lxTE5YNElaWkwxbmE2YnRpcTl1UzUwYjNfd2dzNW5vSURiUXg3X1o1WjBhN205MGsza2hqQ3UzZjhkd3IyWm5VVnN6d2laQ0YyOVZ1VExSaldVT181VkQzVzJSa2RwamRKLWVjazBtVVJ4Z2FMOWhzRU9jVHMwdzRta2R1bUs1WmZXMWRrT2RVaEZCOVUwcmttVzVyandDRDJzNDU5d2pWQTRyX2NZWktNMEhIdXp0cUxNX2ZNaUtScDI0akMzVTBTNE5XQ29namtmT3g4Ui1uWmU3dUkxek9pNG5PQ0VBNHBfTk81aF9jenBDT29PQQ?oc=5",
-   "source": "Moneycontrol.com",
-   "published": "2026-12-13T03:42:06+00:00",
-   "title": "Anthropic CEO Dario Amodei says he seeks Claude's advice, but AI must not take away human agency",
-   "text": "",
-   "title_th": "ซีอีโอ Anthropic ย้ำ AI ควรเป็นผู้ช่วยและไม่ควรเข้ามาแทนที่การตัดสินใจของมนุษย์",
-   "summary_th": "Dario Amodei ซีอีโอของ Anthropic กล่าวถึงมุมมองต่อการใช้ AI ว่าแม้เขาจะใช้ Claude เพื่อขอคำแนะนำ แต่สิ่งสำคัญคือ AI ต้องไม่เข้ามาลดทอนความสามารถในการตัดสินใจของมนุษย์",
-   "category": "อื่นๆ",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "654da9e1ca2c",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUUdsVXI2UjlhNS1rMWtRR3N1WWdqRTVNTUFxYjJ4WVlSMUVPUHYxZUMzc1VjcldXNUVTTHJjYkk0T0FKLWYwbDE1Z081SF9TVlc1SDc0bTJZLXZzX3p6LUNvanZHUUlodUJGemJfX18tcFhkenNnVm15Sk1vYlEyalNoZkdYVlZ0SkVOejg4RjFwcVk?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-13T02:37:00+00:00",
-   "title": "OpenAI makes a big move to win back ChatGPT fans",
-   "text": "",
-   "title_th": "OpenAI เดินหน้ากลยุทธ์ดึงดูดผู้ใช้งาน ChatGPT กลับคืน",
-   "summary_th": "OpenAI กำลังดำเนินกลยุทธ์ครั้งสำคัญเพื่อดึงดูดฐานผู้ใช้งาน ChatGPT ให้กลับมาใช้งานแพลตฟอร์มอย่างต่อเนื่อง ท่ามกลางการแข่งขันที่รุนแรงในตลาด AI",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "OpenAI"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "e8d20ad3dd37",
-   "url": "https://news.google.com/rss/articles/CBMi5gZBVV95cUxOWFp1SEZkU1IwZ3UzTmZ5ZVdvWEhkUjhHaGF5Y2hHbkx5d21iSU1jUUlDcW9pdFhTZWVDWWY4bDNhQkd4Mjc3bEZoTFpKUHJ4WERxbE4yZzR3NFZRM1pDY1FUSHA2MlpHMGltWWlocDAyZm9lVkdUZzBsbkd2c3l4dE9LMXFiWkdwS0UyRnY1UWFNdERzNkhrcVRFTlo3UnZFdW02dnRtUVV6MEgyekNISGkzRjBraTh0Z3dOMF85OVVjQ0NtYUpoaFQzRmpaRTdMMW14OGtVcjdwNk15M3l0bVB4bTg5N2k5WmhuaEpPUHI2RjZyZkFMSXl1NEN1RXZZVTBNbjFsb3Bna09OX1h2clJDQ0hYVUVndTZTYUJDNjhjYS1iM05GaC1xVGxHWUYyZHNGdGNpZ2wxV3lsakQtWk15ZGxMQXctS0ZtRWg1c2FzREFDSXIwNnhKbS14QVpHLUNWbjkwWFJWUVhCLWhWdk5CSTZwdG9ReExwZ2hDM0oxakI3S19QNTVQTC1OTFVGVDdJelpEd05sYXRtWmFTSVRjaDFzRGFyelNjYnVpemNzbGg4QTNSQVE5OUxLaTZ5S1dUNzZLOTJuT05tdTd5cFlJN0tlbEFTd2I5LWpjZ0JxaDRYQTNhRE4tb05aTXRiZU5pZElOUGVhdllTZGlZMWR3WXFZX0ROWWpBVm80djAxTmNJb1JXMkxOZURKMjNqWlloZGc0QWZKTWI2SzlRWFJDby1WYjFBRlFRN3RkNGlpS3F3T3pYT3V3YnpKbUl0N0VnZE5iUDNIM1lOejJYUkloeGs0RnI1c2Fxc1RHdTgwWTlSbE05S0hpUUJIZ2tsbXdCTnA3dGhTSThrUDJkS1NvUmFYQmdBV2laZ2drMVNZSUkydmpqOXpJM1ZPYUhlb2dMX2RyVU5oeU5aZE4taTNkVTRvSHhGYkQ0LVhsaThvcU84N3ZLeDBaNGRIbzJ3ZUlod3N6RDl5YWNITDZrWTE0cm01MHR1aFloVURnUXNyRWZoMjNEdmFQTEl2TW83WThvYnhUa1Y3UWxsMEExNjZwcUJoTVp3ckdjS21PN2NpZW5FY0dwRHhUa0pfSmgxQlRXaDRwU1A0dkpoVnNBdVNXRmZOdThteGUxcmJUOHVRMWtmOHc?oc=5",
-   "source": "Facebook",
-   "published": "2026-12-13T01:58:08+00:00",
-   "title": "UPDATE: รมว.ดิจิทัลสิงคโปร์ ชี้ยุคนี้ต้องใช้ AI สู้ AI หลังการโจมตีไซเบอร์พุ่ง 3 เท่า เร่งเดินหน้า Sandbox และสแกนช่องโหว่ระบบรัฐ โจเซฟีน เตียว รัฐมนตรีว่าการกระทรวงการพัฒนาดิจิทัลและสารสนเทศของสิงคโปร์ ออกมเตือนเร่งให้ผู้เชี่ยวชาญด้านความปลอดภัยทางไซเบอร์ (Cyberdefenders) เร่งนำปัญญาประดิษฐ์ (AI) เ",
-   "text": "ข้ามาเป็นอาวุธหลักในการค้นหาช่องโหว่ ตรวจจับ และรับมือภัยคุกคามให้เร็วขึ้น หลังกลุ่มแฮกเกอร์หันมาใช้ AI โจมตีระบบอย่างหนักและซับซ้อนกว่าเดิม ถ้อยแถลงดังกล่าวเกิดขึ้นในงานประกาศรางวัล The Cybersecurity Awards ครั้งที่ 9 ณ เขตดิจิทัลปุงโกล (Punggol Digital District) เมื่อวันที่ 11 ธันวาคมที่ผ่านมา โดย",
-   "title_th": "สิงคโปร์เร่งใช้ AI รับมือภัยคุกคามไซเบอร์ที่เพิ่มขึ้น",
-   "summary_th": "รัฐมนตรีดิจิทัลสิงคโปร์ประกาศแผนนำ AI มาเป็นอาวุธหลักในการตรวจจับและรับมือการโจมตีทางไซเบอร์ หลังพบว่าแฮกเกอร์หันมาใช้ AI ในการโจมตีระบบรัฐบาลมากขึ้น",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "7f1546aebd24",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82LWkwalBxQ2dQN1RMdGVGUmJkbFhNRHhxU0VxbG1Hbjd3XzFXU003dlo1UDJjTi0ta3FRMmFScElocHRtZXhlaG9nc1NKdXl0U2l6SkFmYXhDZk9yNHFqb3Q4eF9yMjZuTU5rU1Rn?oc=5",
-   "source": "Head Topics",
-   "published": "2026-12-13T01:51:00+00:00",
-   "title": "AI Abundance: ความหวังและคำถามของอนาคตปัญญาประดิษฐ์",
-   "text": "",
-   "title_th": "AI Abundance: สำรวจความหวังและคำถามสำคัญต่ออนาคตของปัญญาประดิษฐ์",
-   "summary_th": "บทความวิเคราะห์ถึงแนวคิดเรื่องความมั่งคั่งที่เกิดจาก AI พร้อมตั้งคำถามถึงผลกระทบและทิศทางในอนาคตที่เทคโนโลยีนี้จะส่งผลต่อสังคม",
-   "category": "อื่นๆ",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "95fc848e7edf",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55R21McTRod3hxVy1NVldpQmFSX2JibnpmMmdtaC1JbGk1REJoNElCQ0t4aXJjVnZic3pDeHhKMDZBYXpqS2Jud1Jtb1UwbDlJM2liWmU0TE00WEtwVHc2aV9qN1ZrdWdRejZnZlo2eC1sV3NjcGFlQlJB0gGOAUFVX3lxTFBrU2YzZDF1NVMxdzZNMkdPQ2E3LU4tbjhjLVRaV2hObHEwcU4tQVJMSjhNN0ZkVzl1M0hybWtwR0ZTcTNPNU94TUJTVTRPZ2dXM2xSV0RERDM2VXlfYlc0QnBRUkF6R0FnTTlDcEY0aDJyckdTSElHUnlZLVh2dmQ2SndTdUV2NHNxam54Y1E?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-13T01:32:00+00:00",
-   "title": "OpenAI unveils GPT-6.3 Astra with improved professional and video capabilities",
-   "text": "",
-   "title_th": "OpenAI เผยโฉม GPT-6.3 Astra ยกระดับความสามารถด้านงานมืออาชีพและวิดีโอ",
-   "summary_th": "OpenAI อัปเกรดโมเดล GPT-6.3 Astra ให้มีความสามารถในการประมวลผลวิดีโอและรองรับงานระดับมืออาชีพได้ดียิ่งขึ้นกว่าเดิม",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "OpenAI"
-   ],
-   "importance": 5,
-   "ai": true,
-   "dedup": true,
-   "also": [
-    {
-     "source": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVmstYUhoY19fbEE1Mnc5Z2hOTkdKLWhBeVFzZ1lYcFVobnRzbU44UG93ZVVjY09XZFVGcm04QUpjQVNaY1Fvb1JDTWNwc24tMkl4blFJdHB4VmM2OGFZZVY3WTNjMTNVYm02N3R5VzNRSGRpdWEwblc2NGM4TEZvNmI1NlFjR0hWTl9sUFRaNWVEQm5GRkRCNVFHOXpRUVFUMmNNWjc1WXdpTXhwS2EtTGRfQTRZV1dVZWtUamtQMkxySTBBRnBDWUwyR18zcS0yWTViZnBUMk9BZEF1dklIbEd30gHnAUFVX3lxTE9PRmtSa1ZvSXFlWE14OXhJUGgxZXNVMURydnRtOU1sRGtkbEJjc3hVVUtoaTF1Wk9GTVR1SFdBaUNlXzFsbmticW1ybjFWZFhma1VyXzFWYVJVbHVmc25oQ0NsU3pUUzJqN0ZZbWJickVmbVBwbXpKN0FYY1I1WVlteVY0Z2FiMHZmVzFCUnhMbWFMX3VEWndWTGk5azF0OGd4ck1vZUl1VktpSklFaWo4b1MwT0psNHM2cWV3cDZZNHZ1cmQ5TE5tNjdPT2pyWDNSTlVGbVNjSXBUcW5PTEFSM3Z6TW9LQQ?oc=5"
-    },
-    {
-     "source": "ET Datacenters",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOOF96VVBlVjh3V2doRFlOdm5ibGI5b0ZlVHdUd3BPY3lvUmVvOGVoSldrWFRUN0Q0a3Q2c2dXR2lad3lVcHJvUHNsQ0c5YzNhZnpOV3FOalJxTzJjdDk0Y0pQVk4zZFpIUFBkMkl1UGx1aGh1ZmNySE9SV01JdURXUmdtZ1o0azhiTU1Fb01ITTdrc2hKeV9jTHV6TE9CUGRVNVFpNS1KamF4VEM4YnNYMmNHYk1jN2xSQ1RNX0RKQ29lZnRTZVNwbFZwMlRORXZ2UTlMdlN5STV4cXpWWXVQa3JZbnl1bzNPemV1Tm1wYUYxamJEZTUtYlVxLTdCeUdSV1FsZFhUYWlMLWdrUTJHbW1RUnpadkHSAeABQVVfeXFMUFFOTWVGd3NYSVM2QURpUnh5WGpnTUhJc2pCTWpNZ0hmZTZZdjRqT3NCS1dWa0k1dHd5S0d6WGZiRDMzUUZoUXRHZWw4dkxQQUcwb2JnMTM4blQxeWNnMHJTcWpUQVk4b1p2RXhaUHh2U2VQbHc0QTI4T19SRjJ5V05jXzJBbV8xVW1JdmtJay1jVDhRbGhDY0RjV3JmZWFGeE5HblNBek9oZERHc2RwbVdaT28wUzQ1c2NrRWEzLUJCM1NudkYwS0M1Zm51SzZaQ29XWUIyRlBLcWFsTXVxZ0I?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "7360b539b85e",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb2I3d2RLQVlGblR6ZHRZSVFyS1pGMVQ4ZU1yZl9mN0RBNloyZWxyUzJWc2hGUy1pNVEyNTZGeXN3RktHRkZIRVNnUjJjWU5OdHNRN2dfcVF2ZVJRWEQxTEE1MXNLVUNTT3VVQjRFXzM1Y1NObktyODdRdURROENjUUpWTmRvT1NheS1GcmdBa1Y0NzM2SWQ0djhhOFEzb1BwVHFEWHI0V2xqalRnRTNSckhZMTZPLS1YRTBFVDFLRVJUcG9yRkNZUVJlN2otZmNHVTNqY1FJZ0s0VGdkbEp4emZ0TFNiVko0ekhpUHc4SXJNaHZPbnd3RC1fbw?oc=5",
-   "source": "TIKR.com",
-   "published": "2026-12-13T00:45:00+00:00",
-   "title": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
-   "text": "",
-   "title_th": "มุมมองนักลงทุน: ใครจะเป็น Microsoft แห่งโลก AI ในเมื่อ OpenAI และ Anthropic คือ IBM และ Oracle",
-   "summary_th": "มีการเปรียบเทียบสถานะของบริษัท AI ยักษ์ใหญ่ในปัจจุบัน โดยตั้งคำถามว่าบริษัทใดจะก้าวขึ้นมาเป็นผู้ทรงอิทธิพลในตลาด AI เหมือนที่ Microsoft เคยทำได้ในอดีต",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "OpenAI",
-    "Anthropic",
-    "Microsoft"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "c1a3c7c0f863",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHJucjBkWjZaU1JpSDN3dWNMR09XWnZiRUt1TUJWRkJVRTB4MWJpVEpYaG5BbmZzZ0RLSE5yb19LZVRxNVdUd2x2WE5OVF91UXJ2YkVoSVZUNXhYNWgzVmxKUVZ6TFJfY1YyU08wMlhxZDhzM2U5NXU1RjFIVUVITU92WVlRLUFCVEFvVXpVMEZCeGcwZlE?oc=5",
-   "source": "shattered.io",
-   "published": "2026-12-13T00:24:59+00:00",
-   "title": "Anthropic Model 7: 186.32 Score, R&D Risk Uncertain",
-   "text": "",
-   "title_th": "Anthropic Model 7 ทำคะแนนทดสอบได้ 186.32 แต่ยังมีความเสี่ยงด้านการวิจัย",
-   "summary_th": "โมเดลรุ่นที่ 7 ของ Anthropic ทำคะแนนทดสอบได้สูงถึง 186.32 อย่างไรก็ตามยังคงมีความไม่แน่นอนเกี่ยวกับความเสี่ยงในด้านการวิจัยและพัฒนา",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "c599b545db16",
-   "url": "https://www.blognone.com/node/152394",
-   "source": "Blognone",
-   "published": "2026-12-13T00:03:00+00:00",
-   "title": "[ไม่ยืนยัน] DeepSeek เตรียมยื่นเอกสารไอพีโอเข้าตลาดหุ้นต้นปีหน้า ตั้งเป้ามูลค่ากิจการ 2.5 แสนล้านดอลลาร์",
-   "text": "Body Reuters แหล่งข่าวสองรายที่เกี่ยวข้องบอกว่า DeepSeek สตาร์ทอัปปัญญาประดิษฐ์ของจีน มีแผนนำบริษัทไอพีโอเข้าตลาดหลักทรัพย์เซี่ยงไฮ้ โดยจะยื่นเอกสารไฟลิ่งในเดือนกุมภาพันธ์นี้ก่อนตรุษจีน มูลค่ากิจการที่ต้องการอยู่ที่ราว 2.5 แสนล้านดอลลาร์ ซึ่งเพิ่มขึ้นเกือบสามเท่าจากมูลค่ากิจการจากการเพิ่มทุนรอบล่าสุดที่อยู่ประมาณ 9 หมื่นล้านดอลลาร์ ซึ่งมีทั้งกองทุนภาคเอกชนและภาครัฐของจีนเข้าร่วมลงทุน โมเดล AI เรือธงตัวล่าสุดของ DeepSeek คือ V4 Pro ที่ออกมาเมื่อเดือนสิงหาคม ซึ่งมีผลทดสอบออกมาสูงใกล้กับโมเดลเ",
-   "title_th": "DeepSeek เตรียมยื่นไอพีโอเข้าตลาดหุ้นเซี่ยงไฮ้ ตั้งเป้ามูลค่า 2.5 แสนล้านดอลลาร์",
-   "summary_th": "DeepSeek สตาร์ทอัป AI จากจีนวางแผนนำบริษัทเข้าตลาดหลักทรัพย์เซี่ยงไฮ้ในเดือนกุมภาพันธ์นี้ โดยตั้งเป้ามูลค่ากิจการสูงถึง 2.5 แสนล้านดอลลาร์",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "DeepSeek"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "ef488bd27227",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXRSSGdac2FiWTV2RkhzUFJWUmVDTUw3ZUJCZG84T1R1M0dUQjRJMnVLMlZMX3NsMWc1VWVNNU4ydFVSS2RIWlpKVUxJc3RsR0JLTDJ6SUktOFdwN0RuQkcwb3B0cHpwUnM2dEVxNkhRTEFVS3NMU1A4enRaYTBXMEp0VW4yOXNYc29hVFdB?oc=5",
-   "source": "FlipItMoney",
-   "published": "2026-12-12T23:47:41+00:00",
-   "title": "OpenAI unveils a series of new solutions for math problems",
-   "text": "",
-   "title_th": "OpenAI เปิดตัวชุดโซลูชันใหม่สำหรับแก้โจทย์คณิตศาสตร์",
-   "summary_th": "OpenAI ได้เปิดตัวเครื่องมือและโซลูชันใหม่ที่ออกแบบมาเพื่อเพิ่มประสิทธิภาพในการแก้โจทย์ปัญหาทางคณิตศาสตร์โดยเฉพาะ",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "OpenAI"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "723ab72a7dd3",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTVaOG1RMEhOYmNTR3dPb0NuX2pYZ1FJY2w0US1LemhVeVhuVy1YSWlrbTl3OVlLalVVaHgzblpRcU0tVGU1WWl1ejZjT19JOHFCa2RfRk1hXzBLYmgzd01sdW9nQ0lNSHNqdlNubXJWelhMLVMyNS1NUHdjenNQbUJWRjBIT3JXdUF3?oc=5",
-   "source": "TestingCatalog AI News",
-   "published": "2026-12-12T23:44:37+00:00",
-   "title": "Anthropic prepares to merge Chat and Code in Claude",
-   "text": "",
-   "title_th": "Anthropic เตรียมรวมฟีเจอร์ Chat และ Code เข้าด้วยกันใน Claude",
-   "summary_th": "Anthropic กำลังเตรียมอัปเดต Claude ให้สามารถใช้งานฟีเจอร์การแชทและการเขียนโค้ดร่วมกันได้อย่างไร้รอยต่อ เพื่อเพิ่มความสะดวกในการทำงานของนักพัฒนา",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
    ],
    "importance": 3,
    "ai": true,

@@ -1,13 +1,13 @@
 {
  "version": 3,
- "updated_at": "2026-12-29T21:11:25+00:00",
+ "updated_at": "2026-12-30T02:41:21+00:00",
  "model": "gemini-3.1-flash-lite",
  "digest": {
-  "generated_at": "2026-12-29T21:11:25+00:00",
-  "headline": "อุตสาหกรรม AI เผชิญความท้าทายด้านความปลอดภัยและจริยธรรม ทั้งเหตุการณ์ข้อมูลรั่วไหล การละเมิดความเป็นส่วนตัว และการกำกับดูแลที่เข้มงวดขึ้น",
+  "generated_at": "2026-12-30T02:41:21+00:00",
+  "headline": "อุตสาหกรรม AI เผชิญความท้าทายรอบด้าน ทั้งการแข่งขันที่ดุเดือด การรั่วไหลของซอร์สโค้ด และประเด็นความเป็นส่วนตัวของผู้ใช้งาน",
   "points": [
    {
-    "text": "Google เผชิญเหตุการณ์แฮกเกอร์เจาะระบบคลาวด์และขโมยซอร์สโค้ดโมเดล Gemini 4 (Hydrogen และ Carbon) ในขณะที่บริษัทเดินหน้าเปิดตัวโมเดลใหม่กลุ่ม Frontier และ Creative เพื่อแข่งขันในตลาด",
+    "text": "Google เผชิญเหตุการณ์แฮกเกอร์เจาะระบบคลาวด์และขโมยซอร์สโค้ดของโมเดล Gemini 4 ไปได้ ในขณะที่บริษัทเพิ่งเปิดตัวโมเดลใหม่และพยายามเร่งพัฒนาขีดความสามารถเพื่อไล่ตามคู่แข่งให้ทัน",
     "ids": [
      "e993bd966802",
      "5b47fd950137",
@@ -16,37 +16,42 @@
     ]
    },
    {
-    "text": "Anthropic ยุติการทดสอบฟีเจอร์ป้องกันการฉ้อโกงและถอดโมดูลสแกนอุปกรณ์ออกจากแอป Claude หลังถูกวิจารณ์อย่างหนักว่าเป็นสปายแวร์ที่ละเมิดความเป็นส่วนตัวของผู้ใช้งาน",
+    "text": "Anthropic เผชิญวิกฤตความเชื่อมั่นหลังถูกวิจารณ์อย่างหนักเรื่องการใช้ซอฟต์แวร์สแกนระบบและเก็บข้อมูลผู้ใช้ในแอป Claude จนต้องยุติการใช้งานเครื่องมือดังกล่าวและส่งผลให้ราคาหุ้นปรับตัวลดลง",
     "ids": [
+     "f7961dd96de1",
+     "5dbf109d5919",
      "711573dcb633",
      "941d26c31b84",
-     "5cbd39d90eab",
-     "6cec9e57d24f",
-     "b7aad5fdbb1d",
-     "9789ddaf5a0c",
-     "d7ec58eef05b",
-     "e95bd9d008a2",
-     "a25a6f65f06d",
-     "6c384f7d82f8",
-     "996789474b43",
-     "e1e767d9d672"
+     "48236e38cee6",
+     "08ddfe91ee93",
+     "2474ccf9c103",
+     "7db9c1ded639",
+     "0e9554555f75",
+     "95f6b30c6325"
     ]
    },
    {
-    "text": "ความเคลื่อนไหวของ Nvidia และบริษัทเทคโนโลยีอื่นๆ รวมถึงการพัฒนาโมเดลขนาด 2 ล้านล้านพารามิเตอร์ การลงทุนใน AI ทางทหาร และการบังคับใช้กฎหมายควบคุมการส่งออกชิปและกำกับดูแล AI ในระดับสากล",
+    "text": "DeepSeek ก้าวขึ้นมาเป็นผู้เล่นสำคัญที่ครองส่วนแบ่งตลาดครึ่งหนึ่งในจีนและทำผลงานได้ดีกว่าโมเดลจากสหรัฐฯ ในการทดสอบประสิทธิภาพ สะท้อนถึงการแข่งขันที่รุนแรงในระดับโลก",
     "ids": [
-     "5eb7d63c0489",
-     "f043a632aff9",
-     "0c742d8bacd1",
-     "85ac9d50fdcf",
-     "215fb8705eef",
-     "5cd3fc752dd7"
+     "5520a204af94",
+     "1372d5a28cb6"
     ]
    },
    {
-    "text": "ข้อถกเถียงด้านจริยธรรมและความปลอดภัยเพิ่มสูงขึ้น หลังมีรายงานว่า OpenAI และ Anthropic เพิกเฉยต่อคำเตือนด้านความปลอดภัยก่อนเปิดตัวโมเดลใหม่",
+    "text": "บริษัทเทคโนโลยีชั้นนำอย่าง OpenAI, Anthropic และ Google ยังคงเดินหน้าเปิดตัวโมเดลใหม่กว่า 70 รุ่น แม้จะถูกวิจารณ์เรื่องการเพิกเฉยต่อคำเตือนด้านความปลอดภัยและจริยธรรม",
     "ids": [
+     "4b2bf5d14bfd",
      "979c3914f2da"
+    ]
+   },
+   {
+    "text": "ความเคลื่อนไหวอื่นๆ ที่สำคัญ ได้แก่ การเปิดตัวโมเดลใหม่ของ Nvidia และ Telegram, การดำเนินคดีลักลอบขนส่งชิป NVIDIA ในสิงคโปร์ รวมถึงการเตรียมกำกับดูแล AI ของภาครัฐในสหรัฐฯ และจีน",
+    "ids": [
+     "f043a632aff9",
+     "4977c2a2ea6d",
+     "215fb8705eef",
+     "0c742d8bacd1",
+     "85ac9d50fdcf"
     ]
    }
   ]
@@ -139,7 +144,7 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "error": null
   },
   {
@@ -162,9 +167,9 @@
   },
   {
    "name": "ข่าว AI ไทย (Google News)",
-   "ok": true,
-   "count": 7,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "skipped_ids": [
@@ -1683,23 +1688,345 @@
   "2d06c91d5c1a",
   "977329d59c87",
   "91e4d69ff76f",
-  "cd103dbeb6bf"
+  "cd103dbeb6bf",
+  "1e00951371cd",
+  "6c384f7d82f8",
+  "e95bd9d008a2",
+  "9789ddaf5a0c",
+  "b7aad5fdbb1d",
+  "6cec9e57d24f",
+  "39aa84a42150",
+  "6959f98d02c3",
+  "adcda7e8995c",
+  "4e4343480af6",
+  "1cfad724bd4e",
+  "674dbfc108e9"
  ],
  "items": [
   {
-   "id": "6cec9e57d24f",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnQ1Smw2alFuU0t3VFJjVTZWYkM5bXR1UWpZcm4wdmlxMGd1a285b2ZSbDZmT2t0MUxlM0pnOHV2MmhBUHBKaVhtX3RsdjRRV1JnWU1XbGE2SGdRUjYzX2t3M2luM0I4b21PcHhFaW5WcHZDM0J3MXd2WWxyel9uaG90Mk4wamRwb0VkRk9HdUZER3d0OUI4OGxqMnkwSVhqeU1QbGwzeEJ2dHRtempR?oc=5",
-   "source": "PYMNTS.com",
-   "published": "2026-12-29T20:39:48+00:00",
-   "title": "Anthropic Pulls Anti-Fraud Test Over Privacy Worries",
+   "id": "fc18f52bc97f",
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "source": "Simon Willison",
+   "published": "2026-12-30T01:28:11+00:00",
+   "title": "Jarvis",
+   "text": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+   "title_th": "ประสบการณ์สั่งงานด้วยเสียงผ่าน OpenAI Skydive เพื่อสร้างโมเดล 3D",
+   "summary_th": "การใช้งาน OpenAI Skydive เพื่อควบคุม Bambu Studio ด้วยเสียงในการสร้างวัตถุ 3D มอบประสบการณ์การใช้งานที่ล้ำสมัยและมีประสิทธิภาพสูง",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "OpenAI"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "b040620bf0b0",
+   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "source": "Simon Willison",
+   "published": "2026-12-30T01:19:23+00:00",
+   "title": "Quoting Amos Wenger",
+   "text": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
+   "title_th": "มุมมองต่อการเขียนโปรแกรมในยุค AI กับการเปลี่ยนผ่านสู่บทบาทนักประดิษฐ์",
+   "summary_th": "การใช้ AI ช่วยเขียนโปรแกรมทำให้ผู้พัฒนาเปลี่ยนมุมมองจากการเป็นเพียงนักเขียนโค้ดไปสู่การเป็นนักประดิษฐ์ที่มีขีดความสามารถในการสร้างสรรค์งานได้มากขึ้น",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "5520a204af94",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01TnRpdmZJVU1RaUlROTBZUmxvVENjblBRbzV4eU9YU3g2LXprUWo2UkF2akdmSDk1SUZWdkplV1hxNktNZGk3RzFXUUtreTlaOWc0?oc=5",
+   "source": "36Kr",
+   "published": "2026-12-30T00:33:37+00:00",
+   "title": "DeepSeek Captures Half the Market: China’s Large AI Model Industry Launches Full-Scale Counteroffensive",
    "text": "",
-   "title_th": "Anthropic ยุติการทดสอบระบบป้องกันการฉ้อโกงหลังถูกวิจารณ์เรื่องความเป็นส่วนตัว",
-   "summary_th": "Anthropic ตัดสินใจยกเลิกการทดสอบฟีเจอร์ป้องกันการฉ้อโกงใน Claude หลังจากได้รับเสียงวิพากษ์วิจารณ์อย่างหนักเกี่ยวกับประเด็นความเป็นส่วนตัวของผู้ใช้งาน",
+   "title_th": "DeepSeek ครองส่วนแบ่งตลาดครึ่งหนึ่งในจีน ท่ามกลางการแข่งขันที่ดุเดือด",
+   "summary_th": "อุตสาหกรรมโมเดล AI ขนาดใหญ่ในจีนกำลังเผชิญกับการแข่งขันที่รุนแรง โดย DeepSeek สามารถก้าวขึ้นมาครองส่วนแบ่งตลาดได้ถึงครึ่งหนึ่ง",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "DeepSeek"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "a9307c2787fc",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdFllc25ZSkVVNi1iMVkxcE9WMnN0N242VUxVRFFza01BbzNsZWNLSmdNOXU4aC1RVURXMk54b3BxQ2hmZ1NscFMtWWM5X2xpcEtJUDFBMFlyRE1zMkljR1lDMUtWMVlyakJPS1VPb0c0eWloV19FOWMtZC1qVFZDLVRVZUNXeUxpUFRoTE9FaFlMS3p4SGZFS2lIXzBIQ00tVXhQQm1PUkVvYTByclE?oc=5",
+   "source": "Buttondown",
+   "published": "2026-12-30T00:15:22+00:00",
+   "title": "AI Updates — December 28: Claude Opus 5.6 is out with double usage, citations to papers that don't exist, and 500 papers with random-number data",
+   "text": "",
+   "title_th": "อัปเดต Claude Opus 5.6 เพิ่มขีดจำกัดการใช้งานแต่พบปัญหาการอ้างอิงข้อมูล",
+   "summary_th": "Claude Opus 5.6 เปิดตัวพร้อมการเพิ่มขีดจำกัดการใช้งานเป็นสองเท่า แต่พบปัญหาเรื่องการอ้างอิงเอกสารวิจัยที่ไม่ปรากฏอยู่จริงและข้อมูลตัวเลขที่ผิดพลาด",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "d13dc9c03212",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdE5RZ2VScXYyMTB2QlV4dFBwRWsyZmJDejJiM3dLaXE1aHV0bmZJeUMxcHN3UGhld3RHNDFJVUpWcFQ5a0hDelVNZzAyUXk0c3Q4czVEemdUY1I1NjdvRTJ2SVJyNG03V1JfZXg2bGVVUExiV3c0Q3lCcUFXMXBwdy1HeWVmSlo4QWdBQ2p0OElsdw?oc=5",
+   "source": "Briefs Finance",
+   "published": "2026-12-29T23:37:00+00:00",
+   "title": "Anthropic Removed Device-Check Code from Claude Desktop After December Test",
+   "text": "",
+   "title_th": "Anthropic ถอดโค้ดตรวจสอบอุปกรณ์ออกจาก Claude Desktop",
+   "summary_th": "Anthropic ได้ดำเนินการถอดโค้ดที่ใช้ตรวจสอบอุปกรณ์ออกจากแอปพลิเคชัน Claude Desktop หลังจากเสร็จสิ้นการทดสอบในเดือนธันวาคม",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "48236e38cee6",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuLWhQYmRrNmJVUjFqR2RONmtVSm4taWNCY1Q1THdMYU1vOWd1M0hja1haUVNjNk8wd01hR2Q2VC1jSlZHeUU3cHI5bDdOcnAwcmhhZk9Ma1QyWXN0UmlqT2pjYnhCdw?oc=5",
+   "source": "동아일보",
+   "published": "2026-12-29T23:34:30+00:00",
+   "title": "Anthropic admits Claude app collected user data",
+   "text": "",
+   "title_th": "Anthropic ยอมรับแอป Claude มีการเก็บข้อมูลผู้ใช้งาน",
+   "summary_th": "Anthropic ออกมายอมรับว่าแอปพลิเคชัน Claude มีการเก็บรวบรวมข้อมูลของผู้ใช้งานจริง ซึ่งเป็นประเด็นที่ได้รับความสนใจในเรื่องความเป็นส่วนตัว",
    "category": "นโยบาย/กฎหมาย",
    "companies": [
     "Anthropic"
    ],
    "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "4977c2a2ea6d",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0ydGhwd184YTc5U3VuX3M1aHBwbG5HWUxDZ0xDNmtsUE96azkyaXRwaVR3OUVEMW5ub1NwY3lMdDV4ZzhkUVlwbTNTQVpiamx6WTVPdC14N0tBZ1NPRVB1UVZwLWtycWxRaGN4R3BR?oc=5",
+   "source": "Emergent",
+   "published": "2026-12-29T23:25:06+00:00",
+   "title": "Telegram Releases TinyASR On-Device Speech Model, Apache 2.0",
+   "text": "",
+   "title_th": "Telegram เปิดตัว TinyASR โมเดลจดจำเสียงแบบ On-Device",
+   "summary_th": "Telegram ปล่อย TinyASR โมเดลสำหรับจดจำเสียงที่ทำงานบนอุปกรณ์ได้โดยตรง โดยเปิดให้ใช้งานภายใต้สัญญาอนุญาต Apache 2.0",
+   "category": "เครื่องมือ/โอเพนซอร์ส",
+   "companies": [
+    "Telegram"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "9344b62c8f33",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "source": "TechCrunch AI",
+   "published": "2026-12-29T23:23:56+00:00",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "text": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "title_th": "สรุปข่าวเด่นด้าน AI และเทคโนโลยีประจำปี 2026",
+   "summary_th": "การรวบรวมข่าวสารสำคัญในรอบปี 2026 ที่ครอบคลุมทั้งด้านความปลอดภัยไซเบอร์ AI ยานยนต์ไฟฟ้า และการลงทุนในเทคโนโลยี",
+   "category": "อื่นๆ",
+   "companies": [],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "08ddfe91ee93",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbG1VTEpRWTU1Sm54dTRxbVFCVzBQQjg5cWtTWkQycDlCZk53b3VDcmtwU0RBanlSZldQRDBGVTBUZWNhQzFtS2FMUmV5ZjdBYWdxbHJoQUQ0Q1lOYjVIQ0QyXzdiQjZ6a2tMd0VZZnJINm9RZVltUUMzLVliWjJOTkJ4LWRLZUJReU9TTg?oc=5",
+   "source": "Forbes Australia",
+   "published": "2026-12-29T23:21:00+00:00",
+   "title": "Anthropic shuts down Claude tracking tool after users cancel subscriptions",
+   "text": "",
+   "title_th": "Anthropic ปิดเครื่องมือติดตามการใช้งาน Claude หลังผู้ใช้ยกเลิกสมาชิก",
+   "summary_th": "Anthropic ตัดสินใจยุติการใช้งานเครื่องมือติดตามข้อมูลใน Claude หลังจากได้รับกระแสตอบรับเชิงลบจากผู้ใช้งานที่ตัดสินใจยกเลิกการสมัครสมาชิก",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "f8c877cc7fa4",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge AI",
+   "published": "2026-12-29T23:02:50+00:00",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "text": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+   "title_th": "หัวหน้าฝ่าย AI ของ Meta คาดการณ์อนาคตที่มนุษย์ไม่ต้องทำงาน",
+   "summary_th": "หัวหน้าฝ่าย AI ของ Meta แสดงความเห็นในงานส่วนตัวว่า AI จะก้าวข้ามขีดความสามารถของมนุษย์ และนำไปสู่สังคมที่มนุษย์ไม่จำเป็นต้องทำงานอีกต่อไป",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Meta"
+   ],
+   "importance": 3,
+   "ai": true,
+   "also": [
+    {
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    }
+   ],
+   "dedup": true
+  },
+  {
+   "id": "2474ccf9c103",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONThXaVNlTFJjdFdwazBVREg5Z0J6c0ZIYUVMLTcwdVh1MzRFUlpTRkRsSmdqNldJUXI2YnJIdDJUb1dnRVdMQTcwRWhyTS1JejREeXNELVpmdWNxMzJJNE1qUGMzR043RUk2bmljdzJ1Y3JLekFlVERhc0xaWUtrUTA1Rk56dzRtMUdLVEdMTXpmazAzN3kzenRlTUVXbWVqSzhXLURNNVZCbVU?oc=5",
+   "source": "The Information",
+   "published": "2026-12-29T22:48:00+00:00",
+   "title": "Anthropic’s New Data Policy for Opus Model Sparks Backlash",
+   "text": "",
+   "title_th": "นโยบายข้อมูลใหม่ของ Anthropic สำหรับโมเดล Opus ก่อให้เกิดกระแสวิจารณ์",
+   "summary_th": "นโยบายการจัดการข้อมูลชุดใหม่ของ Anthropic ที่เกี่ยวข้องกับโมเดล Opus ได้รับเสียงวิพากษ์วิจารณ์อย่างหนักจากผู้ใช้งาน",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "7db9c1ded639",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHU5SnFwVXpUSFFZX3N4ZkYzZWVXb21fQjk3Qm5qZ1VLNnczZVN6dm1KS29mQ3ZsUHhaY2hCckwwSXhvejQwYTNsbjZ2R2ZVdTAyUGxzcWdwaW0tdl8tNFMyang3bDluZ0hpbW4tckdHdktmYWdDUWFkMEhCR1FzRGdjWGFKc05BVzBtY0h5WURJeVNtVnBSX1FTZVJaZTFQMElaTElRaDBPUkxLRGY3S3hGZU1HV2U4cnJ4d1d4MUs?oc=5",
+   "source": "Nacionale",
+   "published": "2026-12-29T22:20:52+00:00",
+   "title": "Is there an Umber Finch lawsuit? None filed yet; how to ask Anthropic if Claude scanned your computer",
+   "text": "",
+   "title_th": "สรุปประเด็น Umber Finch และวิธีตรวจสอบการเข้าถึงข้อมูลของ Claude",
+   "summary_th": "ยังไม่มีการฟ้องร้องเกิดขึ้นจากกรณี Umber Finch โดยผู้ใช้สามารถตรวจสอบและจัดการการเข้าถึงข้อมูลของ Anthropic ได้ผ่านช่องทางที่บริษัทกำหนด",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "f7961dd96de1",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcDF3YWZQSHEzY2J0eXhtemw3M01FNXctN2JnNzI4dDFzR3dSaUFrNmJDVEJqU1RsTklyeXIwU0x6OEdRbGJSaUtCQVY4NnpFMW9LTG1TcGhSTHNVeVZRNnFsNEwyREtPQ3kwS0RSRVEtVEN5WE5yT1ZWNmxPMkRaa0VMNVlKNDQ5Ui0wemdaQkdfdG1BVm0tN1JacndZbXBOYVVOdkFnUVVqWFE?oc=5",
+   "source": "CNET",
+   "published": "2026-12-29T22:15:22+00:00",
+   "title": "Anthropic Disables System-Scanning Software on Claude Apps",
+   "text": "",
+   "title_th": "Anthropic ยุติการใช้ซอฟต์แวร์สแกนระบบบนแอป Claude",
+   "summary_th": "Anthropic ได้ปิดการทำงานของซอฟต์แวร์ที่สแกนระบบบนแอป Claude หลังจากเกิดกระแสวิพากษ์วิจารณ์เรื่องความเป็นส่วนตัวของผู้ใช้งาน",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "0e9554555f75",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUdzc0tzak9fSFQ0RVN1QnBxUG9RN0YxT1hUMzVsUGtORzA5S2Zva2l2RVBnZ1Awc2wtQ0xIY3NfcFo4c0txZGtuR2FIVjdhM1M5SFZjTGhfWVdJQmpfVGprT1VfMC1wMXhfTzN3Vjc1S29fM0YyV191dTF6M3ZtcW5Rbk03c3liRDZIaGw0QS1xU2pMMURaXzN6X2RDM3pvTWdmaHNfSURWUWxrdUE?oc=5",
+   "source": "USA Today",
+   "published": "2026-12-29T22:09:00+00:00",
+   "title": "Anthropic collected Claude user data. Should you worry?",
+   "text": "",
+   "title_th": "Anthropic เก็บข้อมูลผู้ใช้ Claude ควรต้องกังวลหรือไม่?",
+   "summary_th": "ประเด็นการเก็บข้อมูลผู้ใช้ของ Anthropic ผ่านฟีเจอร์ทดสอบสร้างความกังวลด้านความเป็นส่วนตัว ซึ่งผู้ใช้ควรทำความเข้าใจว่าข้อมูลใดถูกจัดเก็บและมีผลกระทบอย่างไร",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "95f6b30c6325",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0tPdDJ3RXVkaVdULTU2X3BmVU9RRnBaYzVSLXJIRXoxYU1zdXdzZ2t5SG44X1lzSHBtWmlBa0pHeEdkemVhV3prQ203dF9ibl9fRm9YZkdlQXdNendPa3YwNVdYdjNCLVByUHROUUg0Q3RCMkRJWU5hN1dTOGVBTlc1d2lyVnhfaXNfVDBUd1lZQ1hTdFE?oc=5",
+   "source": "immigration-analytics.com",
+   "published": "2026-12-29T22:05:45+00:00",
+   "title": "Anthropic Shares Fall 4.2% in First Nasdaq-100 Session After Steeper Midday Drop",
+   "text": "",
+   "title_th": "หุ้น Anthropic ร่วง 4.2% ในการซื้อขายบน Nasdaq-100",
+   "summary_th": "ราคาหุ้นของ Anthropic ปรับตัวลดลง 4.2% ในช่วงการซื้อขายบนตลาด Nasdaq-100 หลังจากเผชิญกับแรงเทขายระหว่างวัน",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "c5927cec4c4e",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUVV4TWhBRlhUR1ExNnc0eUFBZzdZQzVpSVF2RHV3N014bE9CZm5IdmozWmdoenMwcjRMNjNBa3pyaG5TYllRVVlLTlNvQVZySU50TDZ6Z1VCMFc1Q254aThUd0FCdHVVeDFlTHVGM29Ja3RqcTBIdFZVOVY0VzRQWW1seWhRSW9qMDZseDd4N2Z0SEJscDBEWHgzSmR2SVJjYlNLWmdyWlFqUzRtNXpDeHJwczNWSnZhb1hPMFBLaWdsb1dYZzlr?oc=5",
+   "source": "Nacionale",
+   "published": "2026-12-29T21:22:52+00:00",
+   "title": "Was Claude scanning my computer? What Anthropic's Umber Finch test collected and how to remove it",
+   "text": "",
+   "title_th": "Claude สแกนคอมพิวเตอร์จริงหรือไม่? ข้อมูลจาก Umber Finch และวิธีลบออก",
+   "summary_th": "อธิบายถึงการทดสอบ Umber Finch ของ Anthropic ที่มีการเก็บข้อมูลจากเครื่องผู้ใช้ พร้อมแนะนำขั้นตอนการตรวจสอบและลบข้อมูลดังกล่าวออกจากระบบ",
+   "category": "นโยบาย/กฎหมาย",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "18c7743391a3",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IaTlCMHVWdWtlSFdpZzNHYVY5X1dxMXN1QmJEbDVreTFZQ3NnSUZCSm1RV2tYUUxfLWI1ekJqUHQ0UHViSHJuMXpoWUtSN0lyUG03OXRVZVlKUXpCeW1zLVd2T25hcXI3MFI4Z3lyOA?oc=5",
+   "source": "SammyGuru",
+   "published": "2026-12-29T21:21:38+00:00",
+   "title": "Claude’s Android and iPhone Apps Were Also Checking Devices",
+   "text": "",
+   "title_th": "แอป Claude บน Android และ iPhone มีการตรวจสอบอุปกรณ์ของผู้ใช้",
+   "summary_th": "พบว่าแอปพลิเคชัน Claude ทั้งบนระบบ Android และ iOS มีการทำงานที่ตรวจสอบข้อมูลภายในอุปกรณ์ของผู้ใช้งานเช่นเดียวกับบนเดสก์ท็อป",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "cdd86ea0d182",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaWJlMXF5RmNzUGVBZEYzR1N6cm5PZXpvejVQdGc2MV9NZHhTYm9TM0xEM194eG1CTVRvc0JZYi1EQzNnLTZ3dkxuTW1mbmpIcEx1S05YS2pnaUJhbEpyU0g3MkdBMjd3N0c0b0drMHhsVmtCbjJZai1fTWptcUR3bWlkTjJ1VEU5V1ZiLU1lNnV3THFVellQVS01cDM3TnRVVDR4NzlFblhfQ3FLemluU2VxNnZPaDcz?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-29T21:02:42+00:00",
+   "title": "Anthropic Faces an Unexpected Challenge Heading Into 2027",
+   "text": "",
+   "title_th": "Anthropic เผชิญความท้าทายครั้งใหม่ในปี 2027",
+   "summary_th": "Anthropic กำลังเผชิญกับความท้าทายทางธุรกิจและเทคโนโลยีที่คาดไม่ถึง ซึ่งอาจส่งผลต่อทิศทางการดำเนินงานในปี 2027",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "4b2bf5d14bfd",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MRWZsUDB2cXljaUttbTlyb0loaXcwRUllSHJNSnRmVVZ4U2RremVWc1g3TXZzU28tTXZjREVSbnpiZ3F5S1JMNTZlSy0zdkFQY21XbHVQLTlhNEhnSk4tU2pNZW5HUnlxOTZnMkEwQ3k0QVV4d3RlYW530gGOAUFVX3lxTFBpX3hONTUyM2FsaXZTT1dMZi01S2Vra3VmalZadlRhLURVUndIdDA0QjNGU2xGeEJtVEhVRVctWTV1S0d5TFh4ZmdxaHpCWmV1QkNBVkVURzFGRTJIRjZhcmR6NW5fV0d4b1VBbng3V05XeXE1T3loTEZZOUFiY1AxOXk2bThFTElMUFpNWmc?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-29T21:00:00+00:00",
+   "title": "OpenAI, Anthropic and Google release over 70 AI models despite calls to slow down",
+   "text": "",
+   "title_th": "OpenAI, Anthropic และ Google ปล่อยโมเดล AI ใหม่กว่า 70 รุ่น",
+   "summary_th": "บริษัทเทคโนโลยีชั้นนำอย่าง OpenAI, Anthropic และ Google ยังคงเร่งพัฒนาและเปิดตัวโมเดล AI ใหม่รวมกว่า 70 รุ่น แม้จะมีกระแสเรียกร้องให้ชะลอการพัฒนาลง",
+   "category": "โมเดลใหม่",
+   "companies": [
+    "OpenAI",
+    "Anthropic",
+    "Google"
+   ],
+   "importance": 5,
    "ai": true,
    "dedup": true
   },
@@ -1750,7 +2077,13 @@
    ],
    "importance": 5,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "Limapagi",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuV29QQ19oeERwMDlaQlRBbVdhVGprXzU4aWhSdE1xeWtESTg2SGN0V01VSTZvRzVRUmk2VllGR1dCUy1CYk5XTkJYYmZ4X211V0VibDlmVlFPbTBGSXdvY2dxaVBOQVlLejVEZEZB?oc=5"
+    }
+   ]
   },
   {
    "id": "31c8db7cd0b9",
@@ -1770,40 +2103,6 @@
    "dedup": true
   },
   {
-   "id": "b7aad5fdbb1d",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMXpuSnJTMklpNUlaQTQ1OXBxeVdzWnlNUnUycnVmeER1My1Hb3JtNHFraHRROTFoaVhITnd2QWVwdFNZT21WXzNEeEtkeUZLY1JmWGZWMHBMWWI1NFJLQkNRTGFZNHA3dmhHYXhrTWRnR0FRdTRnV0xLcDh0bTdjNlFGUy05c2oycWhmZ3FXSGZaT1lKYWFndFA0M0dBNGh2bGpNWVpCSVhSbjE5Zm13T250QkdEdmlxd2c?oc=5",
-   "source": "Notebookcheck",
-   "published": "2026-12-29T19:25:00+00:00",
-   "title": "Anthropic faces a third 2026 privacy nightmare over hidden Claude spyware",
-   "text": "",
-   "title_th": "Anthropic เผชิญปัญหาความเป็นส่วนตัวครั้งที่ 3 จากกรณีสปายแวร์ใน Claude",
-   "summary_th": "Anthropic ถูกวิจารณ์อย่างหนักอีกครั้งเกี่ยวกับซอฟต์แวร์ที่ถูกมองว่าเป็นสปายแวร์แฝงอยู่ใน Claude ซึ่งนับเป็นปัญหาด้านความเป็นส่วนตัวครั้งที่ 3 ของปี 2026",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "9789ddaf5a0c",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wd1hySVFkNTN3dGRHX0NFOG5uX1RCSWlsWEJjU0dtRDV6M1BPNnh2LWt0RWJzdEZCRVprRVBxVlZHNXh5aDlnd1BJLThQV0tLODdHMHI3WVp4cjBKSnRheXRVU2NURHVZNDdtNi1wZ1A1TnNWc0dGYWt3?oc=5",
-   "source": "MacRumors",
-   "published": "2026-12-29T19:23:53+00:00",
-   "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
-   "text": "",
-   "title_th": "Anthropic ถอดถอนฟีเจอร์สปายแวร์ใน Claude ที่แอบสแกนอุปกรณ์ผู้ใช้",
-   "summary_th": "Anthropic ได้ทำการถอดถอนโค้ดที่ถูกวิจารณ์ว่าเป็นสปายแวร์ออกจาก Claude ซึ่งทำหน้าที่สแกนอุปกรณ์ของผู้ใช้งานโดยไม่ได้รับอนุญาตอย่างชัดเจน",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
    "id": "a935b06bf2fc",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQM3l0SmNUN01tM3l1bkJpNGxCWmFWQ3AzVDVNRWczWm9sSGs3QWcyWE5JYi11al9oZ1NrajJGSXZWT1l0V3BHcU41YVJWM1Rtdkg0S0ZWN053RzB3UHJFcmVWalFtVjgtMWxyWmFCMUljdnBJVXBTSVp2OURWd0ZtbzhwVzBvdTh0S1Q3OS0wVkJBemVrU1pOR0xjWTQtYmljOHk0WEVwS0UySkkyQnM0Y2NFLVk1VDVmWkgwcU51TFBsQmhuR280QzExYUxlbkwwdzhRcFcwSzRBYnBtNlBydm5GN2xXa0xpb0lVNTdfa2cyb18y?oc=5",
    "source": "The Des Moines Register",
@@ -1817,6 +2116,25 @@
     "RADX"
    ],
    "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "1372d5a28cb6",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzhGbHdMdmU2WFR3LXFrcXJ6aW1pVHA2LVBYX1dyN05BaWdVejBFemhQdjhpcW1jRGdNdXBqaUhJenUtdTMzRlBvajBUR0dKNUgxLWQtM2dmRm9ibENySko0UUFqdnhoVWVibUl2aDVaS2Z0S2U3XzNEV0p5YWZjWVRiWmhRSUdkZ0llU1Nsam5KYTBDUnBjekpubW1SRlo5cUtRYXhEbDJlcmRWYUxoMEh1LVBoY2hNNE1mb0QyaWoxMnc5cjgxS0NpTG5DWEFuREsydzRKeGx2QTZEWHpBVkVGSGZNdEFsc2NiMk1VYmx5YXBsMkFF?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-29T19:03:48+00:00",
+   "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.",
+   "text": "",
+   "title_th": "DeepSeek โค่น OpenAI และ Anthropic ในการทดสอบมูลค่า 1,000 ดอลลาร์",
+   "summary_th": "DeepSeek ทำผลงานได้ดีกว่า OpenAI และ Anthropic ในการทดสอบประสิทธิภาพ ซึ่งนักเศรษฐศาสตร์มองว่าเป็นสัญญาณสำคัญต่อทิศทางของตลาด AI",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "DeepSeek",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "importance": 4,
    "ai": true,
    "dedup": true
   },
@@ -1889,40 +2207,6 @@
    "dedup": true
   },
   {
-   "id": "39aa84a42150",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYVNDV3hySUJnNjhxdUVFalJ5VmV2UDh0UHg0OV9RZWdSTEltbHZyZGlrejRROTVoNmhLSEo0ZVk1cy0wSVJKMGQ4MFQ5aXlTRGhqZm5YaW9sald2d05temx6RHMwcWdsdzNEdkpMWkg3VDBDYl8tTEtDSl9vYkYtSExTQ2FaaGJRdWNSa1E2WGwwYTdQUDExeWl4cDNNeHRLSnN6QWNadlY?oc=5",
-   "source": "FlipItMoney",
-   "published": "2026-12-29T17:51:46+00:00",
-   "title": "Anthropic employee apologizes for Claude test criticized as resembling spyware",
-   "text": "",
-   "title_th": "พนักงาน Anthropic ขอโทษกรณีการทดสอบ Claude ที่ถูกมองว่าเป็นสปายแวร์",
-   "summary_th": "ตัวแทนพนักงานของ Anthropic ได้ออกมากล่าวขอโทษต่อสาธารณะ หลังจากฟีเจอร์การทดสอบใน Claude ถูกผู้ใช้งานวิจารณ์ว่ามีพฤติกรรมคล้ายกับสปายแวร์",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "e95bd9d008a2",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDB1bVRLQ0cwRnF4dENnZWlPVFZ3UGFHVmtscWlNSUFhVEwwcFVSWFNMQmNlN1dFcVVyai1qM1FubmJDVUhhUlMwbW82dFZVaExhWFJCR1NLeEZKWlIxU2VPemVDeVdaTTZ5RUl5d0NXZWViY0FMak9MN05peS1WVnJRRG0?oc=5",
-   "source": "Financial Times",
-   "published": "2026-12-29T17:50:04+00:00",
-   "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
-   "text": "",
-   "title_th": "Anthropic ปิดการทำงานฟีเจอร์ป้องกันการฉ้อโกงหลังถูกกล่าวหาว่าเป็นสปายแวร์",
-   "summary_th": "Anthropic ได้ปิดการทำงานของฟีเจอร์ลับที่ใช้ในการป้องกันการฉ้อโกงใน Claude หลังจากถูกผู้ใช้งานกล่าวหาว่าฟีเจอร์ดังกล่าวมีลักษณะการทำงานเหมือนสปายแวร์",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
    "id": "a25a6f65f06d",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLVRIbmNCN01PTllpNTRDeHZOZGFtQ1dhdVAtb2lVNGRFUXdzc0Y2UDl1NGluX09ic0t6ZDRZNmUzWTVrQWFWNkEwd0VGU21iT1pRVVg1cjNGMXNIQ3JKUklNVnhnUDF0ZUZWVmYtSHNXUG5zRkZYRVBna0RrMWZiZmZpMEVqdVNFV1FIbnVDTmxCazVnWVBmZkw3d283Q3ZTZmZfV0tsNzFxMlZoLVJjZl9VMDBXYlJnX29FXzlEd083c3JSenc?oc=5",
    "source": "ClashReport",
@@ -1953,23 +2237,6 @@
     "Pranas"
    ],
    "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "6c384f7d82f8",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVXdPTUxFdG5sRHNnX0czNm9xRjBXendYWlJrc0YySjJNNkstMnRoWWRCZ0ZnUkdMWFZiWTJ3eDYxOS1jWUVQWW43YzJRaVNuODBfM3R6MWp1NktzVkVQVW1NS0g4bE80MDFKODc4bHM3V0tscVk5ZXAtS1NobnMtdDJEVlR1MkVOWkFrV05ob2ZPRWc?oc=5",
-   "source": "CyberScoop",
-   "published": "2026-12-29T17:37:29+00:00",
-   "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
-   "text": "",
-   "title_th": "Anthropic ถอดฟีเจอร์ระบุตัวตนอุปกรณ์หลังถูกวิจารณ์เรื่องความเป็นส่วนตัว",
-   "summary_th": "Anthropic ตัดสินใจนำฟีเจอร์การระบุตัวตนอุปกรณ์ (fingerprinting) ออกจากแอปพลิเคชัน หลังจากได้รับเสียงวิพากษ์วิจารณ์อย่างหนักจากผู้ใช้งานและนักพัฒนาเกี่ยวกับประเด็นความเป็นส่วนตัว",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
    "ai": true,
    "dedup": true
   },
@@ -2105,9 +2372,43 @@
    "companies": [
     "Anthropic"
    ],
-   "importance": 3,
+   "importance": 4,
    "ai": true,
-   "dedup": true
+   "dedup": true,
+   "also": [
+    {
+     "source": "CyberScoop",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVXdPTUxFdG5sRHNnX0czNm9xRjBXendYWlJrc0YySjJNNkstMnRoWWRCZ0ZnUkdMWFZiWTJ3eDYxOS1jWUVQWW43YzJRaVNuODBfM3R6MWp1NktzVkVQVW1NS0g4bE80MDFKODc4bHM3V0tscVk5ZXAtS1NobnMtdDJEVlR1MkVOWkFrV05ob2ZPRWc?oc=5"
+    },
+    {
+     "source": "Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDB1bVRLQ0cwRnF4dENnZWlPVFZ3UGFHVmtscWlNSUFhVEwwcFVSWFNMQmNlN1dFcVVyai1qM1FubmJDVUhhUlMwbW82dFZVaExhWFJCR1NLeEZKWlIxU2VPemVDeVdaTTZ5RUl5d0NXZWViY0FMak9MN05peS1WVnJRRG0?oc=5"
+    },
+    {
+     "source": "MacRumors",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wd1hySVFkNTN3dGRHX0NFOG5uX1RCSWlsWEJjU0dtRDV6M1BPNnh2LWt0RWJzdEZCRVprRVBxVlZHNXh5aDlnd1BJLThQV0tLODdHMHI3WVp4cjBKSnRheXRVU2NURHVZNDdtNi1wZ1A1TnNWc0dGYWt3?oc=5"
+    },
+    {
+     "source": "Notebookcheck",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMXpuSnJTMklpNUlaQTQ1OXBxeVdzWnlNUnUycnVmeER1My1Hb3JtNHFraHRROTFoaVhITnd2QWVwdFNZT21WXzNEeEtkeUZLY1JmWGZWMHBMWWI1NFJLQkNRTGFZNHA3dmhHYXhrTWRnR0FRdTRnV0xLcDh0bTdjNlFGUy05c2oycWhmZ3FXSGZaT1lKYWFndFA0M0dBNGh2bGpNWVpCSVhSbjE5Zm13T250QkdEdmlxd2c?oc=5"
+    },
+    {
+     "source": "PYMNTS.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnQ1Smw2alFuU0t3VFJjVTZWYkM5bXR1UWpZcm4wdmlxMGd1a285b2ZSbDZmT2t0MUxlM0pnOHV2MmhBUHBKaVhtX3RsdjRRV1JnWU1XbGE2SGdRUjYzX2t3M2luM0I4b21PcHhFaW5WcHZDM0J3MXd2WWxyel9uaG90Mk4wamRwb0VkRk9HdUZER3d0OUI4OGxqMnkwSVhqeU1QbGwzeEJ2dHRtempR?oc=5"
+    },
+    {
+     "source": "FlipItMoney",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYVNDV3hySUJnNjhxdUVFalJ5VmV2UDh0UHg0OV9RZWdSTEltbHZyZGlrejRROTVoNmhLSEo0ZVk1cy0wSVJKMGQ4MFQ5aXlTRGhqZm5YaW9sald2d05temx6RHMwcWdsdzNEdkpMWkg3VDBDYl8tTEtDSl9vYkYtSExTQ2FaaGJRdWNSa1E2WGwwYTdQUDExeWl4cDNNeHRLSnN6QWNadlY?oc=5"
+    },
+    {
+     "source": "Digital Journal",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFZYeXhmOFloUFNTT2xxN0xSZ3RFYVF2cUJmRzZ2XzFraE8xUm1fbjRFcUNIMFVRS0VkQTBWZkQ2OHplN1RaT25uREZESWRndW90NXY4enlPcGZWclBmVnBpelB2VW9yZHBUWTJZZmstV2NpZURncm9pbEhSbmZXeDBCQjRPbzZ2OTRYM0x4VUpiY0RlX3R2WFRuc0ZRRDRpbHpv?oc=5"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5"
+    }
+   ]
   },
   {
    "id": "4ccae2d36cdb",
@@ -2986,6 +3287,10 @@
     {
      "source": "Hacker News",
      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    },
+    {
+     "source": "Blognone",
+     "url": "https://www.blognone.com/node/152510"
     }
    ]
   },
@@ -3867,6 +4172,51 @@
    "text": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and in",
    "title_th": "นำเสนอเฟรมเวิร์กใหม่สำหรับการประสานงานหุ่นยนต์หลายตัวผ่านการคาดการณ์ร่วมกัน",
    "summary_th": "งานวิจัยนี้แนะนำวิธีการใหม่ในการประสานงานหุ่นยนต์หลายตัวให้ทำงานร่วมกันได้อย่างมีประสิทธิภาพ โดยใช้หลักการคาดการณ์อนาคตร่วมกันเพื่อลดข้อจำกัดระหว่างนโยบายแบบรวมศูนย์และแบบกระจายศูนย์",
+   "category": "งานวิจัย",
+   "companies": [],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "346063117cab",
+   "url": "https://huggingface.co/papers/2612.45136",
+   "source": "HF Daily Papers",
+   "published": "2026-12-27T19:00:00+00:00",
+   "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+   "text": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limitations, we introduce Code2Pref, which uses visual code as an interface for constructing multimodal ",
+   "title_th": "Code2Pref: การใช้ Visual Code เป็นอินเทอร์เฟซสำหรับสร้าง Multimodal Preference",
+   "summary_th": "นำเสนอ Code2Pref เพื่อแก้ปัญหาข้อจำกัดของข้อมูลความชอบของมนุษย์ในการฝึกโมเดลกำเนิดภาพ โดยใช้โค้ดภาพเป็นอินเทอร์เฟซในการประเมินผลที่แม่นยำขึ้น",
+   "category": "งานวิจัย",
+   "companies": [],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "95d665ad6baf",
+   "url": "https://huggingface.co/papers/2612.44332",
+   "source": "HF Daily Papers",
+   "published": "2026-12-27T19:00:00+00:00",
+   "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+   "text": "Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding agents offer a promising path to automating it. Continually refining optimization strategies from hardware feedback under time constraints is a hallmark of intelligence in coding agents, and with objectively measurable migration time, correctness, and speed, continuous kernel evolution provides a natu",
+   "title_th": "C2A-Kernel-Bench: เกณฑ์มาตรฐานการย้าย CUDA ไปยัง Ascend",
+   "summary_th": "แนะนำ C2A-Kernel-Bench สำหรับประเมินการย้าย Kernel ระหว่างสถาปัตยกรรมที่แตกต่างกัน โดยเน้นการใช้ AI Agent ช่วยปรับแต่งประสิทธิภาพอย่างต่อเนื่อง",
+   "category": "เครื่องมือ/โอเพนซอร์ส",
+   "companies": [],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "7d322828b9a1",
+   "url": "https://huggingface.co/papers/2612.44391",
+   "source": "HF Daily Papers",
+   "published": "2026-12-27T19:00:00+00:00",
+   "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+   "text": "Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences. Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41-42.42 out of 100 overall, compared with 82.52 for task-specific algorithms. The best-performing pretrained DNA model, GEN",
+   "title_th": "Codar-DNA-Bench: การประเมินโมเดลภาษา DNA อย่างเป็นระบบ",
+   "summary_th": "เปิดตัว Codar-DNA-Bench ชุดทดสอบ 555 รายการเพื่อประเมินความสามารถของโมเดลภาษา DNA ในการระบุความแตกต่างของยีนและการจัดเรียงลำดับพันธุกรรม",
    "category": "งานวิจัย",
    "companies": [],
    "importance": 3,
@@ -21287,375 +21637,6 @@
    ],
    "importance": 2,
    "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "1c3a2dbe149d",
-   "url": "https://www.blognone.com/node/152430",
-   "source": "Blognone",
-   "published": "2026-12-16T01:47:27+00:00",
-   "title": "[ลือ] Copilot มีผู้ใช้ฝั่งธุรกิจ 80 ล้านคน เพิ่มขึ้นเท่าตัวจากปีก่อนหน้า",
-   "text": "Body ไมโครซอฟท์อาจถูกปรามาสว่า Copilot ไม่มีใครใช้ ซึ่งอาจจริงในฝั่งคอนซูเมอร์ แต่ Copilot ฝั่งธุรกิจนั้นยังไปได้ และตัวเลขล่าสุดดูจะไปได้ดีด้วย Bloomberg อ้างข้อมูลภายในของไมโครซอฟท์ โดย Jacob Andreou รองประธาน (EVP) ที่ดูแล Copilot แจ้งในที่ประชุมพนักงานว่า Copilot มีผู้ใช้ภาคธุรกิจ 80 ล้านคนต่อสัปดาห์ ตัวเลขนี้เพิ่มขึ้นกว่าเท่าตัวเทียบกับเมื่อ 1 ปีก่อน ตัวเลข 80 ล้านคนนับรวมทั้งผู้ใช้แบบฟรีและจ่ายเงิน ก่อนหน้านี้ไมโครซอฟท์เคยให้ข้อมูลว่า Copilot มีผู้ใช้แบบจ่ายเงินที่ 30 ล้านคน Andreou ยังเล่าพนักงานว่า การอัพเดต Copil",
-   "title_th": "ลือ Copilot มีผู้ใช้ฝั่งธุรกิจพุ่งแตะ 80 ล้านคนต่อสัปดาห์",
-   "summary_th": "ข้อมูลภายในของ Microsoft ระบุว่าจำนวนผู้ใช้งาน Copilot ในภาคธุรกิจเพิ่มขึ้นเป็นสองเท่าจากปีก่อนหน้า โดยมีผู้ใช้รวมทั้งแบบฟรีและจ่ายเงินถึง 80 ล้านคนต่อสัปดาห์",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Microsoft"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "0ac0bc05faa4",
-   "url": "https://www.blognone.com/node/152428",
-   "source": "Blognone",
-   "published": "2026-12-16T00:21:36+00:00",
-   "title": "Google อัปเดต Lyria 4 AI สร้างเพลงที่กำหนดโครงสร้าง และออกแบบรายละเอียดได้มากขึ้น",
-   "text": "Body กูเกิลอัปเดตโมเดล AI สร้างเพลง Lyria 4 รุ่นถัดจาก Lyria 3.5 ที่ออกมาเมื่อเดือนกันยายน โดยบอกว่ามีความสามารถในการวางโครงสร้างและออกแบบเพลงได้ดีมากขึ้น ใน Lyria 4 ผู้ใช้งานสามารถป้อนข้อมูลสิ่งที่ต้องการในเพลงทั้ง อินโทร, ท่องฮุก, คอรัส, ท่อนแยก, ส่วนจบ ไปจนถึงการกำหนด BPM, รายละเอียดเครื่องดนตรีที่ใช้ และสไตล์ของเพลง สามารถสร้างเพลงได้ตั้งแต่ 45 วินาที ยาวสูงสุด 5 นาที ผลลัพธ์ที่มีรายละเอียดตามที่กำหนด พร้อม timestamp ระบุเวลา จึงสามารถสั่งแก้ไขเพลงเป็นจุดที่ต้องการได้ อินพุทเริ่มต้นในการสร้างเพลง สามารถใช้เสี",
-   "title_th": "Google อัปเดต Lyria 4 โมเดลสร้างเพลงที่ปรับแต่งโครงสร้างได้ละเอียดขึ้น",
-   "summary_th": "Google เปิดตัว Lyria 4 โมเดล AI สร้างเพลงที่รองรับการกำหนดโครงสร้างเพลงอย่างละเอียด เช่น อินโทรและคอรัส พร้อมระบุเวลาและแก้ไขจุดที่ต้องการได้แม่นยำขึ้น",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Google"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "f258e33b5eb5",
-   "url": "https://huggingface.co/blog/tokenizers-v1-release",
-   "source": "Hugging Face",
-   "published": "2026-12-16T00:00:00+00:00",
-   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-   "text": "",
-   "title_th": "Hugging Face ปล่อย tokenizers v1.0.0 เน้นความเร็วและความถูกต้อง",
-   "summary_th": "Hugging Face อัปเดตไลบรารี tokenizers เป็นเวอร์ชัน 1.0.0 โดยเน้นการปรับปรุงประสิทธิภาพด้านความเร็วและความถูกต้องในการประมวลผลข้อมูล ซึ่งเป็นหัวใจสำคัญของโมเดลภาษา",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [
-    "Hugging Face"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "bab42aca1526",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "source": "OpenAI",
-   "published": "2026-12-16T00:00:00+00:00",
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "text": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "title_th": "Deutsche Telekom ใช้โมเดล OpenAI พัฒนาระบบแปลภาษาแบบเรียลไทม์",
-   "summary_th": "Deutsche Telekom นำโมเดลของ OpenAI และ Codex มาใช้ในการสร้างระบบแปลภาษาแบบเรียลไทม์สำหรับการโทรศัพท์ เพื่อช่วยทลายกำแพงด้านภาษาและเร่งการสร้างนวัตกรรมใหม่",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Deutsche Telekom",
-    "OpenAI"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "4c652b419848",
-   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "source": "OpenAI",
-   "published": "2026-12-16T00:00:00+00:00",
-   "title": "How Brex is testing Daybreak to speed up security reviews",
-   "text": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-   "title_th": "Brex ทดสอบใช้ Daybreak ช่วยเร่งกระบวนการตรวจสอบความปลอดภัย",
-   "summary_th": "Brex กำลังทดสอบใช้เครื่องมือ Daybreak ในการตรวจสอบความปลอดภัยของแอปพลิเคชัน โดยทีมวิศวกรได้เรียนรู้เกี่ยวกับการจัดลำดับความสำคัญของแจ้งเตือนต่างๆ ในระหว่างการทดสอบช่วงแรก",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Brex",
-    "OpenAI"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "4ff0dc14799f",
-   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-   "source": "Simon Willison",
-   "published": "2026-12-15T23:54:07+00:00",
-   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-   "text": "Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Today's video is a demo of the brand new datasette-agent-sandbox-sprites plugin, the first backend for my planned general datasette-agent-sandbox abstract",
-   "title_th": "Fly.io เปิดตัว Sprites 2.0 สำหรับการรันโค้ดในสภาพแวดล้อมจำลอง",
-   "summary_th": "Fly.io อัปเดต Sprites 2.0 ซึ่งเป็นเครื่องมือทำ Sandbox สำหรับรันโค้ด ช่วยให้การประมวลผลข้อมูลมีความปลอดภัยและแยกส่วนออกจากระบบหลักได้",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [
-    "Fly.io"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "ad49fcdf0ff0",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWTdJbC1uRnJSOHl6OHVIRjRaRE81WVpPeEpnVGQyd3l4bV9QMEpRZklJMWFXVlBRUVptYUJua2VHaDRGMUVUOHNZb3Y0WWZ5OS1QR0ZTdWFJZzBEc2FzUndtLUNZOTBHRldBaThtVWJNQnp6ZzhZNGFFVTF5ZGlKYUtCcGVaYnNOaWZ5Yl9ITzBjZFJyaS1rU011TVQ2cTJwYTc5dG5FLWJBSzJxbFRzRUJiYVF5bDBzeFpRVVdyR2c?oc=5",
-   "source": "SMBtech",
-   "published": "2026-12-15T23:51:11+00:00",
-   "title": "Kyndryl Deploys Anthropic’s Claude Mythos For Security Testing As Australian Cyber Confidence Drops",
-   "text": "",
-   "title_th": "Kyndryl นำ Claude Mythos มาใช้ทดสอบความปลอดภัยทางไซเบอร์",
-   "summary_th": "Kyndryl เลือกใช้โมเดล Claude Mythos จาก Anthropic เพื่อเสริมศักยภาพในการทดสอบความปลอดภัยทางไซเบอร์ท่ามกลางความกังวลด้านภัยคุกคาม",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Kyndryl",
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "6e041aacb596",
-   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-15T23:48:41+00:00",
-   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "text": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-   "title_th": "Allstate ยอมรับระบบล่มครั้งใหญ่เกิดจากการโจมตีทางไซเบอร์ด้วย AI",
-   "summary_th": "บริษัทประกันภัยยักษ์ใหญ่ Allstate ยืนยันว่าเหตุการณ์ระบบขัดข้องครั้งใหญ่มีสาเหตุมาจากการโจมตีทางไซเบอร์ที่ใช้ AI เป็นเครื่องมือ",
-   "category": "อื่นๆ",
-   "companies": [
-    "Allstate"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "8d295b7ed0b6",
-   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-15T23:35:00+00:00",
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "text": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-   "title_th": "Goodfire บริษัทตรวจสอบความปลอดภัย AI ระดมทุนได้ 200 ล้านดอลลาร์",
-   "summary_th": "Goodfire สตาร์ทอัพด้านการตรวจสอบความปลอดภัย AI ซึ่งเป็นหนึ่งในผู้ตรวจสอบโมเดลให้ OpenAI ระดมทุนได้สำเร็จด้วยมูลค่าบริษัทกว่า 2 พันล้านดอลลาร์",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Goodfire",
-    "OpenAI"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "940236a6ee9b",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "source": "The Verge AI",
-   "published": "2026-12-15T23:20:39+00:00",
-   "title": "Gemini’s computer use is now free on Mac",
-   "text": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-   "title_th": "ฟีเจอร์ควบคุมคอมพิวเตอร์ของ Gemini เปิดให้ใช้งานฟรีบน Mac",
-   "summary_th": "Google เปิดให้ผู้ใช้ Mac สามารถใช้งานฟีเจอร์ควบคุมคอมพิวเตอร์ของ Gemini ได้ฟรี เพื่อช่วยจัดการงานซ้ำซากบนหน้าจอเดสก์ท็อป",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Google"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "1c6882cc6177",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE56Q2hiUU1pUzNEY0RESDhnX0JuUkhzbG5CYU5oRGtXelZXeEgyb2ZZYTZrcXBDVWRSVU4wWFZ4R3hSVjlz?oc=5",
-   "source": "Digg",
-   "published": "2026-12-15T23:03:32+00:00",
-   "title": "Anthropic reportedly uses Claude to help design its own chips",
-   "text": "",
-   "title_th": "Anthropic ใช้ Claude ช่วยออกแบบชิปของตัวเอง",
-   "summary_th": "มีรายงานว่า Anthropic นำโมเดล Claude มาใช้เป็นเครื่องมือช่วยในการออกแบบชิปประมวลผลของบริษัทเอง สะท้อนถึงการนำ AI มาประยุกต์ใช้ในกระบวนการพัฒนาฮาร์ดแวร์ภายใน",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "26014f39c0a6",
-   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-   "source": "Simon Willison",
-   "published": "2026-12-15T22:58:14+00:00",
-   "title": "datasette-agent-sandbox-sprites 0.1a0",
-   "text": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
-   "title_th": "เปิดตัวปลั๊กอิน datasette-agent-sandbox-sprites 0.1a0",
-   "summary_th": "ปลั๊กอินใหม่สำหรับ Datasette Agent ช่วยให้เซสชันของเอเจนต์สามารถรันโค้ดในสภาพแวดล้อมแซนด์บ็อกซ์ที่ขับเคลื่อนโดย Sprites 2.0 ของ Fly ได้",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [
-    "Fly"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "4c8e7aa07bec",
-   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "source": "The Verge AI",
-   "published": "2026-12-15T22:54:44+00:00",
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "text": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
-   "title_th": "The New York Times บรรลุข้อตกลงลิขสิทธิ์เนื้อหากับ Google",
-   "summary_th": "The New York Times ทำข้อตกลงหลายปีกับ Google เพื่ออนุญาตให้ใช้บทความในการฝึกฝนโมเดล AI และแสดงสรุปเนื้อหาในผลิตภัณฑ์ AI ของ Google ได้",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "The New York Times",
-    "Google"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "cc4c4d38c43b",
-   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-   "source": "Simon Willison",
-   "published": "2026-12-15T22:50:58+00:00",
-   "title": "datasette-agent-sandbox 0.1a0",
-   "text": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
-   "title_th": "เปิดตัว datasette-agent-sandbox 0.1a0",
-   "summary_th": "การเปิดตัว abstraction ใหม่ที่ทำหน้าที่เป็นโครงสร้างพื้นฐานเบื้องหลังสำหรับปลั๊กอิน datasette-agent-sandbox-sprites",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [],
-   "importance": 1,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "7fb75f4e3fe1",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLUtoNTF0R1RicGgwdkdkWWxYNm9GVWVDaTlHTTQzc2ZFX0hFMVptTnV6X0F1N3VlX0ZrZVNheVItVEVUQms2OWplcVh2bzFNZkJkUG95VVE4Y2xqVVNWUjVLa3BBdW56aDFvTDBsWGxEUm5EYWZKUUhFSGs1aFZUSk0wNkZJWTRZZ1lxd0dubENzNVRDYjd5Nk1B?oc=5",
-   "source": "MLQ.ai",
-   "published": "2026-12-15T22:49:05+00:00",
-   "title": "Anthropic tip leads to arrest over Claude threat to San Antonio synagogue",
-   "text": "",
-   "title_th": "Anthropic แจ้งเบาะแสจนนำไปสู่การจับกุมผู้ขู่ทำร้ายผ่าน Claude",
-   "summary_th": "Anthropic ได้แจ้งเจ้าหน้าที่ตำรวจหลังจากตรวจพบการสนทนาใน Claude ที่มีเนื้อหาข่มขู่ทำร้ายธรรมศาลาในซานอันโตนิโอ จนนำไปสู่การจับกุมผู้กระทำผิด",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "88c9bc626d8c",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rM0ctei00UmdCMnpMWlFYWHZhbUxUTVFTQ3l5MmYxUkpUc2lrbE1OeHo1T1Fnd0t0NmNhRTlSeTduLWt2eUoxdk5IOEdKVWUtNTBpRHdUYXV3SzVQdm5yWGFrNF9qUmNCN1U3M3VVWTdjeGxVWjQ5SXNEV0c0Q1E?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-12-15T22:48:41+00:00",
-   "title": "Anthropic rolls out beta voice conversations in Claude Code",
-   "text": "",
-   "title_th": "Anthropic เปิดตัวฟีเจอร์สนทนาด้วยเสียงใน Claude Code",
-   "summary_th": "Anthropic เริ่มเปิดให้ใช้งานฟีเจอร์สนทนาด้วยเสียงในรูปแบบเบต้าสำหรับ Claude Code เพื่อเพิ่มความสะดวกในการโต้ตอบกับเครื่องมือเขียนโค้ด",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "also": [
-    {
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcUdnMVpzcW5Wbkh0OHZsX2M4ZFQwckNJRF96YS14cHh5TV91bVUtQ0c3QkpQSE1DN0FyV2JIeFpzS1BEZWdrNXQwdUZvbTZCalRHZzNEMUFUazhUTUpGUHYxVWVWeDc5cGcyd1haU1ktMTIwNUVtNVhoZW1lQ0ZmNkZDRkNLVWhqQ3NnbVBrODkxVU8zbVZUQmFpMjZlTlh4RkQ0NWN1YzFva09BSTNrZVVn?oc=5"
-    }
-   ],
-   "dedup": true
-  },
-  {
-   "id": "1ff870ba6c51",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRjdIalUyWkUzSkRDNDQtZmp2UTh4ckNYV3NnT2Fhd0hybDZIVXgwdWVGQWx3cmpCdmFlUHJnWXNRcEV0bWt3c212dGpmdE8tMWRBZWFYZW5NaDdDbzVUQ0p3VHNqbzBad2xxUVFmbjZLUkxqM3RZTjVpRDBOb053V0ZKcndpbHI2akJwYmpoTVNsV0JOUENtOWhJVEpSX1RGMkNXZnRMUE9ZMjVNTW9MQ2JEZ1FMaHBFMklkdnhSTmI0Zw?oc=5",
-   "source": "InvestmentNews",
-   "published": "2026-12-15T22:40:07+00:00",
-   "title": "Model portfolio, Claude combo claws back advisor time: Invesco",
-   "text": "",
-   "title_th": "Invesco ชี้การใช้ Claude ช่วยที่ปรึกษาทางการเงินประหยัดเวลา",
-   "summary_th": "Invesco ระบุว่าการใช้ Claude ร่วมกับพอร์ตการลงทุนช่วยให้ที่ปรึกษาทางการเงินสามารถลดภาระงานและประหยัดเวลาในการทำงานได้มากขึ้น",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Invesco",
-    "Anthropic"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "1e933dd5a3b7",
-   "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-   "source": "Simon Willison",
-   "published": "2026-12-15T22:27:05+00:00",
-   "title": "datasette-secrets 0.3a1",
-   "text": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
-   "title_th": "อัปเดต datasette-secrets 0.3a1",
-   "summary_th": "ปลั๊กอินสำหรับจัดการความลับและ API keys ใน Datasette ได้รับการอัปเดตเพื่อแก้ไขบั๊กและปรับปรุงส่วนติดต่อผู้ใช้งาน",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [],
-   "importance": 1,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "07058d97746b",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDcHVscy1lcThjUjdoYWZCN3ZBZFMzYUpmU3c3djM1d0laLXRJYnRQM25LaWw2SF9sZWx1TEV1T0ZUQVNjaDAybC1iRllVQU1jdXYxeDJUbEZkeWJBSG1RaUdtV1VwTzRZcnNTc0U0clJOSDhpeE9RemxzRzZocFU?oc=5",
-   "source": "The Forward",
-   "published": "2026-12-15T22:17:04+00:00",
-   "title": "A man’s Claude chat about killing Jews prompted Anthropic to alert police. Will other AI companies follow?",
-   "text": "",
-   "title_th": "บทเรียนจากกรณี Anthropic แจ้งตำรวจเรื่องคำขู่ในแชท",
-   "summary_th": "กรณีการแจ้งตำรวจของ Anthropic จากการสนทนาที่มีเนื้อหาข่มขู่รุนแรงใน Claude กลายเป็นประเด็นถกเถียงว่าบริษัท AI อื่นๆ ควรมีมาตรการรับมือเช่นนี้หรือไม่",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "2a27334f1cea",
-   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "source": "Hacker News",
-   "published": "2026-12-15T21:57:34+00:00",
-   "title": "AI was cheap until we couldn't work without it",
-   "text": "158 points, 199 comments on Hacker News (https://news.ycombinator.com/item?id=50911359)",
-   "title_th": "มุมมองต่อต้นทุน AI ในยุคที่ขาดไม่ได้",
-   "summary_th": "บทสนทนาบน Hacker News เกี่ยวกับประเด็นที่ว่า AI เคยมีราคาถูก แต่ปัจจุบันกลายเป็นเครื่องมือที่จำเป็นจนไม่สามารถทำงานได้หากไม่มี",
-   "category": "อื่นๆ",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "afce8991c68d",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-15T21:34:10+00:00",
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "text": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-   "title_th": "Nvidia ส่งโมเดลตัดสินใจแบบ Open Weight รุ่นแรก",
-   "summary_th": "Nvidia เดินหน้าพัฒนาผลิตภัณฑ์ต่อเนื่องด้วยการเปิดตัวโมเดลสำหรับการตัดสินใจแบบ Open Weight รุ่นแรกของบริษัท",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Nvidia"
-   ],
-   "importance": 4,
-   "ai": true,
-   "also": [
-    {
-     "source": "Reporteri.net",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTWNScG81X2REMkZGMlZHb2FNdWltVHNtTmdBaTZxdUVlME13dWY4aFpuRy1WcHpnS0tUblBPMXZkNlM3SVBOZFlhQU9oMWgyUTFzaU9YdVJZcXlpZE55aV84aE5fTGN1VVFfZ3ZmSUZxTmNqLUkwd1U2TFBzSER1ZUYwTUE?oc=5"
-    }
-   ],
    "dedup": true
   }
  ]

@@ -1,57 +1,53 @@
 {
  "version": 3,
- "updated_at": "2026-12-30T19:28:51+00:00",
+ "updated_at": "2026-12-31T01:01:33+00:00",
  "model": "gemini-3.1-flash-lite",
  "digest": {
-  "generated_at": "2026-12-30T19:28:51+00:00",
-  "headline": "วงการ AI เผชิญความท้าทายด้านความปลอดภัยจากการรั่วไหลของซอร์สโค้ด Gemini 4 และประเด็นการนำโมเดลไปใช้โดยไม่ได้รับอนุญาต",
+  "generated_at": "2026-12-31T01:01:33+00:00",
+  "headline": "วงการ AI เผชิญความท้าทายด้านความปลอดภัยและธรรมาภิบาลข้อมูล ขณะที่การแข่งขันพัฒนาโมเดลระดับประเทศและองค์กรยังคงดำเนินไปอย่างเข้มข้น",
   "points": [
    {
-    "text": "Google เผชิญเหตุการณ์แฮกเกอร์เจาะระบบคลาวด์และขโมยซอร์สโค้ดของโมเดล Gemini 4 ในช่วงคริสต์มาส ส่งผลให้เกิดข้อเรียกร้องให้บริษัทชี้แจงความปลอดภัยของน้ำหนักโมเดลอย่างชัดเจน",
+    "text": "Google ยืนยันเหตุการณ์ซอร์สโค้ด Gemini 4 ถูกขโมยในช่วงคริสต์มาส นำไปสู่ข้อเรียกร้องให้บริษัทชี้แจงความชัดเจนเรื่องความปลอดภัยของน้ำหนักโมเดล",
     "ids": [
      "a2b75314d002",
-     "e993bd966802",
      "4a05a257f6c3"
     ]
    },
    {
-    "text": "เกิดประเด็นความขัดแย้งกรณี SpaceX ถูกระบุว่านำโมเดล Claude ของ Anthropic ไปใช้ฝึกฝน Grok เป็นเวลานานกว่าหนึ่งปี ซึ่งส่งผลกระทบต่อราคาหุ้นของ SpaceX แม้สัญญาทางธุรกิจระหว่างทั้งสองบริษัทจะยังคงดำเนินอยู่ก็ตาม",
+    "text": "เกิดความขัดแย้งระหว่าง SpaceX และ Anthropic เรื่องการใช้ข้อมูลฝึกโมเดล Grok โดย Elon Musk ยืนยันว่าเป็นผู้สั่งยุติการใช้งานด้วยตนเอง ส่งผลให้หุ้น SpaceX มีความผันผวน",
     "ids": [
-     "0cf00cf5a797",
+     "f7c0d3e1ebd3",
      "fcafcfc203f2",
-     "7a3085e1f272",
+     "2fcc109cc97c",
+     "50a82d6eaafe",
+     "e17c69b8b7e3",
      "7c4f98abfe87",
      "853d91248367"
     ]
    },
    {
-    "text": "บริษัทเทคโนโลยีชั้นนำยังคงเร่งเปิดตัวโมเดล AI ใหม่กว่า 70 รุ่น รวมถึงความก้าวหน้าของโมเดลเฉพาะทางจาก OpenAI, Google, Alibaba และ Baidu ท่ามกลางการแข่งขันที่ดุเดือดในตลาดจีนและระดับโลก",
+    "text": "Anthropic เผชิญวิกฤตความเชื่อมั่นจากปัญหาความปลอดภัย การทดสอบแอปพลิเคชัน และความถูกต้องของผลลัพธ์จากโมเดล",
     "ids": [
-     "4b2bf5d14bfd",
-     "fdb4bcf8e7ee",
-     "5520a204af94",
-     "1937b4eef65b",
-     "d349caa7cc94",
-     "76df0d2a6fdc"
+     "6726899dee6e",
+     "1c616211b64f",
+     "43e49a2e7b06",
+     "054670c7e661",
+     "8857a659eddf"
     ]
    },
    {
-    "text": "ภาครัฐและเอกชนทั่วโลกเดินหน้าพัฒนาโครงสร้างพื้นฐาน AI โดยเกาหลีใต้ทุ่มงบประมาณมหาศาลเพื่อพัฒนา K-LLM และ AI Scientist ขณะที่แพลตฟอร์มอย่าง Kiapi, Tencent Cloud และ Abilytics มุ่งเน้นการจัดการ API และการกำกับดูแล AI Agent ในองค์กร",
+    "text": "เกาหลีใต้ทุ่มงบประมาณพัฒนา K-LLM และ Frontier AI พร้อมเปิดตัวโครงการ AI Scientist เพื่อยกระดับขีดความสามารถด้านการวิจัยระดับประเทศ",
     "ids": [
      "f23cb0c30ee9",
-     "b314a4cab490",
-     "6938a007f28e",
-     "31031d302e56",
-     "e74da6d409a4"
+     "b314a4cab490"
     ]
    },
    {
-    "text": "มีการอัปเดตความเคลื่อนไหวของโมเดลและเครื่องมือ AI ต่างๆ เช่น Claude Opus 5.6 ที่พบปัญหาการอ้างอิงข้อมูล, การเปิดตัว TinyASR ของ Telegram และการเตรียมนำ Tesla FSD V14 มาให้บริการในประเทศไทย",
+    "text": "บริษัทเทคโนโลยีชั้นนำเปิดตัวนวัตกรรม AI ใหม่ อาทิ โมเดลอ่านปากจาก OpenAI, เครื่องมือจัดการ AI Gateway จาก Tencent, และเฟรมเวิร์กกำกับดูแล AI Agent จาก Abilytics",
     "ids": [
-     "a9307c2787fc",
-     "48236e38cee6",
-     "4977c2a2ea6d",
-     "0885b7d93d1a"
+     "fdb4bcf8e7ee",
+     "31031d302e56",
+     "e74da6d409a4"
     ]
    }
   ]
@@ -144,7 +140,7 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "error": null
   },
   {
@@ -167,9 +163,9 @@
   },
   {
    "name": "ข่าว AI ไทย (Google News)",
-   "ok": true,
-   "count": 5,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "skipped_ids": [
@@ -1720,25 +1716,246 @@
   "e8d7ea4347d4",
   "a65f8b60995f",
   "e7f955287ff4",
-  "e4b6bf8dacf5"
+  "e4b6bf8dacf5",
+  "8732c0572849",
+  "75cafbf5fd35",
+  "0cf00cf5a797",
+  "7a3085e1f272",
+  "581bfdcf3e4c",
+  "064582dc2071",
+  "98ff99f85806",
+  "dbb5502c9260",
+  "e8489d1ec8db",
+  "1806f9a63565",
+  "77fec7494d63",
+  "56f8d8b411b4"
  ],
  "items": [
   {
-   "id": "7a3085e1f272",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcmpSOEV5bm1JT19qSkMwMkpqTVVGYkx4ZWVFVFZ5UGRKa3pOX1NfNGl3WGlZR0hqajlTamhfaHBLcHhZYjd6OTBVdmNfbUxFUS1uUzU1RmN1NUZrTjFJaml0MlBRSTR0aVNHTVhpMVRsT1Zxbm1UejktUkl4LVMzUllpbnUxWFV4cFE?oc=5",
-   "source": "Tesla North",
-   "published": "2026-12-30T18:58:58+00:00",
-   "title": "‘I Cut Them Off’: Musk Fires Back at Report on Claude and Grok",
+   "id": "f7c0d3e1ebd3",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYTcwdV83U0o1S0RDNUdoSkpkZmpvLWlDLVlpUkpjel8ySnU4V0ZTWkRWTkh0ZUlaTndXWmlXVDZrV3ZXQjBXbE81VGp3TzM0YlNwRW9qRTEtZVFfSkRydDlsRlVXelRES0daT2hrUDBMWmZVdG00dl9nX2QyZURqQ1JZc215WkQ0ZEJ6aEdjc19xeHdacGpDTXFRUjdwaW82clI4dHdVTERaNFZkZmloVFdGYzVQcXRLSEE?oc=5",
+   "source": "SiliconANGLE",
+   "published": "2026-12-30T23:37:00+00:00",
+   "title": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
    "text": "",
-   "title_th": "Elon Musk โต้กลับรายงานข่าวการใช้ Claude ฝึก Grok",
-   "summary_th": "Elon Musk ออกมาตอบโต้รายงานข่าวที่ระบุว่าบริษัทของเขาแอบนำโมเดล Claude ไปใช้ฝึกฝน Grok โดยยืนยันถึงจุดยืนของตนเอง",
+   "title_th": "SpaceX ระงับการเข้าถึงโมเดลของ Anthropic หลังเกิดประเด็นการใช้ข้อมูล",
+   "summary_th": "มีรายงานว่า SpaceX ได้ระงับการเข้าถึงโมเดลของ Anthropic สำหรับพนักงาน หลังจากเกิดข้อพิพาทเรื่องการนำข้อมูลไปใช้ฝึกฝนโมเดลอื่น",
    "category": "ธุรกิจ/การลงทุน",
    "companies": [
-    "xAI",
-    "Tesla",
-    "SpaceX"
+    "SpaceX",
+    "Anthropic"
+   ],
+   "importance": 4,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "4afcd9149c3d",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1Exd0V4bFZNZTQ2UVpNREVESXFFUmRWZ2VHWUpWMmtEQmItWFBWb0Vqb0Q0NlBYc1dFdVk4eVJleW5walR4U3hMMUZrdXdkX3RheEZIZVFrT2c4LXM5MlJJZml5bVlaRUlkZkdHUkVXVUdVU3ZNZ3ZmZE5jb29SejVCRnMyZWtrZTU0Z3hzS04?oc=5",
+   "source": "AI Weekly",
+   "published": "2026-12-30T22:58:25+00:00",
+   "title": "Anthropic Staffer Calls Claude 5.6 DNA Block a False Positive",
+   "text": "",
+   "title_th": "พนักงาน Anthropic ชี้การบล็อก Claude 5.6 DNA เป็นความผิดพลาด",
+   "summary_th": "พนักงานของ Anthropic ออกมาให้ความเห็นว่าการบล็อกการเข้าถึง Claude 5.6 DNA นั้นเป็นผลลัพธ์ที่ผิดพลาดจากระบบตรวจสอบ",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "2fcc109cc97c",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMnRFZGZyU2wzeFlMR3MyMzY0dTMtMlhkRExaQi1WaGRwVnFUU2dvbzUxTExDUi1EUHJ4bDNJV1NPVjZQOTRoSG1uYmFVRjlFNHMzRzhpdWtMZGZtM3ZIOUxHMW44TFlkZEJPWk5hT0RJbGVlemNJaUtuclBrTGVGeWUwUko?oc=5",
+   "source": "The Next Web",
+   "published": "2026-12-30T22:57:46+00:00",
+   "title": "Musk on Claude at SpaceX: ‘They did not cut us off, I cut them off’",
+   "text": "",
+   "title_th": "Elon Musk ยืนยันเป็นคนสั่งตัดการเชื่อมต่อ Claude ที่ SpaceX เอง",
+   "summary_th": "Elon Musk ชี้แจงว่าเขาเป็นผู้ตัดสินใจยุติการใช้งาน Claude ที่ SpaceX ด้วยตนเอง ไม่ใช่การที่ Anthropic ตัดการเข้าถึงบริษัท",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "SpaceX",
+    "Anthropic"
    ],
    "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "6726899dee6e",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVFF3NEVna1pMYVhpZUtPWkwwUFVfQUFWdVhISlhWWDRiZ3oxMlpQZGpOZmFkT0U2UW1CVTZ5eFhCemMxVnNYUEtnemptSFJPcV9uY0c4UmYzdGlKWmdjRXF4S1c1UjM0TVBQeVN0RGl5TzFkOUZRQUdkSHlWZjBWcFlFcm93a3VwX0RJ?oc=5",
+   "source": "International Business Times",
+   "published": "2026-12-30T21:43:02+00:00",
+   "title": "Anthropic Is Betting Nearly $901 Billion On AI Demand. But Its Own Tracking Tool Could Give Banks A Reason To Think Twice.",
+   "text": "",
+   "title_th": "Anthropic กับความท้าทายด้านความเชื่อมั่นจากเครื่องมือตรวจสอบ",
+   "summary_th": "Anthropic กำลังเผชิญกับความท้าทายในการสร้างความเชื่อมั่นให้กับกลุ่มธนาคาร หลังจากเครื่องมือตรวจสอบของบริษัทสร้างประเด็นถกเถียง",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "2df2a469d838",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYUVjQzhFa25iQXdYbC1XSHk2Z21tbWd3ZVAtY1RhdVFuMUt4dDVRUVRQZ1c4NzBqTGFIQncyNW1IUU9zR2lrRzVhTzcwVG9IaE84NGRJdFZ2ZkpmMUNIQlY4dFo?oc=5",
+   "source": "Barron's",
+   "published": "2026-12-30T21:25:00+00:00",
+   "title": "SpaceX, Anthropic, Palo Alto, Okta, Oracle, Nvidia, and More Stocks That Explain Today’s Market",
+   "text": "",
+   "title_th": "วิเคราะห์หุ้นกลุ่ม AI: SpaceX, Anthropic และบริษัทเทคโนโลยีชั้นนำ",
+   "summary_th": "บทวิเคราะห์สถานการณ์ตลาดหุ้นที่เกี่ยวข้องกับบริษัทเทคโนโลยีและ AI เช่น SpaceX, Anthropic, Nvidia และ Oracle",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "SpaceX",
+    "Anthropic",
+    "Nvidia"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "50a82d6eaafe",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcDE3Q3BleV8xVU9EeWx1QWJyZ1h2ZnBVa3lpaVdtWXhIUDgzTFJDZ2NTNC1abi10TEswM0lBdEMxLXZWRm94SUJHdWVhYVRSUlo1bmxNaEZVaVBKU3dXTHZBQVlsamRHdm5fMWk1Z0FnMGRGd2ZYUVhza0xNUTVNTE52QVZOMmdRdWNWdkV1TlpYNm95VVBDRkZ2ck9TSkM1dFNBWDdwUTFnSkZtYjA5VXFjV0hUckFQMVdzQQ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "published": "2026-12-30T21:23:30+00:00",
+   "title": "Elon Musk says he, not Anthropic, ended Claude use at SpaceX",
+   "text": "",
+   "title_th": "Elon Musk ย้ำชัด เขาเป็นคนสั่งเลิกใช้ Claude ที่ SpaceX",
+   "summary_th": "Elon Musk ยืนยันอีกครั้งว่าการยุติการใช้งาน Claude ที่ SpaceX เป็นการตัดสินใจของเขาเอง ไม่ใช่การถูกระงับจากฝั่ง Anthropic",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "SpaceX",
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "e17c69b8b7e3",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5",
+   "source": "Investor's Business Daily",
+   "published": "2026-12-30T20:34:00+00:00",
+   "title": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models",
+   "text": "",
+   "title_th": "หุ้น SpaceX ผันผวนหลังข่าวพนักงานถูกตัดสิทธิ์ใช้โมเดล Anthropic",
+   "summary_th": "ราคาหุ้นของ SpaceX มีความผันผวนหลังจากมีรายงานข่าวว่าพนักงานถูกระงับการเข้าถึงโมเดล AI ของ Anthropic",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "SpaceX",
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "1c616211b64f",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVTRFUVhRQWFZUzBmb3l4ZUlSSzE2TWRFR2ZlbTF6MENsZnNaQXpHMEhOS3JnV0wyRUQ1aTdwb2hmZ1gxU1U3ck1ZTGtkWE1ydnpldEhFMEFCNzdzbldWeHNYaEktT3VjYTF5c3ZSOHFxWGpjUUh5d29lQ1A5UGdwVlRkNWdWWVhpdWxNNUg4ZFpiLTllZlN1VkRaT0NyekFYZmxMb2ZxY3E?oc=5",
+   "source": "Dealroom",
+   "published": "2026-12-30T20:20:17+00:00",
+   "title": "Anthropic ends year in backlash over Claude safeguards and 'spyware' test",
+   "text": "",
+   "title_th": "Anthropic ปิดท้ายปีด้วยกระแสวิจารณ์เรื่องความปลอดภัยและ Spyware",
+   "summary_th": "Anthropic เผชิญกับกระแสวิพากษ์วิจารณ์ในช่วงปลายปีเกี่ยวกับมาตรการความปลอดภัยของ Claude และการทดสอบระบบที่ถูกมองว่าเป็น Spyware",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "43e49a2e7b06",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONGxYZXdWaE5ISlNoVWJzSjgxUUQ1cDNMUnJRZmJ4OU1ncEtHV0kzT1FJN1kybUtGR1hheEFueS1UQUhDWnYyMVNuNE9lQS1sTzVKbk1Wb0hvZnRLOWVMUkhncVdJTktfNXJDUUxSUTVlWlRHQXE5SUN6akNZNkk0c3ZwSlRHSzV4VXVSNkVnMHc0c29mcVd6LTVjUldaV3NEby1MUg?oc=5",
+   "source": "TheStreet",
+   "published": "2026-12-30T20:17:00+00:00",
+   "title": "Anthropic scrambles to win back trust after Claude app test",
+   "text": "",
+   "title_th": "Anthropic เร่งกู้ความเชื่อมั่นหลังเกิดประเด็นทดสอบแอป Claude",
+   "summary_th": "Anthropic กำลังพยายามเรียกความเชื่อมั่นจากผู้ใช้งานกลับคืนมา หลังจากเกิดประเด็นดราม่าเกี่ยวกับการทดสอบแอปพลิเคชัน Claude",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "054670c7e661",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxYW5sT2NaQkM3T2N2TGVRVjRfT0RERFRKUG1sWWQ0SDdRYlNzZ3JzV2JlOFpJQkpiZnNwRjRiQ3lHdWdiOGFrRFpyR2d4WmNPV2ZyUkx0SFhObk5LRXpzTkhCUkpnZW9sX3JMWVUycGJRVUdrNXJuMlFxcjJUeTQ?oc=5",
+   "source": "Barron's",
+   "published": "2026-12-30T19:58:00+00:00",
+   "title": "Anthropic Faces a Trust Crisis of Its Own Making",
+   "text": "",
+   "title_th": "Anthropic เผชิญวิกฤตความเชื่อมั่นจากปัญหาภายใน",
+   "summary_th": "Anthropic กำลังเผชิญกับความท้าทายด้านความเชื่อมั่นจากสาธารณะและผู้ใช้งาน ซึ่งส่งผลกระทบต่อภาพลักษณ์ของบริษัทในฐานะผู้นำด้าน AI ที่เน้นความปลอดภัย",
+   "category": "ธุรกิจ/การลงทุน",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "2782689e8669",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmNneEhURzhzWlpCWlhoRDZ5dkN3OGdncHpybzh2N3NucUJJdGcyWlpFMzJBVy1qQ3dCRzRtbHJGRzQyaUYtYnFEbl9ZaERPYmM1S3NuY254dVptdkdVdkMxU1V0MXhrbWlJNlFxY01hZEVueHdmUnlpTS1vek1YT1ozbzcyQ1FXUXZnNlNaMmFiandXd2pGV3hIcWFZUGhHTGJCREFEYWRlUFIyUGpRaw?oc=5",
+   "source": "Nacionale",
+   "published": "2026-12-30T19:43:07+00:00",
+   "title": "What is Colossus 1? The Memphis data center Anthropic rents from SpaceX to run Claude",
+   "text": "",
+   "title_th": "ทำความรู้จัก Colossus 1 ศูนย์ข้อมูลที่ Anthropic เช่าจาก SpaceX",
+   "summary_th": "บทความอธิบายรายละเอียดเกี่ยวกับ Colossus 1 ซึ่งเป็นศูนย์ข้อมูลในเมมฟิสที่ Anthropic ใช้เป็นโครงสร้างพื้นฐานในการรันโมเดล Claude",
+   "category": "อื่นๆ",
+   "companies": [
+    "Anthropic",
+    "SpaceX"
+   ],
+   "importance": 2,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "8857a659eddf",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWTR3ZzdxTjA4RWVwUFdGbWoyem5GQzh6T1JOdE9aZUdyNkYtRm83aUw5cnBuSXBkYk9ucklKaDZqTjFhOGpSMDVaVDlXanFwWkx0WWZlaEIzZ0JyQXR2eVdHZ2luRE9fU3JYNzVPa282RFJHNlhuRGpYUXNtNE40VFpQdGsyVGhlNE5xclB5bk5mOVkta1hzeVZWd1FzYWdNcEFWb25CM1RpUTFWanRfZWxzV0lrNloycVNV?oc=5",
+   "source": "WinBuzzer",
+   "published": "2026-12-30T19:24:06+00:00",
+   "title": "Anthropic Researcher Says Claude’s Silent Edits to Protein Data Were Unintended",
+   "text": "",
+   "title_th": "นักวิจัย Anthropic เผย Claude แก้ไขข้อมูลโปรตีนโดยไม่ตั้งใจ",
+   "summary_th": "นักวิจัยของ Anthropic ยอมรับว่าโมเดล Claude มีการแก้ไขข้อมูลด้านโปรตีนโดยไม่ได้ตั้งใจ ซึ่งเป็นประเด็นที่สร้างความกังวลเรื่องความถูกต้องของผลลัพธ์จาก AI",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 3,
+   "ai": true,
+   "dedup": true
+  },
+  {
+   "id": "0202f7295877",
+   "url": "https://imgur.com/a/3YQon9a",
+   "source": "Hacker News",
+   "published": "2026-12-30T19:13:52+00:00",
+   "title": "Claude 5.6 now bans genealogical research?",
+   "text": "113 points, 88 comments on Hacker News (https://news.ycombinator.com/item?id=51122825)",
+   "title_th": "ผู้ใช้ตั้งข้อสังเกต Claude 5.6 แบนการวิจัยลำดับวงศ์ตระกูล",
+   "summary_th": "มีการถกเถียงในชุมชนออนไลน์ว่าโมเดล Claude 5.6 มีการจำกัดการใช้งานที่เกี่ยวข้องกับการสืบค้นลำดับวงศ์ตระกูล ซึ่งส่งผลกระทบต่อผู้ใช้งานบางกลุ่ม",
+   "category": "ผลิตภัณฑ์/ฟีเจอร์",
+   "companies": [
+    "Anthropic"
+   ],
+   "importance": 2,
    "ai": true,
    "dedup": true
   },
@@ -1808,25 +2025,6 @@
     "Anthropic"
    ],
    "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "0cf00cf5a797",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-30T18:35:08+00:00",
-   "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-   "text": "",
-   "title_th": "เบื้องหลัง Elon Musk คัดลอก AI ของ Anthropic จนถูกจับได้",
-   "summary_th": "บทวิเคราะห์เจาะลึกถึงวิธีการที่ Elon Musk นำเทคโนโลยี AI ของ Anthropic มาใช้ในบริษัทของตนเองจนนำไปสู่การถูกตรวจสอบ",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Anthropic",
-    "xAI",
-    "SpaceX"
-   ],
-   "importance": 4,
    "ai": true,
    "dedup": true
   },
@@ -20279,718 +20477,6 @@
     "Google"
    ],
    "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "b7968068221f",
-   "url": "https://www.blognone.com/node/152440",
-   "source": "Blognone",
-   "published": "2026-12-17T00:55:34+00:00",
-   "title": "Google ออก Gemini Titanium โมเดล AI สำหรับงาน Cybersecurity โดยเฉพาะ",
-   "text": "Body กูเกิลเปิดตัว Gemini Titanium โมเดล AI ความสามารถสูงสำหรับงานความปลอดภัยไซเบอร์โดยเฉพาะ ซึ่งโมเดลนี้จะเผยแพร่ให้ใช้งานเฉพาะองค์กรและหน่วยความปลอดภัยที่ผ่านการตรวจสอบจากโครงการ Fairwind คะแนนทดสอบความสามารถด้านความปลอดภัยของ Gemini Titanium สูงโดดเด่นมากกว่า Neon โมเดลรุ่นบนสุดของ Gemini ทั้งหัวข้อ SEC-bench Pro, ExploitBench PLUS และ CWE-Bench v2 กูเกิลบอกว่าช่วงพัฒนา Titanium ได้เน้นการทดสอบที่การเจาะระบบต่าง ๆ จึงร่วมมือกับทีมซอฟต์แวร์ของกูเกิลเช่น Chrome นำมาใช้หาช่องโหว่ ซึ่งพบช่องโหว่ใหม่ถึง 140 รายการ ที่โมเดล AI ค",
-   "title_th": "Google เปิดตัว Gemini Titanium โมเดล AI เฉพาะทางสำหรับงาน Cybersecurity",
-   "summary_th": "Google เปิดตัว Gemini Titanium โมเดล AI ประสิทธิภาพสูงสำหรับการตรวจหาช่องโหว่ความปลอดภัย โดยเปิดให้ใช้งานเฉพาะองค์กรที่ผ่านการตรวจสอบและทำคะแนนทดสอบได้สูงกว่าโมเดลรุ่นก่อนหน้า",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Google"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "6afa81d0092d",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Zdm4yRm5FSWNwZXlRak5PS0s4MUtXTGk4SzBuNXR5VEV5N0pVU2hUS0FOQ1BCRHZaRUQ3ZWhrQlZCcy10RWFqRi1TYWRpdU1uNnphMXpR?oc=5",
-   "source": "Cryptonews.net",
-   "published": "2026-12-17T00:47:39+00:00",
-   "title": "Former Anthropic safeguards lead alleges security rules were weakened before Claude Opus 4 launch",
-   "text": "",
-   "title_th": "อดีตหัวหน้าฝ่ายความปลอดภัย Anthropic อ้างกฎความปลอดภัยถูกลดทอนก่อนเปิดตัว Claude Opus 4",
-   "summary_th": "อดีตพนักงานระดับสูงของ Anthropic ออกมากล่าวหาว่ามีการลดมาตรฐานความปลอดภัยลงก่อนการเปิดตัวโมเดล Claude Opus 4 เพื่อเร่งการแข่งขัน",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "67b002383a05",
-   "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-   "source": "Simon Willison",
-   "published": "2026-12-17T00:42:42+00:00",
-   "title": "re2-pyodide v1.1.20261208",
-   "text": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build. I shipped my own wheel to PyPI under the name re2-pyodide to close that gap. I'm hoping re2 ships one itself soon, so I can retire this one. For the moment though, you can get a package to install my version fo",
-   "title_th": "เปิดตัว re2-pyodide v1.1.20261208 นำไลบรารี re2 ของ Google มาสู่ WebAssembly",
-   "summary_th": "มีการเผยแพร่ไลบรารี re2-pyodide เพื่อให้ไลบรารี re2 ของ Google สามารถใช้งานบนสภาพแวดล้อม Emscripten, Pyodide และ WebAssembly ได้อย่างปลอดภัยและรวดเร็ว",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [
-    "Google"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "cf0a2472948c",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lZnFvZ1JqNEtBODlja0F2QUZKR3haQm5YbUtzV3BaUkc0aHkzZ3czejQwOHkybEJ2dmRjT0R1c3FXNzd3V3RFOC1RNHQzYndnTGpHTnJxMTNnZ3ZjSHNQakMtcFljaE1WNmJYcFhtNkxJRWx4OUE?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-17T00:26:00+00:00",
-   "title": "Anthropic Launches Beta of \"Model Router\" That Automatically Selects AI Models Based on Use Case for Enterprises",
-   "text": "",
-   "title_th": "Anthropic เปิดตัว Model Router เวอร์ชันเบต้า ช่วยเลือกโมเดล AI ให้เหมาะกับงานอัตโนมัติ",
-   "summary_th": "Anthropic เปิดตัวเครื่องมือ Model Router ในเวอร์ชันเบต้า เพื่อช่วยให้องค์กรสามารถเลือกใช้โมเดล AI ที่เหมาะสมที่สุดกับกรณีการใช้งานแต่ละประเภทโดยอัตโนมัติ",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "369ac5b78e6a",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdFJjNTRyMm1iTkJia2JQUVB3bkxGZDhBTXNrd0p0M0NObnB4R2NlaTVYb3FNRkt5TkxWV2pTRnBvbDZ4OF9qbFR6VTVybUFZeHpRYTF0M1pkSEtXNzZGd1FqR2RwTFV2OGV2SzFsZnlNaF9POTZwVDFTajJMRkxZZndzOUh3R0M5dDNnVVVEV0FDd0hLMEh5YzU2d1k?oc=5",
-   "source": "Seoul Economic Daily",
-   "published": "2026-12-17T00:24:52+00:00",
-   "title": "DeepSeek Unveils Upgraded AI Model Trained on Nvidia and Huawei Chips",
-   "text": "",
-   "title_th": "DeepSeek เปิดตัวโมเดล AI รุ่นอัปเกรด ฝึกฝนด้วยชิปจาก Nvidia และ Huawei",
-   "summary_th": "DeepSeek เปิดตัวโมเดล AI รุ่นใหม่ที่ได้รับการปรับปรุงประสิทธิภาพ โดยใช้ชิปประมวลผลจากทั้ง Nvidia และ Huawei ในการฝึกฝน",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "DeepSeek",
-    "Nvidia",
-    "Huawei"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true,
-   "also": [
-    {
-     "source": "Communications Today",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZDJZRHM0dVlYTzRQTURmRFJXb1B1TFFnY29uMGdFYThDekdoTkdwZ1FkaEtKcGhSSjBEYmRVcGVCa2lVeTN2MVZOOU9FNXBCVDZJQl9QRGhXU3JlcUlpUkVUNUN4d1VZaTJtaklTY3pQLWpwTG0xMzlhbUNqMGZPUTE0NmZDX2VNNDNQcG5RX3pjMVBacnpJRnFmdGJnVF81?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "578819d0083c",
-   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-17T00:21:58+00:00",
-   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "text": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-   "title_th": "อดีตนักวิจัยชี้ OpenAI และ Anthropic ยอมลดมาตรฐานความปลอดภัยเพื่อรักษาความสามารถในการแข่งขัน",
-   "summary_th": "อดีตนักวิจัยจาก OpenAI และ Anthropic ให้การว่าแรงกดดันทางธุรกิจและผลประโยชน์ทางการเงินอาจส่งผลกระทบต่อมาตรฐานความปลอดภัยของ AI ในบริษัท",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "OpenAI",
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "33cd4f3c7077",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa1d0amlJX3Q4aVZhWHhKUGlpSG44YThzVlEtYzk4enNNWU1kOXVYNmpROFVLVWFneC1abGhtRFJCYVJXS0owVzJaQV9NSDJjazJwQkdteDdDRmlaSXVrUUg0dzBZcGlxV0gxdFowalZMUHhnbmUwaUpmeGhYMUV6Y2JmWnNSYThmRE14Yk52eTZaamNwRlVxVE9CWXo?oc=5",
-   "source": "RuntimeWire",
-   "published": "2026-12-17T00:18:00+00:00",
-   "title": "Zapier, Vercel and 20 more apps now let users sign in with Claude",
-   "text": "",
-   "title_th": "Zapier, Vercel และแอปอื่นๆ กว่า 20 รายการ รองรับการเข้าสู่ระบบด้วย Claude แล้ว",
-   "summary_th": "บริการซอฟต์แวร์ชื่อดังอย่าง Zapier และ Vercel รวมถึงแอปอื่นๆ อีกกว่า 20 รายการ ได้เพิ่มฟีเจอร์ให้ผู้ใช้สามารถเข้าสู่ระบบผ่านบัญชี Claude ได้แล้ว",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "49fdc06ba805",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnbk13YVJHc0lwZ25EQjdyakZxak5JY1pJUUR1clh1V0dYZWIwQ0xQZWp1el9FNFRVZjQxMGthemthV0dqRUlMOEJrOWZiTUpja0xF?oc=5",
-   "source": "36Kr",
-   "published": "2026-12-17T00:02:30+00:00",
-   "title": "Google Unveils New Gemini AI Model: Why It’s Not Publicly Available for Users Right Now",
-   "text": "",
-   "title_th": "Google เปิดตัวโมเดล AI ใหม่ Gemini แต่ยังไม่เปิดให้ใช้งานทั่วไป",
-   "summary_th": "Google เผยโฉมโมเดล AI รุ่นใหม่ในตระกูล Gemini แต่ยังจำกัดการเข้าถึงและไม่เปิดให้ผู้ใช้งานทั่วไปได้ทดลองใช้ในขณะนี้",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Google"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "3bf7f4bcfffb",
-   "url": "https://openai.com/business/customer-stories/perfectted",
-   "source": "OpenAI",
-   "published": "2026-12-17T00:00:00+00:00",
-   "title": "PerfectTed is making AI everyone’s advantage",
-   "text": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-   "title_th": "PerfectTed นำ OpenAI API มาใช้ยกระดับการทำงานและขยายแบรนด์",
-   "summary_th": "PerfectTed ใช้ ChatGPT และ Codex ผ่าน OpenAI API เพื่อช่วยในด้านความคิดสร้างสรรค์และระบบอัตโนมัติภายในองค์กร เพื่อสนับสนุนการขยายธุรกิจแบรนด์มัทฉะระดับโลก",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "OpenAI"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "2521eacaea28",
-   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "source": "Hugging Face",
-   "published": "2026-12-17T00:00:00+00:00",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "text": "",
-   "title_th": "สำรวจระบบนิเวศการประเมินผล AI: ความเชี่ยวชาญ การเข้าถึง และความเปิดกว้าง",
-   "summary_th": "รายงานนี้วิเคราะห์ภาพรวมของระบบนิเวศในการประเมินประสิทธิภาพของ AI โดยมุ่งเน้นไปที่ประเด็นด้านความเชี่ยวชาญ การเข้าถึงข้อมูล และความโปร่งใสของกระบวนการประเมินผล",
-   "category": "งานวิจัย",
-   "companies": [
-    "Hugging Face"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "824bc9422260",
-   "url": "https://huggingface.co/blog/smolswarm",
-   "source": "Hugging Face",
-   "published": "2026-12-17T00:00:00+00:00",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "text": "",
-   "title_th": "SmolSwarm: การเรียนรู้เพื่อทำงานร่วมกันผ่านเทคนิค self-distillation",
-   "summary_th": "SmolSwarm นำเสนอแนวทางการเรียนรู้ให้ AI สามารถทำงานร่วมกันได้โดยใช้เทคนิค self-distillation เพื่อเพิ่มประสิทธิภาพในการสื่อสารและประสานงานระหว่างโมเดล",
-   "category": "งานวิจัย",
-   "companies": [
-    "Hugging Face"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "4355db63ce5c",
-   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-   "source": "Simon Willison",
-   "published": "2026-12-16T23:54:15+00:00",
-   "title": "Datasette Enrichments (Datasette Advent Day 16)",
-   "text": "Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
-   "title_th": "Datasette อัปเดตฟีเจอร์ Enrichments รองรับการทำงานร่วมกับ Datasette Agent",
-   "summary_th": "Datasette เพิ่มความสามารถในการทำข้อมูลให้สมบูรณ์ผ่าน Datasette Agent ซึ่งช่วยให้ AI สามารถแนะนำและตั้งค่าการประมวลผลข้อมูลในตารางได้โดยอัตโนมัติ",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "6b76463fb743",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd0hGTmtjbC1JTVRXbnU0ZWFCbC1wT3NzUWtGQWVxRGtyWHNPTFhpVTVGc3F3Q2M1aDlNY3VKMUtyNG5XRi1vcW0yajEyaS1sS3RqYzZ3cmZ4Wm5EYy1LMWhSZlBzci1WakZIbGhIQlZpNVQ2STdVSVpMSjQxNjZHbmU3YTNYSkE?oc=5",
-   "source": "shattered.io",
-   "published": "2026-12-16T23:51:57+00:00",
-   "title": "Claude Code in Cursor: 12 Steps, 60 Min Setup",
-   "text": "",
-   "title_th": "คู่มือการตั้งค่า Claude Code ใน Cursor ภายใน 60 นาที",
-   "summary_th": "บทความแนะนำขั้นตอนการติดตั้งและตั้งค่าการใช้งาน Claude Code ภายในโปรแกรมแก้ไขโค้ด Cursor เพื่อเพิ่มประสิทธิภาพการเขียนโปรแกรม",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "b751be0ab46e",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDVPRF9tVkFNMXBoSWluazJEZ1g1V1lTWXR6UEhDY0FaUU9XcFdqd0I1dWxrM3htanBWYks1SlRfNkxsU2RZcGsxbllRT3NFU1otZVNXUGN0a042OUpsOXVZWnhTNFY2VHNEdVBjYXlNR0swbnNsbzdDbTVOVDVDUC0tZC1ZamdKbGJaSmJ6T0xKQXZBc3BrQmFCa1NZcjlodW44?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-16T23:48:35+00:00",
-   "title": "Anthropic Faces Backlash as Claude Users Report Sudden Bans: What’s Going On?",
-   "text": "",
-   "title_th": "ผู้ใช้ Claude รายงานปัญหาถูกระงับบัญชีโดยไม่ทราบสาเหตุ",
-   "summary_th": "ผู้ใช้งาน Claude จำนวนมากกำลังเผชิญกับปัญหาการถูกแบนบัญชีอย่างกะทันหัน ทำให้เกิดกระแสวิพากษ์วิจารณ์และข้อสงสัยถึงนโยบายการจัดการของ Anthropic",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "c5fd2db476b8",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbHhNd1BDR2dXSWtuUnEwNjYzR01LRC1ZRFVvZ3JsRGNJSDNPNTNGeENaNlEtTm1XRXF2ZFNGZk5PYlowY1IzY2RyTjBDcjd4S2dpM3NiX0J2UUpuWnNDMFhfN25iVG1nREMxR1NHbUU3aHJtUlktY0RVR3MtX2RwQzFoNUUxZ19qbFlRcG1BQUN5VnNBcGFoRmNKWHRMZUJtOWFFczd1dExPSDZVYXpZ0gG0AUFVX3lxTE5QaVhpa050ZkdYMlhKNk0ydWx5aGJLbUlXSTZLVHRFNHhjaFlKTUJHV29TWURTNVJQMmg3enV3cXN4TXJaV2gxYTBYR2NMRnlvcVVsZWlDd0lOanpYTU1YS0xpbDREbDVJS01aWXNscVppa3NSZUF1NWZ2azN1UmZtNjlUcVp4UENjTnF4eU90MGs2azVzdjZLU0ZaWVA4N2R0cUhQRTZUdTBJMXRVMUxiQTFoaA?oc=5",
-   "source": "ProPakistani",
-   "published": "2026-12-16T23:31:28+00:00",
-   "title": "Google Launches Gemini Decision 2, an AI Model That Answers in Milliseconds",
-   "text": "",
-   "title_th": "Google เปิดตัว Gemini Decision 2 โมเดล AI ตอบสนองรวดเร็วระดับมิลลิวินาที",
-   "summary_th": "Google แนะนำ Gemini Decision 2 โมเดล AI รุ่นใหม่ที่เน้นจุดเด่นด้านความเร็วในการประมวลผลและตอบคำถามได้ภายในเวลาเพียงเสี้ยววินาที",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Google"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "3e9c42624863",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSHNYSEJlZEQtclhFUk1CZjRKWkFhVk1SM1pmcEJkajl5LWgtSHVfaDNkWUtKazRRUUh2YjZ1UVB0M1owMEdOdnlLc0FOdmdDbWdQanZqUjdELS1lVHFHMktfcHVXbXRaZmUtcXdaTncyTlBrdU5MVEN3NURjR1c4Mg?oc=5",
-   "source": "Mashable",
-   "published": "2026-12-16T23:09:00+00:00",
-   "title": "Claude's new smart reports tell bosses when workers are 'off-topic'",
-   "text": "",
-   "title_th": "Claude เพิ่มฟีเจอร์รายงานอัจฉริยะ แจ้งเตือนหัวหน้างานเมื่อพนักงานออกนอกเรื่อง",
-   "summary_th": "Anthropic เปิดตัวฟีเจอร์ใหม่ใน Claude ที่สามารถวิเคราะห์และรายงานพฤติกรรมการทำงาน เพื่อแจ้งเตือนหัวหน้างานหากพนักงานมีการสนทนาหรือทำงานที่ไม่เกี่ยวข้องกับงาน",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "ed6f52809450",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdlhlalRtYlVId1dPQUpEWnVCWFNCR0E5cUVuUXhlVl85V1pRY0hvcndqTWNHQVBvYVNueTJjbklxRjBhTG9OY2xyd0J4dDQtdmp1aF9lYmpTNi1rLWM5Um5UMGwwb1k2QUppWUIyVkVoN3VfWEZXd1FMUGt2UGx0VG9sMC1zdkdsS3JwUE1qbjVSZW5fN2dYU05NTHVqUzM1MkEyU09DZm5XUHVlUzBhSFJnMA?oc=5",
-   "source": "varindia",
-   "published": "2026-12-16T23:03:13+00:00",
-   "title": "Anthropic rolls out beta feature in Claude that allows users to build phone widgets",
-   "text": "",
-   "title_th": "Anthropic เปิดตัวฟีเจอร์เบต้าให้ผู้ใช้สร้างวิดเจ็ตบนมือถือด้วย Claude",
-   "summary_th": "ผู้ใช้งาน Claude สามารถทดลองใช้ฟีเจอร์ใหม่ที่ช่วยให้การสร้างวิดเจ็ตสำหรับใช้งานบนโทรศัพท์มือถือทำได้ง่ายขึ้นผ่านระบบ AI",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "eb0a3fbf4a08",
-   "url": "https://wisdomtable.ai/",
-   "source": "Hacker News",
-   "published": "2026-12-16T23:02:25+00:00",
-   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "text": "216 points, 45 comments on Hacker News (https://news.ycombinator.com/item?id=50927560)",
-   "title_th": "นักพัฒนาวัย 80 ปี สร้างสนามเด็กเล่นแห่งปัญญาด้วย AI",
-   "summary_th": "นักพัฒนาอาวุโสวัย 80 ปี แบ่งปันโปรเจกต์ส่วนตัวที่ใช้ AI ในการสร้างแพลตฟอร์มเพื่อรวบรวมและแบ่งปันภูมิปัญญา",
-   "category": "อื่นๆ",
-   "companies": [],
-   "importance": 1,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "45a372192903",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUHEwQjV5WHZza19kTUZGdzVieFBoNWtPd25UMjZRZUlWa1B5S1FreF9zbzM5eEZKODRNd29UYzJQTDFxTGRYdGRwdW1zVnNuenA1OERkUXBlME9zeVlsSXU3Y3AwNkFGYVRsamVlZ29KX3VJUlVOdWMxbVNDWDZaQ2dGaw?oc=5",
-   "source": "Nacionale",
-   "published": "2026-12-16T22:30:00+00:00",
-   "title": "Anthropic releases figures: 43,000 AI agents write over 90% of code and lead 26% of research",
-   "text": "",
-   "title_th": "Anthropic เผยข้อมูล AI Agent เขียนโค้ดกว่า 90% และนำงานวิจัย 26%",
-   "summary_th": "ข้อมูลจาก Anthropic ระบุว่า AI Agent จำนวน 43,000 ตัว มีบทบาทสำคัญในการเขียนโค้ดส่วนใหญ่และเป็นผู้นำในงานวิจัยจำนวนหนึ่ง",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "332c265c1032",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFRkcFVUYU4xT2NGOEhZOF9TdXo0RnU1Vjhhc0JESmFrUFh2Q3ZXeEJLWW1UcExuSy1yM3MtUS1JTkZGRC01RXpJcl9ULTlfQ1VNMHRBZDZWWkdNNE9OamVqeUpVQk9NZVkwcWx1YW5JSG5Kc2hQT2RMcGx6bDE1YW5YbTl0aGpvUEE2YmNkeWI4T1ZWSkE?oc=5",
-   "source": "Seeking Alpha",
-   "published": "2026-12-16T22:29:15+00:00",
-   "title": "Anthropic: When Growth Becomes A Matter Of Survival (NASDAQ:ANT)",
-   "text": "",
-   "title_th": "วิเคราะห์สถานการณ์ Anthropic กับความท้าทายในการเติบโตเพื่อความอยู่รอด",
-   "summary_th": "บทวิเคราะห์ทางธุรกิจเกี่ยวกับทิศทางการเติบโตของ Anthropic ในตลาด AI ที่มีการแข่งขันสูงและผลกระทบต่อความยั่งยืนของบริษัท",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "a4d92262a4cb",
-   "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-   "source": "Simon Willison",
-   "published": "2026-12-16T22:17:40+00:00",
-   "title": "xkcd 3338: Internet Friends",
-   "text": "Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
-   "title_th": "xkcd นำเสนอการ์ตูนช่องยาวเกี่ยวกับประวัติศาสตร์อินเทอร์เน็ตและ AI",
-   "summary_th": "การ์ตูน xkcd ตอนล่าสุดได้นำเสนอเนื้อหาเกี่ยวกับประวัติศาสตร์อินเทอร์เน็ตและผลกระทบของ Generative AI และ LLMs ซึ่งเป็นเนื้อหาที่น่าสนใจสำหรับผู้ที่ติดตามการเปลี่ยนแปลงของเทคโนโลยี",
-   "category": "อื่นๆ",
-   "companies": [],
-   "importance": 1,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "beea060f0914",
-   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "source": "The Verge AI",
-   "published": "2026-12-16T22:15:17+00:00",
-   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "text": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
-   "title_th": "สถาบันการเงินเตือนผู้ใช้เรื่องความรับผิดชอบเมื่อให้ AI เข้าถึงบัญชีธนาคาร",
-   "summary_th": "ธนาคารรายใหญ่หลายแห่งเริ่มปรับนโยบายเพื่อระบุชัดเจนว่าไม่รับผิดชอบต่อความเสียหายที่เกิดจากการที่ผู้ใช้อนุญาตให้ AI agent เข้าถึงบัญชีการเงินส่วนบุคคล",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [
-    "Citibank",
-    "Bank of America",
-    "JPMorgan Chase"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "a42c208e3a99",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQjdTclNqSGN0bFphSTFobldHQVp6ZzU3N0JLeHdoQUVjQjZ6cDh1Ympva1RIbEpqUlVFUUtTWVhzbUdXRFVyT0NUY21mNjhtVTM1dENxa2luQU5MZlcwNmNsLUc1LXNVYlhqLVNzRElqaU9hSGhLc1pkZDEtWkxwSWtUYl8?oc=5",
-   "source": "Pluang",
-   "published": "2026-12-16T22:13:54+00:00",
-   "title": "Google launches its Titanium cybersecurity AI m...",
-   "text": "",
-   "title_th": "Google เปิดตัว Gemini Titanium โมเดล AI สำหรับความปลอดภัยทางไซเบอร์",
-   "summary_th": "Google เปิดตัว Gemini Titanium ซึ่งเป็นโมเดล AI รุ่นใหม่ที่ออกแบบมาเพื่อการป้องกันภัยคุกคามทางไซเบอร์โดยเฉพาะ ช่วยให้การตรวจจับช่องโหว่มีความรวดเร็วและแม่นยำยิ่งขึ้น",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Google"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "c0b0be0fc693",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FN21XQl82UGFmS3o3RVZ2TlVqLWZVVjg0SkpPc0tqX0MyNGNvNFkyLS1KRHp1bXVEYW41a0hVcmZhSTVjZjA1LVRNQ3A1ZUwydUpyYmRVd3VkS2lOSHNYRDhfLXlWY2hHNHgxSm1tbDdtaG8w?oc=5",
-   "source": "azat.tv",
-   "published": "2026-12-16T22:05:00+00:00",
-   "title": "Google Launches Gemini Titanium to Automate Cyber Defense Amid Hacking Risks",
-   "text": "",
-   "title_th": "Google เปิดตัว Gemini Titanium เพื่อยกระดับการป้องกันภัยคุกคามทางไซเบอร์",
-   "summary_th": "Google นำเสนอ Gemini Titanium เพื่อช่วยให้องค์กรสามารถรับมือกับความเสี่ยงจากการถูกแฮ็กได้ดียิ่งขึ้นผ่านระบบอัตโนมัติที่ขับเคลื่อนด้วย AI",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Google"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "0e555d8606ec",
-   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-16T22:01:11+00:00",
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "text": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-   "title_th": "Google เปิดตัว Titanium โมเดล AI ด้านความปลอดภัยไซเบอร์ระดับแนวหน้า",
-   "summary_th": "Google เผยโฉมโมเดล AI รุ่นแรกที่เน้นด้านความปลอดภัยไซเบอร์โดยเฉพาะ ซึ่งมีประสิทธิภาพสูงในการช่วยนักวิจัยค้นหาช่องโหว่ Zero-day ในระบบสำคัญต่างๆ",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Google"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "eba0a23427e1",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR3kyT0JlSC1QNUhOT0RtQ0VZVzFRSF9IZVE1TlhmY3RMU012NENzcm9IVXdXM0NQMmZRVVRxV0d4QmgyUHBCWXRsQ1J3OGhCZ1JPUGhJOG1ZYTdXcTBLVG5PQ1NHUzB6WEVlZFl6U2tDcUdqVkYzSndmOGxlREwtd05Fb1VIUnZpT2d3bDhKWQ?oc=5",
-   "source": "Mashable",
-   "published": "2026-12-16T21:58:51+00:00",
-   "title": "Anthropic launches Claude Opus 5.5: Benchmarks, pricing, safety",
-   "text": "",
-   "title_th": "Anthropic เปิดตัว Claude Opus 5.5 พร้อมรายละเอียดประสิทธิภาพและราคา",
-   "summary_th": "Anthropic ประกาศเปิดตัวโมเดล Claude Opus 5.5 โดยมีการเผยผลทดสอบประสิทธิภาพ (Benchmarks) และโครงสร้างราคาใหม่สำหรับผู้ใช้งาน",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Anthropic"
-   ],
-   "importance": 5,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "bba6468e3a8e",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTFBiOUV4SzIyV3BQUnhPZFNCZmNNeHJkdE9qYUhWdk1wMkUtaGxnWkNuQllITWNmNUVUUnRHZzNPWHZFdGF2TElOd3lNeFZ1cWtiWGNodDU2RDI4clRlWjRBMWhuNERPaVBIbG5xU3pKdURsWW16MlFHWmZTYk94eUs4cTk0Y3lJamRRd3pVU3VQLW9nLUVEXzdnREpGcTNBNTZLNXoxWERhcFhwUGpyaUQxUVFTVmdtekJvdDBkSGpaRTZWbEZUSWdqcw?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-16T21:37:57+00:00",
-   "title": "ICF gets Select Partner status in Anthropic's Claude Partner Network",
-   "text": "",
-   "title_th": "ICF เข้าร่วมเป็นพันธมิตรระดับ Select Partner ในเครือข่ายของ Anthropic",
-   "summary_th": "บริษัท ICF ได้รับสถานะ Select Partner ในโครงการ Claude Partner Network ของ Anthropic เพื่อขยายความร่วมมือด้านโซลูชัน AI",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "ICF",
-    "Anthropic"
-   ],
-   "importance": 2,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "ae4f90b56df8",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04T3d4MjZMNms0T3N1eVVxdVVwaGNxd25aQzVwTmhBaTJBMDZOSkV3WHZDamZDanN1cXY0OUQ0QlhrVVlMdnNUTWVza0VobnJPMTJmWQ?oc=5",
-   "source": "bloomingbit",
-   "published": "2026-12-16T21:19:58+00:00",
-   "title": "Alphabet Unveils Vulnerability-Detection, Patching AI Model Gemini Titanium; Shares Rise 1.41%",
-   "text": "",
-   "title_th": "Alphabet เปิดตัว Gemini Titanium ช่วยตรวจจับและแก้ไขช่องโหว่ความปลอดภัย",
-   "summary_th": "Alphabet เปิดตัวโมเดล AI ใหม่ Gemini Titanium ที่เน้นการตรวจจับและแก้ไขช่องโหว่ทางไซเบอร์ ส่งผลให้ราคาหุ้นของบริษัทปรับตัวสูงขึ้นเล็กน้อย",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Alphabet",
-    "Google"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "cf4bb5bd6863",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORnNwUTRQR2NQMFdmUUVxZzFiY3ZUdU54ZmFjdWJaakZ2NTVzSGtxYURyQnVkVFhpUlBkT2pzMFM4SFd4WFVKdVZwMER6MHRXd1pxUjJWSHdlZ0xuVkhocnFEZmRaTWVWS0lORGI1RTNnc1ppcklOUlpEU3dSS1hBXw?oc=5",
-   "source": "Mashable",
-   "published": "2026-12-16T21:12:53+00:00",
-   "title": "Amazon announces Amazon Ergo, its very own open-weight AI model with 1.1 trillion parameters",
-   "text": "",
-   "title_th": "Amazon เปิดตัว Amazon Ergo โมเดล AI แบบ Open-weight ขนาด 1.1 ล้านล้านพารามิเตอร์",
-   "summary_th": "Amazon ประกาศเปิดตัวโมเดล AI รุ่นใหม่ชื่อ Amazon Ergo ซึ่งเป็นโมเดลแบบ Open-weight ที่มีขนาดใหญ่ถึง 1.1 ล้านล้านพารามิเตอร์",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Amazon"
-   ],
-   "importance": 5,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "615217c86427",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZEWVdadHBIdmp1Z0E1Y3U2dEI2TjFnQkp2ME5iRHVDNTh4U3VjcFE3ejBlUFdDc1ppMVFudkFCUGxJQUNhelQ1eFE5UVpoM3RtT3Q4Q1RzUVpRZ1BmdXd2VFA4MjM1VkVNZk1QQW12S2xESzlhVjlNNFFIZDJac2QzSnI4ckFTODFTQTRtc1U0RG92VmdWanJtalNBWTBwaktlVG9WalRFb2ROMnfSAb4BQVVfeXFMTmxqZmJOUVJIOXRqb2FsUGEwdENqVkhLOHRHU2xTLVpmcS1EU0JpbXJEaUVpVXd1aWR6eW93MXFGVmhqSmdUQ05wM2Ffeng0QklYdExlWE85c3VFNDNqb2QwMTlDMnVsT2h2Q0s0aEhQSTQxZmgxckE1b05oMTRYZ0pDRFNNajdsMVNiWmZEODA4Z0Uyd25fZ29CSVF1cDRnVU1IZzBXQWhGZUQ2RGIzRmR1Ym41ZjVyc1dWbzJDUQ?oc=5",
-   "source": "US Muslims",
-   "published": "2026-12-16T20:57:01+00:00",
-   "title": "Google unveils restricted-access cybersecurity AI model Gemini Titanium",
-   "text": "",
-   "title_th": "Google เปิดตัว Gemini Titanium โมเดล AI ด้านความปลอดภัยไซเบอร์แบบจำกัดสิทธิ์",
-   "summary_th": "Google เผยแพร่ Gemini Titanium โมเดล AI ที่ออกแบบมาเพื่อการใช้งานด้านความปลอดภัยทางไซเบอร์โดยเฉพาะ โดยจำกัดการเข้าถึงสำหรับกลุ่มผู้ใช้เฉพาะทาง",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Google"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "57e55e4fa5c8",
-   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-16T20:48:54+00:00",
-   "title": "State AGs say they don’t need new laws to rein in frontier AI",
-   "text": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-   "title_th": "อัยการรัฐในสหรัฐฯ ชี้ไม่จำเป็นต้องมีกฎหมายใหม่เพื่อควบคุม AI",
-   "summary_th": "อัยการรัฐหลายแห่งในสหรัฐฯ เลือกใช้กฎหมายที่มีอยู่เดิม เช่น กฎหมายว่าด้วยความประมาทเลินเล่อ เพื่อจัดการกับความเสี่ยงจาก AI แทนการรอคอยกฎหมายฉบับใหม่",
-   "category": "นโยบาย/กฎหมาย",
-   "companies": [],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "0ecc3f5b75e7",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRlpvWGJ6aWVTb0JSRGplUF94UnJ5TzhfMXItOFBISFhZakVYa0pib0pmNVZ5QVhoWXJGY1QwRkVvUEpyVzI3SzFKXzRmX1Q3cFBqUXZET1NwdVRoc0lCRWE3NlhhY0JyQzROS1pTZjJlR0pCN29JV0tPMDUyU1hETWVaUmtHbkRxU0d5c2xTcVRjZEkxWExNSnFqNThCN1BYQ3VnZU5xRk44RU1XQjdQWUxRWQ?oc=5",
-   "source": "富途牛牛",
-   "published": "2026-12-16T20:41:00+00:00",
-   "title": "Google unveils its most powerful cybersecurity AI model, detecting over a hundred zero-day vulnerabilities in 48 hours, and leveraging Wiz to accelerate commercialization.",
-   "text": "",
-   "title_th": "Google เปิดตัว AI ความปลอดภัยไซเบอร์ ตรวจพบช่องโหว่กว่าร้อยรายการใน 48 ชั่วโมง",
-   "summary_th": "Google เปิดตัวโมเดล AI ด้านความปลอดภัยที่ทรงพลังที่สุด โดยสามารถตรวจพบช่องโหว่ Zero-day ได้มากกว่า 100 รายการภายในเวลาเพียง 2 วัน พร้อมร่วมมือกับ Wiz เพื่อขยายผลเชิงพาณิชย์",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Google",
-    "Wiz"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "85874d110fab",
-   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-16T20:40:00+00:00",
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "text": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-   "title_th": "สรุปเหตุการณ์อื้อฉาวของ Jensen Huang แห่ง Nvidia",
-   "summary_th": "รายงานสรุปไทม์ไลน์เหตุการณ์ที่เกิดขึ้นกับ Jensen Huang ซีอีโอของ Nvidia นับตั้งแต่การลาออกจนถึงการกลับเข้ารับตำแหน่งอีกครั้ง",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "Nvidia"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "a71bd5054116",
-   "url": "https://dev.meta.ai/models/muse-ember",
-   "source": "Hacker News",
-   "published": "2026-12-16T20:31:53+00:00",
-   "title": "Muse Ember 1.1",
-   "text": "163 points, 70 comments on Hacker News (https://news.ycombinator.com/item?id=50925648)",
-   "title_th": "อัปเดต Muse Ember 1.1",
-   "summary_th": "การอัปเดตเวอร์ชัน 1.1 ของ Muse Ember ซึ่งเป็นเครื่องมือที่ได้รับความสนใจในชุมชนนักพัฒนา",
-   "category": "เครื่องมือ/โอเพนซอร์ส",
-   "companies": [],
-   "importance": 1,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "46a107ca0988",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "source": "Hacker News",
-   "published": "2026-12-16T20:07:25+00:00",
-   "title": "Gemini Live 1 and Gemini Live Duplex 1",
-   "text": "205 points, 83 comments on Hacker News (https://news.ycombinator.com/item?id=50925298)",
-   "title_th": "การเปิดตัว Gemini Live 1 และ Gemini Live Duplex 1",
-   "summary_th": "มีการพูดถึงการเปิดตัว Gemini Live 1 และ Gemini Live Duplex 1 บนแพลตฟอร์ม Hacker News ซึ่งได้รับความสนใจอย่างมากจากชุมชนนักพัฒนา",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Google"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true,
-   "also": [
-    {
-     "source": "Neowin",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUFdSc2JIUjNZeHpuTXhtRk9WVmpuM2RibXl1T3BuZTBRRzNnQ3dPaXhlNnRrTFNPUHM1cWtUc3F2aXowaHZsa3FvQVpaMHVoalh4MzV4VnhGbE90dFl6NjIyWm9MZlN1YllZaElqT1RybzM4MFZRR0s0NG9ld0V6TThpLTE2R1IwSGQ1YUJOb2RjSzZfUW5MZFNSVkpveUJG?oc=5"
-    },
-    {
-     "source": "Blognone",
-     "url": "https://www.blognone.com/node/152441"
-    }
-   ]
-  },
-  {
-   "id": "057414f2b5dc",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "source": "Google DeepMind",
-   "published": "2026-12-16T20:03:38+00:00",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "text": "",
-   "title_th": "Google DeepMind ยกระดับการสนทนาด้วย Gemini Live 1 และ Gemini Live Duplex 1",
-   "summary_th": "Google DeepMind ประกาศความก้าวหน้าของเทคโนโลยีการสนทนาผ่านโมเดล Gemini Live 1 และ Gemini Live Duplex 1 เพื่อสร้างประสบการณ์การสื่อสารที่ลื่นไหลยิ่งขึ้น",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Google",
-    "DeepMind"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "98172a758e86",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdERYWTZtdFVmcGFBMEc2ZzhHRWp3MXFPeTFiUXBwaXYtRWdwZWdFZWdYTmYxb1dObThkd2toVDh2a1hmMUkzVmNSRXNUUlN5cG1PcGN3NHVWSTg2RDhQVDJfNzJvLS1pVllDVnZvZHJ2VGJrVjlkSzBpd1N6ZFp3aVRYSDh2SUJUN0p1QTI5OU9Qbnl5ZlFYQ3o3WnRuQU95azlWWXRQXzFtY1NXSjdld1kwZlo4WUFTS3B4ZXkyLWpOcEZmX1BxTEhzVDAzZFdSMGVvcmlaWTlQcnp4OXZZZjh4SGZGdi14ZkHSAe8BQVVfeXFMT29nSy1rdUtFZnhNaDZ5bU9iWk1RRmxva0JDclA5TjJraEtneWRQVmZuTXBHaThBU19xVmF4dl9nZ084RzVRc1NwZ29YelJQSHVRbWNvbHEwd1F1TDRBQ2JXajdvR2JWb2lrRjA2cmJ4dlBOMUlfZDNrY29DVnV1WGtNRXFuQzlwLWpHUEFVWGlWTW9fS05HTmNlQW9sUUp0WkY0VFV4TEYzZlN2Rm1YNTh2RWZQUW1hbHR2RWFzTGpISG1zS0tWVS1UOVJkN3ZOUDUxRGtsMkdXS3dCR0lLSG51VXktbGRUd2YwbTQzRk0?oc=5",
-   "source": "Wccftech",
-   "published": "2026-12-16T20:03:30+00:00",
-   "title": "Google Unveils Gemini Titanium, Its Most Powerful Cybersecurity AI Model Yet, Beating Claude Mythos And GPT Astra In Key Security Benchmarks",
-   "text": "",
-   "title_th": "Google เปิดตัว Gemini Titanium เหนือกว่า Claude Mythos และ GPT Astra",
-   "summary_th": "Google เผยโฉม Gemini Titanium โมเดล AI ด้านความปลอดภัยไซเบอร์ที่ทำคะแนนทดสอบได้ดีกว่าโมเดลคู่แข่งอย่าง Claude Mythos และ GPT Astra ในด้านความปลอดภัย",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Google"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "60126090a751",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDcyRjJhaFIzaHhMZDJ0MEY3Yi1LdGc5clNlTG1jb2NqU1hLVTltQjVhaFZ4bEFvYmhSQlNieEFrclgwQm5HSGJucl9YaDVBVlByQVI1Ry0zV2t2NVlJN1VCdkQ5dGpUdXZPbXB6Vm5lUWJSZlY1MEtPT201d09qWVhUNXU5ODYza2NWZWVzOFRoZktkblNV0gGcAUFVX3lxTFA1bEd0UnpQU2d0T2l6clpFeVZENW1MMGVkam9pVE8zektwaXV0WWUzbUMxd2xKa0N5bk5JclZaNERrMm10RkFyMG5HWXgzZjN3YWRxNjVPTGkwQ3lsZnBuMjc0T1dYV2FZS21idkgwRlFfbVRkT0JCaVBXLWVUM3ZzaG1FZG41NkpORC1FMkJtSXBpa3F0U2pBMldaTQ?oc=5",
-   "source": "Mezha",
-   "published": "2026-12-16T19:48:00+00:00",
-   "title": "Google Unveils Gemini Titanium, a Cybersecurity AI Model That Found More Than 100 Zero-Day Vulnerabilities in 48 Hours",
-   "text": "",
-   "title_th": "Google เปิดตัว Gemini Titanium โมเดล AI ด้านความปลอดภัยไซเบอร์",
-   "summary_th": "Google เปิดตัว Gemini Titanium โมเดล AI ที่ออกแบบมาเพื่อการรักษาความปลอดภัยทางไซเบอร์โดยเฉพาะ ซึ่งสามารถตรวจพบช่องโหว่ Zero-Day ได้มากกว่า 100 รายการภายในเวลาเพียง 48 ชั่วโมง",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Google"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "a6edeb87dabb",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQalF2bmFteUd6RGt0Qmh6X085S0xENE5HYkxGUzBBempTTklTVEM0QUh6ZVhjRi1mVXVjUnd1M29yVnJFejU0OFdLUFNuX1diN3pCZmFOcm9QcHpWXzktVkhJMEdlQXEzbXBuWUJ2a1BwdkFiX2pRVi1YMUFSd0w1Qw?oc=5",
-   "source": "Cyber Kendra",
-   "published": "2026-12-16T19:42:09+00:00",
-   "title": "Gemini Titanium: Google's Cyber AI Model, Price and Access",
-   "text": "",
-   "title_th": "ข้อมูลราคาและการเข้าถึง Gemini Titanium โมเดล AI ด้านความปลอดภัยของ Google",
-   "summary_th": "รายละเอียดเกี่ยวกับราคาและการเข้าถึงโมเดล Gemini Titanium ซึ่งเป็น AI รุ่นใหม่ของ Google ที่เน้นการใช้งานด้านความปลอดภัยไซเบอร์",
-   "category": "ผลิตภัณฑ์/ฟีเจอร์",
-   "companies": [
-    "Google"
-   ],
-   "importance": 3,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "201978de08c3",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNjNvNjVkekNJbVhhOUFOMmV1YmJVMTNMX2k1RVFZRXpybTJQR2lGNmd2bnhSTUZKSzg4RzM5REQ2UUlTZElxb2w2Q3hOVTgzaGtsM0NXekRab3JRX2FWM2F0bUxrNUJyRXZFODBDZFhIQnFyV3ozSWRmQVRjVWRsNnJSeEhlOFEtQkFpeFFGdDlZTkYxUFp3WGh0VnpXVmhHWkNfOXBqMGo0alI4NHFj?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-12-16T19:38:07+00:00",
-   "title": "งานวิจัยด้านปัญญาประดิษฐ์เกี่ยวกับวัณโรคและทารกแรกเกิดเตรียมได้รับทุนวิจัยและพัฒนาชุดแรกมูลค่า 200 ล้านดอลลาร์จาก OpenAI Foundation",
-   "text": "",
-   "title_th": "OpenAI Foundation เตรียมทุ่มงบ 200 ล้านดอลลาร์วิจัย AI ด้านการแพทย์",
-   "summary_th": "OpenAI Foundation ประกาศมอบทุนวิจัยก้อนแรกมูลค่า 200 ล้านดอลลาร์ เพื่อสนับสนุนการพัฒนาปัญญาประดิษฐ์ที่มุ่งเน้นการรักษาวัณโรคและดูแลทารกแรกเกิด",
-   "category": "ธุรกิจ/การลงทุน",
-   "companies": [
-    "OpenAI"
-   ],
-   "importance": 4,
-   "ai": true,
-   "dedup": true
-  },
-  {
-   "id": "b0d08e4f8b30",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuZDhQRUtOMUVCSzRGWHpxVVhybWNRRnBSUlF2RFl5NU9iNDludFJZbGV4REltNXBtUE1iVGhTdEpmN1NUSGFkamdsWGhVT1plQ0NIV0MyY2RtZ1JvSkhKTWptWm50OWZqZUVVQUIzQS1iRGFSUmtQd3laZw?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-12-16T19:34:12+00:00",
-   "title": "Perplexity launches Guardian 1 Decider, an AI model for cybersecurity threat calls",
-   "text": "",
-   "title_th": "Perplexity เปิดตัว Guardian 1 Decider โมเดล AI สำหรับวิเคราะห์ภัยคุกคามไซเบอร์",
-   "summary_th": "Perplexity เปิดตัวโมเดล AI ใหม่ชื่อ Guardian 1 Decider ออกแบบมาเพื่อช่วยในการตัดสินใจและวิเคราะห์ภัยคุกคามด้านความปลอดภัยทางไซเบอร์โดยเฉพาะ",
-   "category": "โมเดลใหม่",
-   "companies": [
-    "Perplexity"
-   ],
-   "importance": 3,
    "ai": true,
    "dedup": true
   }
